@@ -1,0 +1,1814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horizontal Mill Engine</title>
+<style>
+  /* Engine-house HUD: enamel signage, gunmetal and old brass. */
+  :root {
+    color-scheme: dark;
+    --glass: rgba(14, 13, 11, 0.62);
+    --edge: rgba(201, 168, 102, 0.32);
+    --brass: #d6b06a;
+    --cream: #efe6d2;
+    --dim: #a39782;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0a09; color: var(--cream);
+    font-family: "Baskerville", "Libre Baskerville", "Palatino Linotype", Georgia, serif; }
+  canvas#view { display: block; width: 100%; height: 100%; touch-action: none; }
+
+  #fade { position: fixed; inset: 0; background: #000; opacity: 1; pointer-events: none; transition: opacity 0.05s linear; }
+
+  #boot { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at center, #1b1712 0%, #070605 75%); z-index: 10; transition: opacity 0.9s ease; }
+  #boot h1 { margin: 0; font-weight: normal; font-style: italic; font-size: clamp(26px, 4vw, 40px); color: var(--brass); letter-spacing: 0.02em; }
+  #boot p { margin: 10px 0 0; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--dim); }
+  #boot .bar { width: min(320px, 70vw); height: 2px; margin-top: 22px; background: rgba(255,255,255,0.08); overflow: hidden; }
+  #boot .bar i { display: block; height: 100%; width: 0%; background: var(--brass); transition: width 0.25s ease; }
+
+  #card { position: fixed; top: calc(16px + env(safe-area-inset-top, 0px)); left: max(16px, env(safe-area-inset-left, 0px)); max-width: min(330px, calc(100vw - 32px)); padding: 12px 16px 12px;
+    background: var(--glass); border: 1px solid var(--edge); border-radius: 4px; pointer-events: none;
+    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  #card .t { font-size: 19px; font-style: italic; color: var(--brass); }
+  #card .s { margin-top: 2px; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--dim); }
+  #card .stats { margin-top: 9px; display: grid; grid-template-columns: auto auto auto; gap: 2px 16px; font-size: 11px; color: var(--dim); }
+  #card .stats b { display: block; font-weight: normal; font-size: 16px; color: var(--cream); font-variant-numeric: tabular-nums; }
+
+  #shot { position: fixed; left: 50%; bottom: 92px; transform: translateX(-50%); text-align: center; pointer-events: none;
+    font-size: 13px; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(239,230,210,0.85);
+    text-shadow: 0 1px 8px rgba(0,0,0,0.9); opacity: 0; transition: opacity 0.8s ease; white-space: nowrap; }
+  #shot small { display: block; margin-top: 4px; font-size: 10px; letter-spacing: 0.2em; color: var(--dim); font-style: italic; text-transform: none; }
+
+  #dock { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center;
+    width: max-content; max-width: calc(100vw - 32px); padding: 8px 10px; background: var(--glass); border: 1px solid var(--edge); border-radius: 6px;
+    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  #dock button { font: inherit; font-size: 12.5px; color: var(--cream); background: rgba(255,255,255,0.04); border: 1px solid rgba(214,176,106,0.28);
+    border-radius: 4px; padding: 7px 12px; cursor: pointer; letter-spacing: 0.04em; min-height: 34px; }
+  #dock button:hover { background: rgba(214,176,106,0.14); }
+  #dock button.on { background: rgba(214,176,106,0.24); border-color: var(--brass); color: #fff6e2; }
+  #dock label { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--dim); padding: 0 4px; }
+  #dock input[type=range] { width: 110px; accent-color: #c9a35c; }
+  #dock .sep { width: 1px; height: 22px; background: var(--edge); margin: 0 2px; }
+
+  #labels { position: fixed; inset: 0; pointer-events: none; }
+  .tag { position: absolute; left: 0; top: 0; transform: translate(-50%, -100%); white-space: nowrap; font-size: 11.5px; letter-spacing: 0.08em;
+    color: #fff4dc; padding: 3px 8px 4px; background: rgba(12,11,9,0.72); border: 1px solid rgba(214,176,106,0.5); border-radius: 3px; opacity: 0; }
+  .tag::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1px; height: 14px; background: rgba(214,176,106,0.7); }
+
+  #err { position: fixed; inset: auto 16px 80px 16px; padding: 12px 14px; background: rgba(60,12,10,0.9); color: #ffd9d0; border-radius: 4px; font: 12px/1.4 monospace; display: none; z-index: 20; white-space: pre-wrap; }
+  #hint { position: fixed; right: 16px; top: 16px; font-size: 11px; color: var(--dim); background: var(--glass); border: 1px solid var(--edge); padding: 6px 10px; border-radius: 4px; pointer-events: none; opacity: 0; transition: opacity 0.6s; }
+  @media (max-width: 640px) {
+    #card .stats { display: none; }
+    #shot { bottom: 140px; font-size: 11px; }
+    #dock input[type=range] { width: 80px; }
+    #hint { display: none; }
+  }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="labels"></div>
+<div id="fade"></div>
+<div id="card">
+  <div class="t">Horizontal Mill Engine</div>
+  <div class="s">Single cylinder · slide valve · Watt governor</div>
+  <div class="stats">
+    <div>Speed<b id="rpm">0</b></div>
+    <div>Steam<b id="psi">0</b></div>
+    <div>Crank<b id="ang">0°</b></div>
+  </div>
+</div>
+<div id="shot"></div>
+<div id="hint">Drag to orbit · scroll to zoom · right-drag to pan</div>
+<div id="dock">
+  <button id="bTour" class="on" title="Cinematic camera tour">Cinematic</button>
+  <button id="bOrbit" title="Free orbit camera">Orbit</button>
+  <span class="sep"></span>
+  <button id="bExplode" title="Exploded view (E)">Explode</button>
+  <button id="bLabels" title="Part labels (L)">Labels</button>
+  <button id="bCocks" title="Open the cylinder drain cocks">Drain cocks</button>
+  <label>Regulator <input id="speed" type="range" min="0" max="110" value="62"></label>
+  <span class="sep"></span>
+  <button id="bSound" title="Engine sound">Sound</button>
+  <button id="bQuality" title="Render quality">High</button>
+</div>
+<div id="boot"><h1>Horizontal Mill Engine</h1><p id="bootMsg">Casting the bed plate…</p><div class="bar"><i id="bootBar"></i></div></div>
+<div id="err"></div>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { RectAreaLightUniformsLib } from 'three/addons/lights/RectAreaLightUniformsLib.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+
+const $ = (id) => document.getElementById(id);
+function fail(e) { const el = $('err'); el.style.display = 'block'; el.textContent = 'Something went wrong while building the engine:\n' + (e && (e.stack || e.message) || e); console.error(e); }
+window.addEventListener('error', (ev) => fail(ev.error || ev.message));
+window.addEventListener('unhandledrejection', (ev) => fail(ev.reason));
+
+const V3 = THREE.Vector3;
+const TAU = Math.PI * 2;
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const smooth = (t) => t * t * (3 - 2 * t);
+const nextFrame = () => new Promise((r) => requestAnimationFrame(() => r()));
+async function stage(msg, pct) { $('bootMsg').textContent = msg; $('bootBar').style.width = pct + '%'; await nextFrame(); }
+
+// Seeded random so every load casts the same engine.
+let seed = 1889;
+const rand = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+
+/* ===================================================================================
+   ENGINE GEOMETRY CONSTANTS (metres). Engine axis runs along X, crankshaft along Z.
+   =================================================================================== */
+const CY = 1.25;            // centre-line height above the engine-house floor
+const KX = 0.9;             // crankshaft x
+const R = 0.25;             // crank throw (0.5 m stroke)
+const L = 1.25;             // connecting rod, centre to centre
+const ROD = 1.1;            // crosshead pin to piston centre
+const LE = 1.6;             // eccentric rod length
+const ECC = 0.055;          // eccentric throw
+const ECC_LEAD = Math.PI / 2 + 0.55;   // eccentric leads the crank by 90° + angular advance
+const VZ = 0.5;             // valve spindle / eccentric line
+const CYLX = -1.45;         // cylinder centre
+const GX = -1.45, GZ = 0.43; // governor & throttle stack
+
+/* ===================================================================================
+   RENDERER
+   =================================================================================== */
+const canvas = $('view');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' });
+const BASE_DPR = Math.min(window.devicePixelRatio || 1, 1.75);
+renderer.setPixelRatio(BASE_DPR);
+renderer.setSize(innerWidth, innerHeight, false);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 0.92;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+RectAreaLightUniformsLib.init();
+
+const scene = new THREE.Scene();
+scene.fog = new THREE.FogExp2(0x16130f, 0.018);
+const camera = new THREE.PerspectiveCamera(38, innerWidth / innerHeight, 0.03, 60);
+camera.position.set(5, 3, 5.6);
+
+/* ===================================================================================
+   WEATHERING SHADER
+   Every engine material is a stock PBR material with procedural wear injected:
+   3-D value-noise grime, vertical run streaks, soot, settled dust on upward faces,
+   paint chips that expose bare metal, and a micro-height field turned into a bump.
+   Noise is evaluated in each mesh's own coordinates so it stays glued to moving parts.
+   =================================================================================== */
+const NOISE_GLSL = /* glsl */`
+varying vec3 vWPos;
+varying vec3 vWNrm;
+float wHash(vec3 p) { p = fract(p * 0.3183099 + vec3(0.71, 0.113, 0.419)); p *= 17.0; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+float wHash2(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float wNoise(vec3 x) {
+  vec3 i = floor(x); vec3 f = fract(x); f = f * f * (3.0 - 2.0 * f);
+  return mix(mix(mix(wHash(i), wHash(i + vec3(1,0,0)), f.x), mix(wHash(i + vec3(0,1,0)), wHash(i + vec3(1,1,0)), f.x), f.y),
+             mix(mix(wHash(i + vec3(0,0,1)), wHash(i + vec3(1,0,1)), f.x), mix(wHash(i + vec3(0,1,1)), wHash(i + vec3(1,1,1)), f.x), f.y), f.z);
+}
+float wFbm(vec3 p) { float s = 0.0, a = 0.5; for (int i = 0; i < 5; i++) { s += a * wNoise(p); p = p * 2.03 + vec3(3.1, 1.7, 5.3); a *= 0.5; } return s / 0.96875; }
+float wFbm3(vec3 p) { float s = 0.0, a = 0.5; for (int i = 0; i < 3; i++) { s += a * wNoise(p); p = p * 2.03 + vec3(3.1, 1.7, 5.3); a *= 0.5; } return s / 0.875; }
+`;
+
+const PATTERNS = {
+  // Worn York-stone flags with dark joints and an oily apron around the engine.
+  flags: /* glsl */`{
+    vec2 sz = vec2(0.92, 0.61);
+    vec2 q = lp.xz / sz; float row = floor(q.y);
+    q.x += wHash2(vec2(row, 7.0));
+    vec2 id = floor(q); vec2 fq = fract(q);
+    float rnd = wHash2(id);
+    vec2 e = min(fq, 1.0 - fq) * sz; float ed = min(e.x, e.y);
+    float jw = 0.004 + 0.004 * wNoise(lp * 5.0);
+    float joint = 1.0 - smoothstep(jw, jw + 0.007, ed);
+    vec3 stone = mix(vec3(0.16, 0.15, 0.135), vec3(0.30, 0.28, 0.245), rnd);
+    stone = mix(stone, stone * vec3(1.06, 0.97, 0.86), wHash2(id + 3.1));
+    stone *= 0.74 + 0.45 * wFbm3(lp * 2.2 + rnd * 20.0);
+    float edgeWear = 1.0 - smoothstep(0.0, 0.06, ed);
+    stone *= 1.0 - edgeWear * 0.25;
+    float crack = smoothstep(0.012, 0.0, abs(wFbm3(lp * 3.0 + rnd * 40.0) - 0.5)) * step(0.7, wHash2(id + 5.0));
+    col = mix(stone, vec3(0.05, 0.045, 0.04), max(joint, crack * 0.8));
+    wHgt -= crack * 0.0015;
+    wRgh += joint * 0.2 - 0.18 * smoothstep(0.45, 0.85, wFbm3(lp * 0.5));
+    wHgt += -joint * 0.003 + (wFbm3(lp * 11.0 + rnd) - 0.5) * 0.0012 - (1.0 - smoothstep(0.0, 0.05, ed)) * 0.0012;
+    vec2 dd = max(abs(lp.xz - vec2(-0.3, 0.35)) - vec2(1.9, 0.95), 0.0);
+    float oil = smoothstep(1.3, 0.0, length(dd)) * smoothstep(0.38, 0.7, wFbm3(lp * 1.6 + 5.0));
+    col = mix(col, vec3(0.025, 0.02, 0.016), oil * 0.85);
+    wRgh -= oil * 0.55;
+  }`,
+  // Red brick above a glazed tile dado, as in a Victorian engine house.
+  brick: /* glsl */`{
+    vec2 uv = lp.xy;
+    if (uv.y < 1.22) {
+      vec2 ts = vec2(0.1525);
+      vec2 q = uv / ts; vec2 id = floor(q); vec2 fq = fract(q);
+      vec2 e = min(fq, 1.0 - fq) * ts; float ed = min(e.x, e.y);
+      float grout = 1.0 - smoothstep(0.0015, 0.0032, ed);
+      vec3 tile = vec3(0.60, 0.56, 0.46) * (0.92 + 0.1 * wHash2(id));
+      if (id.y > 6.5) tile = vec3(0.09, 0.22, 0.15) * (0.9 + 0.2 * wHash2(id));
+      if (id.y < 0.5) tile = vec3(0.26, 0.13, 0.07) * (0.9 + 0.2 * wHash2(id));
+      col = mix(tile, vec3(0.30, 0.28, 0.25), grout);
+      wRgh += mix(-0.48, 0.3, grout);
+      wHgt += -grout * 0.0018 - (1.0 - smoothstep(0.0, 0.012, ed)) * 0.0008 + (wNoise(lp * 40.0) - 0.5) * 0.00015;
+    } else if (uv.y < 1.30) {
+      col = vec3(0.08, 0.2, 0.14); wRgh -= 0.45;
+    } else {
+      vec2 bs = vec2(0.230, 0.0762);
+      vec2 q = uv / bs; float row = floor(q.y); q.x += mod(row, 2.0) * 0.5;
+      vec2 id = floor(q); vec2 fq = fract(q); vec2 e = min(fq, 1.0 - fq) * bs; float ed = min(e.x, e.y);
+      float mortar = 1.0 - smoothstep(0.004, 0.0075, ed);
+      vec3 brick = mix(vec3(0.22, 0.085, 0.05), vec3(0.36, 0.15, 0.085), wHash2(id));
+      brick = mix(brick, vec3(0.17, 0.10, 0.08), step(0.92, wHash2(id + 9.0)));
+      brick *= 0.72 + 0.48 * wFbm3(lp * 7.0 + wHash2(id) * 10.0);
+      col = mix(brick, vec3(0.30, 0.28, 0.25), mortar);
+      wHgt += -mortar * 0.004 + (wFbm3(lp * 30.0) - 0.5) * 0.0012;
+      col = mix(col, col * 0.32, smoothstep(3.0, 6.4, uv.y) * 0.7);
+    }
+  }`,
+  // Dressed sandstone ashlar for the engine foundation.
+  stone: /* glsl */`{
+    vec2 bs = vec2(0.62, 0.29);
+    vec2 pc = vWNrm.y > 0.6 ? lp.xz : vec2(abs(vWNrm.x) > 0.6 ? lp.z : lp.x, lp.y);
+    vec2 q = pc / bs; float row = floor(q.y); q.x += wHash2(vec2(row, 1.0)) * 0.8;
+    vec2 id = floor(q); vec2 fq = fract(q); vec2 e = min(fq, 1.0 - fq) * bs; float ed = min(e.x, e.y);
+    float mortar = 1.0 - smoothstep(0.003, 0.007, ed);
+    vec3 st = mix(vec3(0.30, 0.26, 0.20), vec3(0.42, 0.36, 0.28), wHash2(id));
+    st *= 0.8 + 0.35 * wFbm3(lp * 4.0 + wHash2(id) * 7.0);
+    col = mix(st, vec3(0.26, 0.24, 0.21), mortar);
+    wHgt += -mortar * 0.005 + (wFbm3(lp * 25.0) - 0.5) * 0.0012;
+  }`,
+  // Mahogany cylinder lagging: staves around the Y axis of the lagging mesh.
+  wood: /* glsl */`{
+    float ang = atan(lp.z, lp.x);
+    float N = 30.0; float s = (ang / 6.2831853 + 0.5) * N; float sid = floor(s); float fs = fract(s);
+    float gap = 1.0 - smoothstep(0.0, 0.045, min(fs, 1.0 - fs));
+    float rnd = wHash2(vec2(sid, 2.0));
+    float grain = wFbm3(vec3(lp.y * 1.3 + rnd * 9.0, fs * 5.0 + rnd * 30.0, rnd * 5.0));
+    float lines = sin((fs * 11.0 + grain * 5.0 + lp.y * 0.6) * 6.2831) * 0.5 + 0.5;
+    vec3 wood = mix(vec3(0.16, 0.055, 0.025), vec3(0.34, 0.14, 0.065), rnd * 0.55 + lines * 0.45);
+    wood *= 0.82 + 0.34 * grain;
+    col = mix(wood, vec3(0.025, 0.012, 0.008), gap);
+    wHgt += -gap * 0.0012 + lines * 0.00015;
+    wRgh += gap * 0.3 + (1.0 - lines) * 0.05;
+  }`,
+  // Timber ceiling boards.
+  boards: /* glsl */`{
+    float w = 0.16; float b = lp.x / w; float id = floor(b); float fb = fract(b);
+    float gap = 1.0 - smoothstep(0.0, 0.04, min(fb, 1.0 - fb));
+    float rnd = wHash2(vec2(id, 4.0));
+    float grain = wFbm3(vec3(lp.z * 0.8, fb * 3.0 + rnd * 9.0, rnd));
+    col = mix(vec3(0.10, 0.07, 0.05), vec3(0.2, 0.14, 0.09), rnd * 0.6 + grain * 0.4);
+    col = mix(col, vec3(0.01), gap);
+  }`
+};
+
+const _matCache = [];
+function weathered(params, w = {}) {
+  const physical = params.clearcoat !== undefined || params.sheen !== undefined;
+  const m = physical ? new THREE.MeshPhysicalMaterial(params) : new THREE.MeshStandardMaterial(params);
+  const o = Object.assign({
+    grime: 0.4, grimeCol: [0.06, 0.05, 0.04], soot: 0.15, sootCol: [0.018, 0.017, 0.016], streak: 0.3, dust: 0.0,
+    chip: 0.0, chipCol: [0.42, 0.41, 0.39], scale: 1.0, seed: _matCache.length * 1.37, bump: 0.0004, bscale: 70.0,
+    chipD: 0.00025, vary: 0.15, rvary: 0.12, oily: 0.15, pattern: ''
+  }, w);
+  const f = (v) => (+v).toFixed(6);
+  const v3 = (a) => `vec3(${f(a[0])}, ${f(a[1])}, ${f(a[2])})`;
+  const defs = `
+#define W_SCALE ${f(o.scale)}
+#define W_SEED vec3(${f(o.seed * 1.7)}, ${f(o.seed * 3.1)}, ${f(o.seed * 0.7)})
+#define W_GRIME ${f(o.grime)}
+#define W_GRIMECOL ${v3(o.grimeCol)}
+#define W_SOOT ${f(o.soot)}
+#define W_SOOTCOL ${v3(o.sootCol)}
+#define W_STREAK ${f(o.streak)}
+#define W_DUST ${f(o.dust)}
+#define W_CHIP ${f(o.chip)}
+#define W_CHIPCOL ${v3(o.chipCol)}
+#define W_CHIPD ${f(o.chipD)}
+#define W_BUMP ${f(o.bump)}
+#define W_BSCALE ${f(o.bscale)}
+#define W_VAR ${f(o.vary)}
+#define W_RVAR ${f(o.rvary)}
+#define W_OILY ${f(o.oily)}
+`;
+  const pattern = o.pattern ? PATTERNS[o.pattern] : '';
+  const key = 'w' + _matCache.length;
+  m.onBeforeCompile = (sh) => {
+    sh.vertexShader = sh.vertexShader
+      .replace('#include <common>', '#include <common>\nvarying vec3 vWPos;\nvarying vec3 vWNrm;')
+      .replace('#include <begin_vertex>', `#include <begin_vertex>
+        vWPos = transformed;
+        vWNrm = normalize(mat3(modelMatrix) * objectNormal);`);
+    sh.fragmentShader = sh.fragmentShader
+      .replace('#include <common>', '#include <common>\n' + defs + NOISE_GLSL)
+      .replace('#include <color_fragment>', `#include <color_fragment>
+        vec3 lp = vWPos;
+        vec3 wp = lp * W_SCALE + W_SEED;
+        float wFine = wNoise(wp * 38.0);
+        float wBroad = wFbm(wp * 1.3);
+        float wGrime = smoothstep(0.42, 0.78, wBroad) * W_GRIME;
+        float wStreak = smoothstep(0.52, 0.82, wFbm3(vec3(wp.x * 9.0, wp.y * 0.7, wp.z * 9.0) + 4.0)) * W_STREAK;
+        float wSoot = smoothstep(0.32, 0.85, wFbm3(wp * 0.9 + 9.0)) * W_SOOT;
+        float wUp = clamp(vWNrm.y, 0.0, 1.0);
+        float wDust = smoothstep(0.55, 0.98, wUp) * smoothstep(0.3, 0.75, wFbm3(wp * 4.0 + 2.0)) * W_DUST;
+        float wChip = smoothstep(0.735, 0.75, wFbm3(wp * 24.0 + 13.0)) * smoothstep(0.45, 0.7, wFbm3(wp * 2.0 + 21.0)) * W_CHIP;
+        float wHgt = 0.0, wRgh = 0.0, wMtl = 0.0;
+        vec3 col = diffuseColor.rgb;
+        ${pattern}
+        col *= 1.0 + (wFine - 0.5) * W_VAR;
+        col = mix(col, W_GRIMECOL, clamp(wGrime * 0.55 + wStreak * 0.45, 0.0, 1.0));
+        col = mix(col, W_SOOTCOL, wSoot);
+        col = mix(col, W_CHIPCOL, wChip);
+        col = mix(col, vec3(0.40, 0.38, 0.35), wDust * 0.6);
+        diffuseColor.rgb = col;`)
+      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
+        roughnessFactor = clamp(roughnessFactor + wRgh + wGrime * 0.12 + wSoot * 0.4 + wDust * 0.35 - wStreak * W_OILY + (wFine - 0.5) * W_RVAR, 0.035, 1.0);
+        roughnessFactor = mix(roughnessFactor, 0.3, wChip);`)
+      .replace('#include <metalnessmap_fragment>', `#include <metalnessmap_fragment>
+        metalnessFactor = clamp(metalnessFactor + wMtl, 0.0, 1.0);
+        metalnessFactor = mix(metalnessFactor, 1.0, wChip);
+        metalnessFactor *= 1.0 - clamp(wSoot * 0.75 + wDust * 0.8 + wGrime * 0.2, 0.0, 0.95);`)
+      .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
+        {
+          vec3 bp = wp * W_BSCALE;
+          float aa = 1.0 - smoothstep(0.35, 1.2, length(fwidth(bp)));
+          float wH = (wFbm3(bp) - 0.5) * W_BUMP * aa + wHgt - wChip * W_CHIPD;
+          vec3 dpx = dFdx(-vViewPosition), dpy = dFdy(-vViewPosition);
+          float dhx = dFdx(wH), dhy = dFdy(wH);
+          vec3 r1 = cross(dpy, normal), r2 = cross(normal, dpx);
+          float det = dot(dpx, r1);
+          vec3 grad = sign(det) * (dhx * r1 + dhy * r2);
+          normal = normalize(abs(det) * normal - grad);
+        }`);
+  };
+  m.customProgramCacheKey = () => key;
+  _matCache.push(m);
+  return m;
+}
+
+/* ===================================================================================
+   MATERIAL LIBRARY
+   =================================================================================== */
+const M = {};
+function buildMaterials() {
+  // Brunswick-green engine enamel, well kept but with oily grime in the corners.
+  M.paint = weathered({ color: 0x1b3a29, roughness: 0.38, metalness: 0.0, clearcoat: 0.4, clearcoatRoughness: 0.32 },
+    { grime: 0.55, soot: 0.22, streak: 0.5, dust: 0.35, chip: 0.4, bump: 0.00035, bscale: 50, oily: 0.18 });
+  M.paintMove = weathered({ color: 0x1c3b2a, roughness: 0.36, metalness: 0.0, clearcoat: 0.45, clearcoatRoughness: 0.3 },
+    { grime: 0.45, soot: 0.15, streak: 0.35, dust: 0.0, chip: 0.3, bump: 0.0003, bscale: 50 });
+  M.paintSooty = weathered({ color: 0x1a3627, roughness: 0.45, metalness: 0.0, clearcoat: 0.25, clearcoatRoughness: 0.45 },
+    { grime: 0.6, soot: 0.6, streak: 0.6, dust: 0.3, chip: 0.45, bump: 0.0004, bscale: 45, sootCol: [0.012, 0.012, 0.011] });
+  M.red = weathered({ color: 0x7a1510, roughness: 0.4, clearcoat: 0.4, clearcoatRoughness: 0.35 },
+    { grime: 0.5, soot: 0.2, chip: 0.35, streak: 0.2 });
+  M.black = weathered({ color: 0x151413, roughness: 0.55, metalness: 0.25 },
+    { grime: 0.5, soot: 0.75, streak: 0.5, dust: 0.45, chip: 0.2, chipCol: [0.3, 0.27, 0.24], bump: 0.0006, sootCol: [0.01, 0.01, 0.01] });
+  M.steel = weathered({ color: 0xcfccc6, roughness: 0.17, metalness: 1.0 },
+    { grime: 0.28, grimeCol: [0.16, 0.14, 0.11], soot: 0.1, streak: 0.3, oily: 0.08, vary: 0.05, rvary: 0.09, bump: 0.00004, bscale: 220 });
+  M.steelMove = weathered({ color: 0xd2cfc9, roughness: 0.15, metalness: 1.0 },
+    { grime: 0.2, grimeCol: [0.17, 0.15, 0.12], soot: 0.06, streak: 0.2, oily: 0.08, vary: 0.05, rvary: 0.08, bump: 0.00003, bscale: 220 });
+  M.darkSteel = weathered({ color: 0x67635e, roughness: 0.38, metalness: 1.0 },
+    { grime: 0.45, grimeCol: [0.10, 0.075, 0.05], soot: 0.3, streak: 0.3, vary: 0.12, bump: 0.0002, bscale: 90 });
+  M.iron = weathered({ color: 0x86827c, roughness: 0.42, metalness: 1.0 },
+    { grime: 0.35, grimeCol: [0.12, 0.09, 0.06], soot: 0.2, vary: 0.1, bump: 0.0004, bscale: 60 });
+  M.brass = weathered({ color: 0xdcb066, roughness: 0.24, metalness: 1.0 },
+    { grime: 0.38, grimeCol: [0.20, 0.15, 0.07], soot: 0.12, streak: 0.25, vary: 0.08, rvary: 0.12, bump: 0.00006, bscale: 160 });
+  M.bronze = weathered({ color: 0xb98049, roughness: 0.3, metalness: 1.0 },
+    { grime: 0.4, grimeCol: [0.16, 0.1, 0.05], soot: 0.15, vary: 0.1 });
+  M.copper = weathered({ color: 0xc47a4d, roughness: 0.3, metalness: 1.0 },
+    { grime: 0.55, grimeCol: [0.14, 0.07, 0.04], soot: 0.3, streak: 0.4, vary: 0.12 });
+  M.whiteMetal = weathered({ color: 0xbab7b0, roughness: 0.28, metalness: 1.0 }, { grime: 0.35, soot: 0.1 });
+  M.gold = weathered({ color: 0xc9a14c, roughness: 0.32, metalness: 0.7 }, { grime: 0.3, soot: 0.1, streak: 0.2 });
+  M.wood = weathered({ color: 0xffffff, roughness: 0.42, clearcoat: 0.7, clearcoatRoughness: 0.22 },
+    { pattern: 'wood', grime: 0.35, soot: 0.18, streak: 0.25, vary: 0.05, bump: 0.0001 });
+  M.stone = weathered({ color: 0xffffff, roughness: 0.86 },
+    { pattern: 'stone', grime: 0.55, soot: 0.25, streak: 0.5, dust: 0.3, vary: 0.1, bump: 0.0008, bscale: 30 });
+  M.floor = weathered({ color: 0xffffff, roughness: 0.78 },
+    { pattern: 'flags', grime: 0.45, soot: 0.12, streak: 0.0, vary: 0.08, bump: 0.0, oily: 0.0, scale: 0.6 });
+  M.wall = weathered({ color: 0xffffff, roughness: 0.62 },
+    { pattern: 'brick', grime: 0.3, soot: 0.25, streak: 0.45, vary: 0.06, bump: 0.0, scale: 0.5 });
+  M.ceiling = weathered({ color: 0xffffff, roughness: 0.8 }, { pattern: 'boards', grime: 0.4, soot: 0.6, streak: 0.3 });
+  M.glass = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.04, metalness: 0, transparent: true, opacity: 0.16, clearcoat: 1, depthWrite: false });
+  M.enamelWhite = new THREE.MeshStandardMaterial({ color: 0xe8e2d4, roughness: 0.25 });
+}
+
+/* ===================================================================================
+   GEOMETRY HELPERS
+   =================================================================================== */
+// Lathe with per-segment normals and an auto-smooth angle (like Blender's "Shade Auto Smooth").
+// Profile is [[radius, height], ...] travelling anticlockwise in (r, y) so normals face out.
+function revolve(pts, segs = 48, smoothDeg = 40, flat = false, phiLen = TAU) {
+  const n = pts.length, segN = [];
+  for (let i = 0; i < n - 1; i++) {
+    const dr = pts[i + 1][0] - pts[i][0], dy = pts[i + 1][1] - pts[i][1];
+    const l = Math.hypot(dr, dy) || 1;
+    segN.push([dy / l, -dr / l]);
+  }
+  const cosT = Math.cos(smoothDeg * Math.PI / 180);
+  const vN = (s, o) => {
+    if (o < 0 || o >= n - 1) return segN[s];
+    const A = segN[s], B = segN[o];
+    if (A[0] * B[0] + A[1] * B[1] > cosT) { const x = A[0] + B[0], y = A[1] + B[1], l = Math.hypot(x, y) || 1; return [x / l, y / l]; }
+    return A;
+  };
+  const pos = [], nor = [], uv = [], idx = [];
+  let vlen = 0;
+  for (let s = 0; s < n - 1; s++) {
+    const a = pts[s], b = pts[s + 1];
+    const segLen = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    if (segLen < 1e-7) continue;
+    const na = vN(s, s - 1), nb = vN(s, s + 1);
+    const base = pos.length / 3;
+    for (let j = 0; j <= segs; j++) {
+      const phi = j / segs * phiLen, sn = Math.sin(phi), cs = Math.cos(phi);
+      pos.push(a[0] * sn, a[1], a[0] * cs); nor.push(na[0] * sn, na[1], na[0] * cs); uv.push(j / segs, vlen);
+      pos.push(b[0] * sn, b[1], b[0] * cs); nor.push(nb[0] * sn, nb[1], nb[0] * cs); uv.push(j / segs, vlen + segLen);
+    }
+    for (let j = 0; j < segs; j++) { const i0 = base + j * 2; idx.push(i0, i0 + 2, i0 + 1, i0 + 2, i0 + 3, i0 + 1); }
+    vlen += segLen;
+  }
+  let g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3));
+  g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+  g.setIndex(idx);
+  if (flat) { g = g.toNonIndexed(); g.computeVertexNormals(); }
+  return g;
+}
+const rbox = (w, h, d, r = 0.01, seg = 3) => new RoundedBoxGeometry(w, h, d, seg, Math.min(r, Math.min(w, h, d) / 2 - 1e-4));
+const disc = (r, t, ch = 0.006, segs = 48) => revolve([[0, -t / 2], [r - ch, -t / 2], [r, -t / 2 + ch], [r, t / 2 - ch], [r - ch, t / 2], [0, t / 2]], segs, 30);
+const rod = (r, len, segs = 24, ch = 0.002) => revolve([[0, 0], [r - ch, 0], [r, ch], [r, len - ch], [r - ch, len], [0, len]], segs, 30);
+const ring = (r0, r1, t, segs = 48, ch = 0.003) => revolve([[r0, -t / 2], [r1 - ch, -t / 2], [r1, -t / 2 + ch], [r1, t / 2 - ch], [r1 - ch, t / 2], [r0, t / 2], [r0, -t / 2]], segs, 30);
+
+const ni = (g) => g.index ? g.toNonIndexed() : g;
+const _gc = new Map();
+function cached(key, make) { if (!_gc.has(key)) _gc.set(key, make()); return _gc.get(key); }
+// Washer, chamfered hex nut and the stud end poking through, built along +Y from y=0.
+function nutGeo(af) {
+  return cached('nut' + af, () => {
+    const Rr = af / Math.sqrt(3), h = af * 0.8, ch = af * 0.13, wt = af * 0.11;
+    const washer = ni(revolve([[0, 0], [Rr * 1.22, 0], [Rr * 1.22, wt], [0, wt]], 20, 30));
+    const hex = revolve([[0, wt], [Rr - ch, wt], [Rr, wt + ch * 0.8], [Rr, wt + h - ch * 0.8], [Rr - ch, wt + h], [0, wt + h]], 6, 0, true);
+    const sr = af * 0.29;
+    const stud = ni(revolve([[0, wt + h], [sr, wt + h], [sr, wt + h + af * 0.22], [sr * 0.75, wt + h + af * 0.3], [0, wt + h + af * 0.3]], 12, 40));
+    return mergeGeometries([washer, hex, stud]);
+  });
+}
+function oilCupGeo(s = 1) {
+  return cached('oil' + s, () => revolve([[0, 0], [0.022, 0], [0.022, 0.018], [0.013, 0.026], [0.013, 0.04], [0.028, 0.05], [0.031, 0.088],
+    [0.027, 0.093], [0.033, 0.098], [0.033, 0.113], [0.02, 0.122], [0.008, 0.126], [0.008, 0.14], [0, 0.142]].map(([r, y]) => [r * s, y * s]), 28, 32));
+}
+
+/* Collects geometry by material in a part's local frame and merges it into one mesh per material. */
+const _m4 = new THREE.Matrix4(), _q = new THREE.Quaternion(), _q2 = new THREE.Quaternion(), _eu = new THREE.Euler(), _sv = new V3(), _pv = new V3();
+const UP = new V3(0, 1, 0);
+class Asm {
+  constructor() { this.bins = new Map(); }
+  push(geo, mat, m) {
+    let g = geo.index ? geo.toNonIndexed() : geo.clone();
+    g.applyMatrix4(m);
+    for (const k of Object.keys(g.attributes)) if (k !== 'position' && k !== 'normal' && k !== 'uv') g.deleteAttribute(k);
+    if (!g.attributes.uv) g.setAttribute('uv', new THREE.Float32BufferAttribute(new Float32Array(g.attributes.position.count * 2), 2));
+    if (!g.attributes.normal) g.computeVertexNormals();
+    if (!this.bins.has(mat)) this.bins.set(mat, []);
+    this.bins.get(mat).push(g);
+    return this;
+  }
+  add(geo, mat, p = [0, 0, 0], r = [0, 0, 0], s = [1, 1, 1]) {
+    _m4.compose(_pv.set(p[0], p[1], p[2]), _q.setFromEuler(_eu.set(r[0], r[1], r[2])), _sv.set(s[0], s[1], s[2]));
+    return this.push(geo, mat, _m4);
+  }
+  // Place geometry built along +Y so that +Y points along `d`, spun about its own axis.
+  dir(geo, mat, p, d, spin = 0, s = [1, 1, 1]) {
+    const dv = new V3(d[0], d[1], d[2]).normalize();
+    _q.setFromUnitVectors(UP, dv); _q2.setFromAxisAngle(UP, spin); _q.multiply(_q2);
+    _m4.compose(_pv.set(p[0], p[1], p[2]), _q, _sv.set(s[0], s[1], s[2]));
+    return this.push(geo, mat, _m4);
+  }
+  nut(mat, p, d, af = 0.03) { return this.dir(nutGeo(af), mat, p, d, rand() * TAU); }
+  // Ring of nuts on a face whose outward normal is d, centred at c.
+  bolts(mat, c, d, count, radius, af = 0.03, a0 = 0) {
+    const dv = new V3(...d).normalize();
+    const u = new V3().crossVectors(dv, Math.abs(dv.y) < 0.9 ? UP : new V3(1, 0, 0)).normalize();
+    const v = new V3().crossVectors(dv, u);
+    for (let i = 0; i < count; i++) {
+      const a = a0 + i / count * TAU;
+      const p = new V3(...c).addScaledVector(u, Math.cos(a) * radius).addScaledVector(v, Math.sin(a) * radius);
+      this.nut(mat, [p.x, p.y, p.z], d, af);
+    }
+    return this;
+  }
+  build(parent, cast = true) {
+    for (const [mat, list] of this.bins) {
+      const g = mergeGeometries(list, false);
+      g.computeBoundingSphere();
+      const mesh = new THREE.Mesh(g, mat);
+      mesh.castShadow = cast; mesh.receiveShadow = true;
+      parent.add(mesh);
+    }
+    this.bins.clear();
+    return parent;
+  }
+}
+const RX = [Math.PI / 2, 0, 0];     // +Y → +Z
+const RZn = [0, 0, -Math.PI / 2];   // +Y → +X
+const RZp = [0, 0, Math.PI / 2];    // +Y → −X
+
+/* ===================================================================================
+   CANVAS TEXTURES (only where lettering is needed)
+   =================================================================================== */
+function canvasTex(w, h, draw, srgb = true) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c);
+  if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+  t.anisotropy = 8;
+  return t;
+}
+function speckle(g, w, h, n, a, col) { for (let i = 0; i < n; i++) { g.fillStyle = `rgba(${col},${rand() * a})`; const s = rand() * 3 + 0.5; g.fillRect(rand() * w, rand() * h, s, s); } }
+
+const GAUGE_A0 = Math.PI * 0.75, GAUGE_A1 = Math.PI * 2.25;
+function gaugeDial() {
+  return canvasTex(512, 512, (g) => {
+    const gr = g.createRadialGradient(256, 220, 30, 256, 256, 256);
+    gr.addColorStop(0, '#f2e9d0'); gr.addColorStop(1, '#cdbd96');
+    g.fillStyle = gr; g.fillRect(0, 0, 512, 512);
+    g.strokeStyle = '#1b1612'; g.fillStyle = '#1b1612'; g.lineCap = 'butt';
+    g.strokeStyle = '#8f1b12'; g.lineWidth = 14; g.beginPath();
+    g.arc(256, 256, 214, GAUGE_A0 + (GAUGE_A1 - GAUGE_A0) * 0.75, GAUGE_A1); g.stroke();
+    g.strokeStyle = '#1b1612';
+    for (let v = 0; v <= 160; v += 5) {
+      const a = GAUGE_A0 + (GAUGE_A1 - GAUGE_A0) * v / 160, major = v % 20 === 0;
+      const r0 = major ? 188 : 204, r1 = 222;
+      g.lineWidth = major ? 6 : 2.4; g.beginPath();
+      g.moveTo(256 + Math.cos(a) * r0, 256 + Math.sin(a) * r0); g.lineTo(256 + Math.cos(a) * r1, 256 + Math.sin(a) * r1); g.stroke();
+      if (major) { g.font = 'bold 30px Georgia'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(v), 256 + Math.cos(a) * 155, 256 + Math.sin(a) * 155); }
+    }
+    g.font = 'italic 26px Georgia'; g.textAlign = 'center'; g.fillText('Steam', 256, 330);
+    g.font = '15px Georgia'; g.fillText('LBS. ON SQ. INCH', 256, 362);
+    g.font = '12px Georgia'; g.fillText('ALDERWORTH & CO. · HALIFAX', 256, 395);
+    speckle(g, 512, 512, 900, 0.12, '60,40,20');
+    const v = g.createRadialGradient(256, 256, 160, 256, 256, 256); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(60,40,15,0.35)');
+    g.fillStyle = v; g.fillRect(0, 0, 512, 512);
+  });
+}
+// Oval maker's plate: colour, roughness and metalness maps share one layout.
+function makerPlate() {
+  const draw = (mode) => (g, w, h) => {
+    const cx = w / 2, cy = h / 2;
+    const ell = (rx, ry) => { g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, 0, TAU); };
+    const metal = mode === 'color' ? '#d9b46a' : mode === 'rough' ? '#3a3a3a' : '#ffffff';
+    const paint = mode === 'color' ? '#4a0f0c' : mode === 'rough' ? '#8c8c8c' : '#000000';
+    g.fillStyle = metal; ell(w / 2 - 2, h / 2 - 2); g.fill();
+    g.fillStyle = paint; ell(w / 2 - 34, h / 2 - 30); g.fill();
+    g.strokeStyle = metal; g.lineWidth = 7; ell(w / 2 - 50, h / 2 - 44); g.stroke();
+    g.fillStyle = metal; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.font = 'bold 74px Georgia'; g.fillText('ALDERWORTH & Cº', cx, cy - 58);
+    g.font = 'italic 46px Georgia'; g.fillText('Engineers', cx, cy + 10);
+    g.font = 'bold 44px Georgia'; g.fillText('HALIFAX  ·  1889  ·  Nº 214', cx, cy + 72);
+    if (mode === 'color') { speckle(g, w, h, 3000, 0.25, '20,10,5'); }
+  };
+  const color = canvasTex(1024, 512, draw('color'));
+  const rough = canvasTex(1024, 512, draw('rough'), false);
+  const metal = canvasTex(1024, 512, draw('metal'), false);
+  return new THREE.MeshStandardMaterial({ map: color, roughnessMap: rough, metalnessMap: metal, metalness: 1, roughness: 1, bumpMap: metal, bumpScale: 1.2, transparent: true, alphaTest: 0.5 });
+}
+function beltTexture() {
+  const t = canvasTex(1024, 64, (g, w, h) => {
+    const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#3a2414'); gr.addColorStop(0.5, '#5a3a22'); gr.addColorStop(1, '#3a2414');
+    g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 260; i++) { g.strokeStyle = `rgba(20,10,4,${rand() * 0.25})`; g.lineWidth = 1; const x = rand() * w; g.beginPath(); g.moveTo(x, 0); g.lineTo(x + rand() * 40 - 20, h); g.stroke(); }
+    speckle(g, w, h, 1200, 0.25, '15,8,3');
+    g.fillStyle = '#24160c'; g.fillRect(480, 0, 70, h);
+    g.fillStyle = '#9a8a6a'; for (let i = 0; i < 3; i++) for (let j = 0; j < 2; j++) { g.beginPath(); g.arc(492 + j * 44, 14 + i * 18, 3.2, 0, TAU); g.fill(); }
+  });
+  t.wrapS = THREE.RepeatWrapping; t.wrapT = THREE.ClampToEdgeWrapping;
+  return t;
+}
+function windowGlassTex() {
+  return canvasTex(256, 512, (g, w, h) => {
+    const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#fbf4e6'); gr.addColorStop(0.65, '#efe2c8'); gr.addColorStop(1, '#d9cbb0');
+    g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 40; i++) { g.fillStyle = `rgba(120,105,80,${rand() * 0.18})`; g.fillRect(Math.floor(rand() * 4) * 64, Math.floor(rand() * 8) * 64, 64, 64); }
+    for (let i = 0; i < 160; i++) { g.fillStyle = `rgba(90,80,60,${rand() * 0.1})`; g.beginPath(); g.arc(rand() * w, h * (0.5 + rand() * 0.5), rand() * 30, 0, TAU); g.fill(); }
+  });
+}
+function puffTexture() {
+  const t = canvasTex(128, 128, (g, w, h) => {
+    for (let i = 0; i < 26; i++) {
+      const x = 64 + (rand() - 0.5) * 50, y = 64 + (rand() - 0.5) * 50, r = 14 + rand() * 30;
+      const gr = g.createRadialGradient(x, y, 0, x, y, r);
+      gr.addColorStop(0, 'rgba(255,255,255,0.18)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    }
+    g.globalCompositeOperation = 'destination-in';
+    const m = g.createRadialGradient(64, 64, 10, 64, 64, 64); m.addColorStop(0, 'rgba(0,0,0,1)'); m.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = m; g.fillRect(0, 0, w, h);
+  }, false);
+  return t;
+}
+
+/* ===================================================================================
+   EXPLODED-VIEW PARTS
+   =================================================================================== */
+const engine = new THREE.Group();
+scene.add(engine);
+const parts = [];
+function part(name, offset, delay = 0, anchor = null) {
+  const wrap = new THREE.Group(); wrap.name = name;
+  const inner = new THREE.Group();
+  wrap.add(inner); engine.add(wrap);
+  const p = { name, wrap, inner, offset: new V3(...offset), delay, anchor: anchor ? new V3(...anchor) : null, el: null };
+  parts.push(p);
+  return inner;
+}
+
+/* ===================================================================================
+   ENGINE HOUSE
+   =================================================================================== */
+const ROOM = { x0: -4.5, x1: 6.0, z0: -3.5, z1: 6.0, h: 6.5 };
+const LEFT_WINDOWS = [-1.8, 0.6, 3.0];
+const BACK_WINDOWS = [-2.4, 0.4, 3.2];
+const WIN = { w: 1.3, sill: 2.15, spring: 4.25 };
+const SUN_DIR = new V3(0.82, -0.5, -0.24).normalize();   // direction the sunlight travels
+
+function wallGeo(len, height, thick, windows) {
+  const s = new THREE.Shape();
+  s.moveTo(0, 0); s.lineTo(len, 0); s.lineTo(len, height); s.lineTo(0, height); s.closePath();
+  for (const c of windows) {
+    const hp = new THREE.Path(), x0 = c - WIN.w / 2, x1 = c + WIN.w / 2;
+    hp.moveTo(x0, WIN.sill); hp.lineTo(x1, WIN.sill); hp.lineTo(x1, WIN.spring);
+    hp.absarc(c, WIN.spring, WIN.w / 2, 0, Math.PI, false); hp.lineTo(x0, WIN.sill);
+    s.holes.push(hp);
+  }
+  return new THREE.ExtrudeGeometry(s, { depth: thick, bevelEnabled: false, curveSegments: 28 });
+}
+// Window: emissive glass + cast-iron glazing bars that throw patterned shadows.
+function windowUnit(glassMat, barMat, c) {
+  const asm = new Asm();
+  const r = WIN.w / 2, bw = 0.022;
+  for (let i = -2; i <= 2; i++) {
+    const dx = i * WIN.w / 6, top = WIN.spring + Math.sqrt(Math.max(0, r * r - dx * dx));
+    const hgt = top - WIN.sill;
+    asm.add(rbox(bw, hgt, 0.035, 0.004, 1), barMat, [c + dx, WIN.sill + hgt / 2, 0.12]);
+  }
+  for (let y = WIN.sill + 0.42; y < WIN.spring + r - 0.08; y += 0.42) {
+    const half = y <= WIN.spring ? r : Math.sqrt(Math.max(0, r * r - (y - WIN.spring) ** 2));
+    asm.add(rbox(half * 2, bw, 0.035, 0.004, 1), barMat, [c, y, 0.12]);
+  }
+  const s = new THREE.Shape();
+  s.moveTo(c - r, WIN.sill); s.lineTo(c + r, WIN.sill); s.lineTo(c + r, WIN.spring); s.absarc(c, WIN.spring, r, 0, Math.PI, false); s.closePath();
+  const sg = new THREE.ShapeGeometry(s, 24);
+  // remap UVs to 0..1 over the opening
+  const uv = sg.attributes.uv, p = sg.attributes.position;
+  for (let i = 0; i < uv.count; i++) uv.setXY(i, (p.getX(i) - (c - r)) / (2 * r), (p.getY(i) - WIN.sill) / (WIN.spring + r - WIN.sill));
+  const glass = new THREE.Mesh(sg, glassMat); glass.position.z = 0.1;
+  return { asm, glass };
+}
+
+function buildRoom() {
+  const room = new THREE.Group(); scene.add(room);
+  const T = 0.4;
+  // floor
+  const fg = new THREE.PlaneGeometry(ROOM.x1 - ROOM.x0, ROOM.z1 - ROOM.z0, 1, 1); fg.rotateX(-Math.PI / 2);
+  fg.translate((ROOM.x0 + ROOM.x1) / 2, 0, (ROOM.z0 + ROOM.z1) / 2);
+  const floor = new THREE.Mesh(fg, M.floor); floor.receiveShadow = true; room.add(floor);
+
+  const glassTex = windowGlassTex();
+  const glassMat = new THREE.MeshBasicMaterial({ map: glassTex, color: new THREE.Color(2.4, 2.25, 2.0), side: THREE.DoubleSide, fog: false });
+  const glassMatBack = new THREE.MeshBasicMaterial({ map: glassTex, color: new THREE.Color(1.25, 1.3, 1.4), side: THREE.DoubleSide, fog: false });
+  const barMat = M.black;
+
+  const mkWall = (len, wins, pos, rotY, gm) => {
+    const g = new THREE.Group(); g.position.set(...pos); g.rotation.y = rotY; room.add(g);
+    const w = new THREE.Mesh(wallGeo(len, ROOM.h, T, wins), M.wall); w.castShadow = true; w.receiveShadow = true; g.add(w);
+    for (const c of wins) { const u = windowUnit(gm, barMat, c); u.asm.build(g); u.glass.castShadow = false; g.add(u.glass); }
+    return g;
+  };
+  // back wall (inner face z = z0), shape x → world x
+  mkWall(ROOM.x1 - ROOM.x0, BACK_WINDOWS.map((x) => x - ROOM.x0), [ROOM.x0, 0, ROOM.z0 - T], 0, glassMatBack);
+  // left wall (inner face x = x0), shape x → world −z starting at z1
+  mkWall(ROOM.z1 - ROOM.z0, LEFT_WINDOWS.map((z) => ROOM.z1 - z), [ROOM.x0 - T, 0, ROOM.z1], Math.PI / 2, glassMat);
+  // right wall (inner face x = x1), shape x → world +z from z0
+  mkWall(ROOM.z1 - ROOM.z0, [], [ROOM.x1 + T, 0, ROOM.z0], -Math.PI / 2, glassMat);
+  // front wall (inner face z = z1), shape x → world −x from x1
+  mkWall(ROOM.x1 - ROOM.x0, [], [ROOM.x1, 0, ROOM.z1 + T], Math.PI, glassMat);
+
+  // ceiling, roof lantern and iron trusses
+  const cg = new THREE.PlaneGeometry(ROOM.x1 - ROOM.x0 + 1, ROOM.z1 - ROOM.z0 + 1); cg.rotateX(Math.PI / 2);
+  cg.translate((ROOM.x0 + ROOM.x1) / 2, ROOM.h, (ROOM.z0 + ROOM.z1) / 2);
+  const ceil = new THREE.Mesh(cg, M.ceiling); ceil.castShadow = true; ceil.receiveShadow = true; room.add(ceil);
+  const lantern = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 1.8), new THREE.MeshBasicMaterial({ color: new THREE.Color(1.5, 1.6, 1.75), fog: false }));
+  lantern.rotation.x = Math.PI / 2; lantern.position.set(-0.3, ROOM.h - 0.01, 0.3); room.add(lantern);
+  const ta = new Asm();
+  for (const z of [-2.2, 0.3, 2.8, 5.0]) {
+    ta.add(rbox(ROOM.x1 - ROOM.x0, 0.28, 0.14, 0.01, 1), M.black, [(ROOM.x0 + ROOM.x1) / 2, ROOM.h - 0.25, z]);
+    ta.add(rbox(ROOM.x1 - ROOM.x0, 0.02, 0.26, 0.005, 1), M.black, [(ROOM.x0 + ROOM.x1) / 2, ROOM.h - 0.4, z]);
+  }
+  // pendant lamps
+  for (const [x, z] of [[-1.7, -1.3], [1.5, -1.2]]) {
+    ta.add(rod(0.006, 1.6, 8), M.black, [x, ROOM.h - 1.6, z]);
+    ta.add(revolve([[0.03, 0.0], [0.05, -0.02], [0.24, -0.16], [0.25, -0.18], [0.245, -0.185], [0.23, -0.17], [0.045, -0.035], [0.03, -0.03]], 40, 30), M.paint, [x, ROOM.h - 1.6, z]);
+  }
+  ta.build(room);
+  const bulbMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(6, 4.2, 2.2) });
+  for (const [x, z] of [[-1.7, -1.3], [1.5, -1.2]]) {
+    const b = new THREE.Mesh(new THREE.SphereGeometry(0.045, 16, 12), bulbMat); b.position.set(x, ROOM.h - 1.68, z); room.add(b);
+    const pl = new THREE.PointLight(0xffb066, 6, 9, 2); pl.position.set(x, ROOM.h - 1.75, z); room.add(pl);
+  }
+  return room;
+}
+
+/* ===================================================================================
+   THE ENGINE
+   =================================================================================== */
+const anim = {};   // animated groups
+
+function buildFoundation() {
+  const a = new Asm();
+  a.add(rbox(3.7, 0.53, 1.02, 0.02), M.stone, [-0.35, 0.265, 0.06]);
+  a.add(rbox(3.78, 0.055, 1.1, 0.012), M.stone, [-0.35, 0.5525, 0.06]);
+  a.add(rbox(0.78, 0.67, 0.42, 0.02), M.stone, [KX, 0.335, 1.38]);
+  a.add(rbox(0.86, 0.055, 0.5, 0.012), M.stone, [KX, 0.6925, 1.38]);
+  // drain gully in the floor
+  a.add(rbox(0.5, 0.02, 0.18, 0.005), M.darkSteel, [-1.45, 0.006, 0.86]);
+  a.build(engine);
+}
+
+function buildBed() {
+  const a = new Asm(), P = M.paint;
+  a.add(rbox(3.1, 0.24, 0.46, 0.035), P, [-0.42, 0.72, 0]);
+  a.add(rbox(3.2, 0.04, 0.62, 0.012), P, [-0.42, 0.60, 0]);
+  a.add(rbox(3.14, 0.045, 0.52, 0.014), P, [-0.42, 0.84, 0]);
+  a.add(rbox(3.12, 0.022, 0.475, 0.008), P, [-0.42, 0.67, 0]);
+  for (let x = -1.85; x <= 0.6; x += 0.42) for (const z of [-0.236, 0.236]) a.add(rbox(0.045, 0.2, 0.03, 0.01), P, [x, 0.72, z]);
+  for (let x = -1.9; x <= 1.1; x += 0.5) for (const z of [-0.28, 0.28]) a.nut(M.darkSteel, [x, 0.62, z], [0, 1, 0], 0.034);
+  // crank-end bracket carrying the main bearing
+  a.add(rbox(0.52, 0.26, 0.34, 0.03), P, [KX, 0.73, 0.32]);
+  a.add(rbox(0.6, 0.04, 0.42, 0.012), P, [KX, 0.60, 0.34]);
+  // cylinder saddle
+  a.add(rbox(0.62, 0.17, 0.4, 0.03), P, [CYLX, 0.91, 0]);
+  for (const x of [CYLX - 0.25, CYLX + 0.25]) for (const z of [-0.17, 0.17]) a.nut(M.darkSteel, [x, 0.8625, z], [0, 1, 0], 0.03);
+  // crosshead guide bed and the lower slide bar
+  a.add(rbox(1.0, 0.2, 0.26, 0.025), P, [-0.35, 0.955, 0]);
+  a.add(rbox(0.98, 0.045, 0.13, 0.006), M.steel, [-0.35, 1.0775, 0]);
+  // guide posts
+  for (const x of [-0.87, 0.17]) for (const z of [-0.12, 0.12]) a.add(rbox(0.07, 0.37, 0.05, 0.012), P, [x, 1.26, z]);
+  // valve-rod guide bracket
+  a.add(rbox(0.12, 0.035, 0.34, 0.01), P, [-0.95, 0.88, 0.36]);
+  a.add(rbox(0.07, 0.3, 0.06, 0.012), P, [-0.95, 1.05, VZ]);
+  a.add(rod(0.036, 0.13, 28), P, [-0.885, CY, VZ], RZp);
+  a.add(ring(0.018, 0.03, 0.006, 24), M.brass, [-0.882, CY, VZ], RZn);
+  a.add(ring(0.018, 0.03, 0.006, 24), M.brass, [-1.018, CY, VZ], RZn);
+  for (const z of [0.25, 0.47]) a.nut(M.darkSteel, [-0.95, 0.8975, z], [0, 1, 0], 0.022);
+  a.build(engine);
+
+  // maker's plate on the bed side
+  const plate = new THREE.Mesh(new THREE.PlaneGeometry(0.44, 0.22), makerPlate());
+  plate.position.set(-0.55, 0.725, 0.2525); plate.castShadow = false; plate.receiveShadow = true; engine.add(plate);
+}
+
+function bearingPedestal(a, P, bodyBottom, oilAt = true) {
+  const sole = bodyBottom;
+  a.add(rbox(0.5, 0.05, 0.27, 0.012), P, [0, sole + 0.025, 0]);
+  const bh = -0.08 - (sole + 0.045);
+  a.add(rbox(0.36, bh, 0.18, 0.03), P, [0, sole + 0.045 + bh / 2, 0]);
+  a.add(ring(0.07, 0.15, 0.18, 48, 0.008), P, [0, 0, 0], RX);
+  a.add(rbox(0.32, 0.1, 0.17, 0.02), P, [0, -0.07, 0]);
+  a.add(ring(0.0705, 0.098, 0.186, 40, 0.002), M.bronze, [0, 0, 0], RX);
+  for (const x of [-0.2, 0.2]) for (const z of [-0.09, 0.09]) a.nut(M.darkSteel, [x, sole + 0.05, z], [0, 1, 0], 0.03);
+}
+function bearingCap(a, P) {
+  a.add(rbox(0.40, 0.1, 0.19, 0.03), P, [0, 0.13, 0]);
+  a.add(revolve([[0, 0.15], [0.16, 0.15], [0.16, 0.17], [0.13, 0.19], [0, 0.19]], 40, 30), P, [0, 0, 0]);
+  for (const x of [-0.15, 0.15]) { a.nut(M.darkSteel, [x, 0.18, 0], [0, 1, 0], 0.036); a.nut(M.darkSteel, [x, 0.215, 0], [0, 1, 0], 0.036); }
+  a.add(oilCupGeo(1.15), M.brass, [0, 0.188, 0]);
+}
+
+function buildBearings() {
+  const mb = part('mainBearing', [0, 0, 0]);
+  mb.position.set(KX, CY, 0.3);
+  const a = new Asm(); bearingPedestal(a, M.paint, -0.3875); a.build(mb);
+  const cap = part('mainCap', [0, 0.55, 0.05], 0.15, [KX, CY + 0.34, 0.3]);
+  cap.position.set(KX, CY, 0.3);
+  const c = new Asm(); bearingCap(c, M.paint); c.build(cap);
+
+  const ob = part('outerBearing', [0, 0.1, 2.3], 0.0, [KX, CY + 0.34, 1.38]);
+  ob.position.set(KX, CY, 1.38);
+  const o = new Asm();
+  o.add(rbox(0.5, 0.05, 0.3, 0.012), M.paint, [0, -0.505, 0]);
+  o.add(rbox(0.3, 0.42, 0.18, 0.03), M.paint, [0, -0.28, 0]);
+  o.add(ring(0.07, 0.15, 0.18, 48, 0.008), M.paint, [0, 0, 0], RX);
+  o.add(ring(0.0705, 0.098, 0.186, 40, 0.002), M.bronze, [0, 0, 0], RX);
+  for (const x of [-0.2, 0.2]) for (const z of [-0.1, 0.1]) o.nut(M.darkSteel, [x, -0.48, z], [0, 1, 0], 0.03);
+  bearingCap(o, M.paint);
+  o.build(ob);
+}
+
+function buildCrankshaft() {
+  const g = part('crankshaft', [0, 0, 0], 0, [KX, CY + 0.42, 0.12]);
+  g.position.set(KX, CY, 0); anim.crank = g;
+  const a = new Asm();
+  a.add(revolve([[0, 0.17], [0.07, 0.17], [0.07, 1.51], [0.062, 1.525], [0, 1.525]], 36, 30), M.steelMove, [0, 0, 0], RX);
+  // crank disc with hub boss, polished rim and a bolted-on balance weight
+  a.add(revolve([[0, -0.06], [0.305, -0.06], [0.32, -0.045], [0.32, 0.045], [0.305, 0.06], [0.14, 0.06], [0.11, 0.08], [0, 0.08]], 64, 30), M.paintMove, [0, 0, 0.12], RX);
+  a.add(revolve([[0.3215, -0.046], [0.3215, 0.046]], 64, 30), M.steelMove, [0, 0, 0.12], RX);
+  const cw = new THREE.Shape(), ro = 0.295, ri = 0.13, hw = 0.95;
+  cw.absarc(0, 0, ro, Math.PI - hw, Math.PI + hw, false); cw.absarc(0, 0, ri, Math.PI + hw * 0.85, Math.PI - hw * 0.85, true); cw.closePath();
+  a.add(new THREE.ExtrudeGeometry(cw, { depth: 0.014, bevelEnabled: true, bevelThickness: 0.004, bevelSize: 0.004, bevelSegments: 2, curveSegments: 40 }), M.paintMove, [0, 0, 0.184]);
+  for (const ang of [Math.PI - 0.6, Math.PI, Math.PI + 0.6]) a.nut(M.darkSteel, [Math.cos(ang) * 0.22, Math.sin(ang) * 0.22, 0.202], [0, 0, 1], 0.026);
+  // crank pin with retaining collar
+  a.add(revolve([[0, -0.097], [0.06, -0.097], [0.066, -0.09], [0.066, -0.077], [0.05, -0.072], [0.05, 0.07], [0, 0.07]], 32, 30), M.steelMove, [R, 0, 0], RX);
+  a.nut(M.darkSteel, [R, 0, -0.097], [0, 0, -1], 0.04);
+  // eccentric sheave
+  const ex = Math.cos(ECC_LEAD) * ECC, ey = Math.sin(ECC_LEAD) * ECC;
+  a.add(disc(0.115, 0.064, 0.004, 56), M.darkSteel, [ex, ey, 0.5], RX);
+  a.add(ring(0.071, 0.09, 0.07, 40), M.darkSteel, [0, 0, 0.5], RX);
+  // governor drive pulley
+  a.add(revolve([[0.07, -0.045], [0.108, -0.045], [0.12, -0.04], [0.123, 0], [0.12, 0.04], [0.108, 0.045], [0.07, 0.045], [0.07, -0.045]], 56, 25), M.iron, [0, 0, 0.70], RX);
+  a.build(g);
+}
+
+function buildFlywheel() {
+  const g = part('flywheel', [0, 0, 1.3], 0.12, [KX, CY + 1.2, 0.95]);
+  g.position.set(KX, CY, 0.95); anim.fly = g;
+  const a = new Asm();
+  // rim: painted body with a bright turned face
+  a.add(revolve([[0.96, -0.1], [0.975, -0.12], [1.08, -0.12], [1.095, -0.105], [1.095, 0.105], [1.08, 0.12], [0.975, 0.12], [0.96, 0.1], [0.96, -0.1]], 160, 35), M.paintMove, [0, 0, 0], RX);
+  a.add(revolve([[1.085, -0.121], [1.1, -0.106], [1.1, 0.106], [1.085, 0.121]], 160, 50), M.steelMove, [0, 0, 0], RX);
+  // hub
+  a.add(revolve([[0.07, -0.16], [0.17, -0.16], [0.2, -0.13], [0.2, 0.13], [0.17, 0.16], [0.07, 0.16]], 48, 30), M.paintMove, [0, 0, 0], RX);
+  a.add(rbox(0.05, 0.045, 0.36, 0.006), M.darkSteel, [0, 0.085, 0.02]);
+  a.add(rbox(0.06, 0.07, 0.04, 0.008), M.darkSteel, [0, 0.1, 0.2]);
+  // eight elliptical, tapered spokes with flared roots
+  const spoke = revolve([[0, -0.02], [0.08, -0.02], [0.052, 0.05], [0.046, 0.12], [0.034, 0.70], [0.042, 0.76], [0.07, 0.8], [0, 0.8]], 24, 55);
+  for (let i = 0; i < 8; i++) {
+    const ang = i / 8 * TAU + 0.2;
+    a.add(spoke, M.paintMove, [Math.cos(ang) * 0.17, Math.sin(ang) * 0.17, 0], [0, 0, ang - Math.PI / 2], [1, 1, 0.62]);
+  }
+  // gold lining on the rim faces and hub
+  const line = (r) => new THREE.TorusGeometry(r, 0.0028, 6, 200);
+  for (const z of [-0.1205, 0.1205]) { a.add(line(1.0), M.gold, [0, 0, z]); a.add(line(1.06), M.gold, [0, 0, z]); a.add(new THREE.TorusGeometry(0.15, 0.0024, 6, 80), M.gold, [0, 0, z * 1.33]); }
+  a.build(g);
+}
+
+function buildConrod() {
+  const g = part('conrod', [0, 0.5, -0.5], 0.3, [L / 2, 0.12, 0]);
+  anim.conrod = g;
+  const a = new Asm();
+  a.add(revolve([[0, 0.055], [0.05, 0.055], [0.04, 0.11], [0.037, 0.3], [0.045, L - 0.28], [0.055, L - 0.19], [0.07, L - 0.15], [0, L - 0.15]], 32, 35), M.steelMove, [0, 0, 0], RZn);
+  // small end eye
+  a.add(rbox(0.13, 0.13, 0.07, 0.025), M.steelMove, [0, 0, 0]);
+  a.add(ring(0.03, 0.045, 0.074, 32), M.bronze, [0, 0, 0], RX);
+  // marine big end
+  a.add(rbox(0.09, 0.17, 0.09, 0.02), M.steelMove, [L - 0.145, 0, 0]);
+  a.add(rbox(0.21, 0.2, 0.1, 0.022), M.darkSteel, [L, 0, 0]);
+  a.add(rbox(0.018, 0.205, 0.104, 0.004), M.bronze, [L, 0, 0]);
+  for (const y of [-0.072, 0.072]) {
+    a.add(rod(0.012, 0.25, 12), M.steelMove, [L - 0.12, y, 0], RZn);
+    a.nut(M.darkSteel, [L + 0.105, y, 0], [1, 0, 0], 0.034);
+    a.nut(M.darkSteel, [L + 0.135, y, 0], [1, 0, 0], 0.034);
+  }
+  a.add(oilCupGeo(0.9), M.brass, [L - 0.03, 0.1, 0]);
+  a.build(g);
+}
+
+function buildCrosshead() {
+  const g = part('crosshead', [0, 0.15, -1.0], 0.35, [0, 0.22, 0]);
+  anim.crosshead = g;
+  const a = new Asm();
+  a.add(rbox(0.22, 0.2, 0.15, 0.02), M.darkSteel, [0, 0, 0]);
+  for (const y of [-0.125, 0.125]) a.add(rbox(0.25, 0.05, 0.13, 0.008), M.whiteMetal, [0, y, 0]);
+  a.add(rod(0.03, 0.17, 24), M.steelMove, [0, 0, -0.085], RX);
+  for (const z of [-0.086, 0.086]) a.add(disc(0.042, 0.012, 0.003, 32), M.steelMove, [0, 0, z], RX);
+  a.add(revolve([[0.03, 0], [0.055, 0], [0.058, 0.005], [0.058, 0.05], [0.05, 0.058], [0.03, 0.058]], 32, 30), M.darkSteel, [-0.11, 0, 0], RZp);
+  a.add(rbox(0.018, 0.15, 0.03, 0.004), M.steelMove, [-0.14, 0, 0]);
+  a.add(oilCupGeo(0.75), M.brass, [0.05, 0.1, 0.075], [Math.PI / 2, 0, 0]);
+  // piston rod and piston (carried with the crosshead)
+  a.add(rod(0.032, ROD - 0.11, 32), M.steelMove, [-0.11, 0, 0], RZp);
+  const pistonX = -ROD;
+  a.add(revolve([[0, -0.06], [0.205, -0.06], [0.215, -0.05], [0.215, -0.036], [0.209, -0.036], [0.209, -0.026], [0.215, -0.026], [0.215, 0.026],
+    [0.209, 0.026], [0.209, 0.036], [0.215, 0.036], [0.215, 0.05], [0.205, 0.06], [0, 0.06]], 64, 25), M.iron, [pistonX, 0, 0], RZn);
+  a.nut(M.darkSteel, [pistonX - 0.06, 0, 0], [-1, 0, 0], 0.06);
+  a.build(g);
+}
+
+function buildCylinder() {
+  const g = part('cylinder', [0, 1.05, -0.15], 0.05, [CYLX, CY + 0.36, 0]);
+  g.position.set(CYLX, CY, 0);
+  const a = new Asm();
+  // barrel with end flanges and a bright bore (visible when exploded)
+  a.add(revolve([[0.22, -0.38], [0.295, -0.38], [0.3, -0.375], [0.3, -0.34], [0.295, -0.335], [0.25, -0.335], [0.25, 0.335], [0.295, 0.335],
+    [0.3, 0.34], [0.3, 0.375], [0.295, 0.38], [0.22, 0.38]], 72, 30), M.paintSooty, [0, 0, 0], RZn);
+  a.add(revolve([[0.22, 0.38], [0.22, -0.38]], 72, 30), M.iron, [0, 0, 0], RZn);
+  // brass lagging bands
+  for (const y of [-0.22, 0, 0.22]) a.add(ring(0.268, 0.2755, 0.028, 72, 0.002), M.brass, [y, 0, 0], RZn);
+  // indicator cocks on top, drain cocks below
+  for (const x of [-0.3, 0.3]) {
+    a.add(rod(0.016, 0.06, 16), M.brass, [x, 0.265, 0]);
+    a.add(revolve([[0, 0], [0.022, 0], [0.025, 0.02], [0.02, 0.04], [0, 0.042]], 20, 40), M.brass, [x, 0.32, 0]);
+    a.add(rbox(0.07, 0.008, 0.012, 0.003), M.brass, [x + 0.03, 0.35, 0]);
+    const d = new V3(0, -0.6, 0.8).normalize();
+    a.dir(rod(0.016, 0.07, 16), M.brass, [x, -0.2, 0.15], [d.x, d.y, d.z]);
+    a.add(rbox(0.09, 0.01, 0.014, 0.003), M.brass, [x + 0.04, -0.235, 0.21]);
+  }
+  a.build(g);
+  // mahogany lagging as its own mesh so the stave pattern is centred on the barrel axis
+  const lag = new THREE.Mesh(revolve([[0.25, -0.334], [0.268, -0.334], [0.268, 0.334], [0.25, 0.334]], 96, 30), M.wood);
+  lag.rotation.z = -Math.PI / 2; lag.castShadow = true; lag.receiveShadow = true; g.add(lag);
+
+  // back cover
+  const bc = part('backCover', [-0.95, 1.05, -0.15], 0.12, [CYLX - 0.5, CY + 0.36, 0]);
+  bc.position.set(CYLX - 0.38, CY, 0);
+  const b = new Asm();
+  b.add(revolve([[0, 0], [0.30, 0], [0.30, 0.03], [0.288, 0.042], [0.2, 0.048], [0.16, 0.085], [0.09, 0.105], [0, 0.105]], 72, 32), M.paintSooty, [0, 0, 0], RZp);
+  b.add(revolve([[0, 0.104], [0.08, 0.104], [0.075, 0.125], [0.06, 0.135], [0, 0.135]], 40, 30), M.steel, [0, 0, 0], RZp);
+  b.bolts(M.darkSteel, [-0.03, 0, 0], [-1, 0, 0], 12, 0.27, 0.032, 0.13);
+  b.build(bc);
+
+  // front cover with stuffing box and brass gland
+  const fc = part('frontCover', [0.35, 1.05, -0.15], 0.1, [CYLX + 0.6, CY - 0.2, 0]);
+  fc.position.set(CYLX + 0.38, CY, 0);
+  const f = new Asm();
+  f.add(revolve([[0.035, 0], [0.30, 0], [0.30, 0.03], [0.288, 0.042], [0.12, 0.048], [0.09, 0.07], [0.075, 0.072], [0.075, 0.17], [0.035, 0.17]], 72, 32), M.paintSooty, [0, 0, 0], RZn);
+  f.add(revolve([[0.0335, 0.15], [0.07, 0.15], [0.085, 0.17], [0.085, 0.19], [0.08, 0.195], [0.0335, 0.195]], 40, 30), M.brass, [0, 0, 0], RZn);
+  f.bolts(M.darkSteel, [0.03, 0, 0], [1, 0, 0], 12, 0.27, 0.032, 0.13);
+  for (const y of [-0.06, 0.06]) { f.add(rod(0.009, 0.08, 10), M.steel, [0.13, y, 0], RZn); f.nut(M.darkSteel, [0.196, y, 0], [1, 0, 0], 0.024); }
+  f.build(fc);
+}
+
+function buildGuides() {
+  const g = part('slideBars', [0, 0.55, 0], 0.25, [-0.35, 1.6, 0]);
+  const a = new Asm();
+  a.add(rbox(0.98, 0.045, 0.13, 0.006), M.steel, [-0.35, 1.4225, 0]);
+  for (const x of [-0.87, 0.17]) {
+    a.add(rbox(0.1, 0.05, 0.3, 0.012), M.paint, [x, 1.47, 0]);
+    for (const z of [-0.12, 0.12]) a.nut(M.darkSteel, [x, 1.495, z], [0, 1, 0], 0.03);
+  }
+  a.add(oilCupGeo(0.8), M.brass, [-0.35, 1.445, 0]);
+  a.build(g);
+}
+
+function buildValveChest() {
+  const g = part('valveChest', [0, 0.35, 0.9], 0.1, [CYLX, CY + 0.36, 0.43]);
+  g.position.set(CYLX, CY, 0.43);
+  const a = new Asm();
+  a.add(rbox(0.6, 0.42, 0.34, 0.03), M.paintSooty, [0, 0, 0]);
+  a.add(rbox(0.66, 0.48, 0.03, 0.01), M.paintSooty, [0, 0, 0.17]);
+  // spindle gland on the front face
+  a.add(revolve([[0, 0], [0.05, 0], [0.05, 0.06], [0, 0.06]], 32, 30), M.paintSooty, [0.3, 0, 0.07], RZn);
+  a.add(revolve([[0.019, 0.06], [0.046, 0.06], [0.046, 0.085], [0.019, 0.085]], 32, 30), M.brass, [0.3, 0, 0.07], RZn);
+  for (const y of [-0.04, 0.04]) a.nut(M.darkSteel, [0.385, y, 0.07], [1, 0, 0], 0.018);
+  // steam inlet (top) and exhaust (bottom) flanges
+  a.add(disc(0.1, 0.04, 0.005), M.paintSooty, [0, 0.23, 0]);
+  a.bolts(M.darkSteel, [0, 0.25, 0], [0, 1, 0], 4, 0.078, 0.024, Math.PI / 4);
+  a.add(disc(0.1, 0.04, 0.005), M.paintSooty, [0, -0.23, 0]);
+  a.build(g);
+
+  const cv = part('chestCover', [0, 0.35, 1.5], 0.2, [CYLX, CY + 0.32, 0.67]);
+  cv.position.set(CYLX, CY, 0.43);
+  const c = new Asm();
+  c.add(rbox(0.66, 0.48, 0.04, 0.012), M.paintSooty, [0, 0, 0.205]);
+  c.add(rbox(0.5, 0.32, 0.02, 0.01), M.paintSooty, [0, 0, 0.23]);
+  c.add(disc(0.07, 0.012, 0.003, 40), M.brass, [0, 0, 0.243], RX);
+  for (let i = 0; i < 7; i++) for (const y of [-0.205, 0.205]) c.nut(M.darkSteel, [-0.28 + i * 0.0933, y, 0.225], [0, 0, 1], 0.026);
+  for (const x of [-0.295, 0.295]) for (const y of [-0.1, 0, 0.1]) c.nut(M.darkSteel, [x, y, 0.225], [0, 0, 1], 0.026);
+  c.build(cv);
+
+  // the slide valve and its spindle (moves)
+  const v = part('valve', [0, 0.35, 0.55], 0.15, [-0.75, 0.16, 0]);
+  anim.valve = v;
+  const s = new Asm();
+  s.add(rod(0.018, 0.78, 16), M.steelMove, [0.02, 0, 0], RZp);
+  s.add(rbox(0.07, 0.05, 0.05, 0.01), M.darkSteel, [0, 0, 0]);
+  s.add(rod(0.012, 0.08, 12), M.steelMove, [0, 0, -0.04], RX);
+  s.add(rbox(0.24, 0.26, 0.1, 0.02), M.iron, [-0.75, 0, -0.12]);
+  s.add(rbox(0.06, 0.3, 0.06, 0.008), M.darkSteel, [-0.75, 0, -0.06]);
+  s.build(v);
+}
+
+function buildEccentric() {
+  const g = part('eccentric', [0, 0, 0.45], 0.3, [0.8, 0.16, 0]);
+  anim.ecc = g;
+  const a = new Asm();
+  a.add(revolve([[0.117, -0.031], [0.15, -0.031], [0.16, -0.021], [0.16, 0.021], [0.15, 0.031], [0.117, 0.031], [0.117, -0.031]], 56, 30), M.bronze, [0, 0, 0], RX);
+  for (const y of [-0.17, 0.17]) {
+    a.add(rbox(0.09, 0.04, 0.062, 0.008), M.bronze, [0, y, 0]);
+    for (const x of [-0.028, 0.028]) a.nut(M.darkSteel, [x, y + Math.sign(y) * 0.02, 0], [0, Math.sign(y), 0], 0.02);
+  }
+  a.add(rbox(0.08, 0.07, 0.06, 0.012), M.bronze, [0.18, 0, 0]);
+  a.add(revolve([[0, 0.2], [0.026, 0.2], [0.022, 0.3], [0.019, LE - 0.12], [0.024, LE - 0.06], [0, LE - 0.06]], 20, 35), M.steelMove, [0, 0, 0], RZn);
+  a.add(rbox(0.075, 0.055, 0.03, 0.008), M.darkSteel, [LE - 0.02, 0, 0.035]);
+  a.add(rbox(0.075, 0.055, 0.03, 0.008), M.darkSteel, [LE - 0.02, 0, -0.035]);
+  a.add(oilCupGeo(0.7), M.brass, [0, 0.19, 0]);
+  a.build(g);
+}
+
+/* Governor stack: throttle valve on the chest, column, bevel drive, spinning balls. */
+function bevelGear(r, teeth, h) {
+  const parts_ = [ni(revolve([[0, 0], [r * 0.95, 0], [r, h * 0.3], [r * 0.62, h], [0, h]], 40, 30))];
+  const tooth = rbox(r * 0.12, h * 0.75, r * 0.3, r * 0.03, 1);
+  for (let i = 0; i < teeth; i++) {
+    const a = i / teeth * TAU;
+    const m = new THREE.Matrix4().makeRotationY(a).multiply(new THREE.Matrix4().makeTranslation(0, h * 0.42, r * 0.82)).multiply(new THREE.Matrix4().makeRotationX(-0.6));
+    const t = ni(tooth).clone(); t.applyMatrix4(m); parts_.push(t);
+  }
+  return mergeGeometries(parts_);
+}
+function buildGovernor() {
+  const g = part('governor', [0, 1.1, 0.9], 0.2, [GX, 2.85, GZ]);
+  g.position.set(GX, 0, GZ);
+  const a = new Asm();
+  // neck and throttle body
+  a.add(rod(0.06, 0.1, 32), M.paintSooty, [0, 1.46, 0]);
+  a.add(disc(0.1, 0.035, 0.005), M.paintSooty, [0, 1.525, 0]);
+  a.add(revolve([[0, 1.54], [0.1, 1.54], [0.1, 1.56], [0.075, 1.57], [0.11, 1.62], [0.11, 1.67], [0.075, 1.72], [0.1, 1.73], [0.1, 1.75], [0, 1.75]], 48, 30), M.paintSooty, [0, 0, 0]);
+  a.bolts(M.darkSteel, [0, 1.75, 0], [0, 1, 0], 6, 0.083, 0.02);
+  a.add(rod(0.065, 0.1, 32), M.paintSooty, [-0.1, 1.645, 0], RZp);
+  a.add(disc(0.1, 0.035, 0.005), M.paintSooty, [-0.2, 1.645, 0], RZp);
+  // side boss for the throttle spindle
+  a.add(rbox(0.32, 0.05, 0.06, 0.012), M.paintSooty, [0.24, 1.68, 0]);
+  a.add(rod(0.02, 0.05, 16), M.brass, [0.38, 1.705, 0]);
+  // column and gear bracket
+  a.add(revolve([[0, 1.75], [0.07, 1.75], [0.05, 1.78], [0.042, 1.9], [0.06, 1.93], [0.06, 1.95], [0, 1.95]], 40, 35), M.paint, [0, 0, 0]);
+  a.add(rbox(0.16, 0.05, 0.36, 0.012), M.paint, [0, 1.975, 0.1]);
+  a.add(rbox(0.06, 0.1, 0.05, 0.01), M.paint, [0, 2.04, 0.2]);
+  a.add(rbox(0.06, 0.1, 0.05, 0.01), M.paint, [0, 2.04, -0.04]);
+  a.add(revolve([[0.016, 0], [0.03, 0], [0.03, 0.05], [0.016, 0.05]], 24, 30), M.bronze, [0, 2.0, 0]);
+  // lever pivot post
+  a.add(rbox(0.04, 0.27, 0.04, 0.008), M.paint, [0.16, 2.1, 0]);
+  a.build(g);
+
+  // horizontal drive shaft with pulley and bevel pinion
+  const hs = new THREE.Group(); hs.position.set(0, 2.06, 0); g.add(hs); anim.govShaft = hs;
+  const h = new Asm();
+  h.add(rod(0.012, 0.34, 16), M.steelMove, [0, 0, -0.06], RX);
+  h.add(revolve([[0.016, -0.035], [0.08, -0.035], [0.09, -0.03], [0.092, 0], [0.09, 0.03], [0.08, 0.035], [0.016, 0.035], [0.016, -0.035]], 48, 25), M.iron, [0, 0, 0.27], RX);
+  for (let i = 0; i < 5; i++) { const an = i / 5 * TAU; h.add(rbox(0.012, 0.06, 0.012, 0.003, 1), M.iron, [Math.cos(an) * 0.05, Math.sin(an) * 0.05, 0.27], [0, 0, an - Math.PI / 2]); }
+  h.add(bevelGear(0.045, 14, 0.03), M.brass, [0, 0, 0.0], [-Math.PI / 2, 0, 0]);
+  h.build(hs);
+
+  // spinning head
+  const sp = new THREE.Group(); g.add(sp); anim.govSpin = sp;
+  const s = new Asm();
+  s.add(rod(0.015, 0.6, 16), M.steelMove, [0, 2.03, 0]);
+  s.add(bevelGear(0.05, 16, 0.03), M.brass, [0, 2.1, 0], [Math.PI, 0, 0]);
+  s.add(revolve([[0, 2.55], [0.04, 2.55], [0.046, 2.58], [0.04, 2.6], [0.03, 2.62], [0.012, 2.66], [0.02, 2.68], [0, 2.71]], 32, 40), M.brass, [0, 0, 0]);
+  s.add(rbox(0.1, 0.03, 0.03, 0.006), M.brass, [0, 2.575, 0]);
+  s.build(sp);
+  anim.govArms = []; anim.govLinks = [];
+  const armBall = new THREE.SphereGeometry(0.05, 32, 20);
+  for (const side of [1, -1]) {
+    const arm = new THREE.Group(); arm.position.set(side * 0.035, 2.575, 0); sp.add(arm);
+    const aa = new Asm(); aa.add(rod(0.008, 0.27, 10), M.steelMove, [0, -0.27, 0]); aa.add(armBall, M.brass, [0, -0.29, 0]); aa.build(arm);
+    anim.govArms.push({ g: arm, side });
+    const link = new THREE.Group(); sp.add(link);
+    const la = new Asm(); la.add(rod(0.006, 0.14, 8), M.steelMove, [0, 0, 0]); la.build(link);
+    anim.govLinks.push({ g: link, side });
+  }
+  const sleeve = new THREE.Group(); sp.add(sleeve); anim.govSleeve = sleeve;
+  const sl = new Asm();
+  sl.add(revolve([[0.016, -0.03], [0.032, -0.03], [0.032, -0.01], [0.026, -0.008], [0.026, 0.008], [0.032, 0.01], [0.032, 0.03], [0.016, 0.03]], 32, 30), M.brass, [0, 0, 0]);
+  sl.build(sleeve);
+
+  // bell-crank lever and drop rod to the throttle
+  const lev = new THREE.Group(); lev.position.set(0.16, 2.24, 0); g.add(lev); anim.govLever = lev;
+  const lv = new Asm();
+  lv.add(rbox(0.2, 0.016, 0.016, 0.004, 1), M.steel, [-0.1, 0, 0]);
+  lv.add(rbox(0.22, 0.016, 0.016, 0.004, 1), M.steel, [0.11, 0, 0]);
+  lv.add(rod(0.008, 0.06, 10), M.steel, [0, 0, -0.03], RX);
+  lv.build(lev);
+  const drop = new THREE.Group(); g.add(drop); anim.govDrop = drop;
+  const dr = new Asm(); dr.add(rod(0.006, 0.5, 8), M.steel, [0, -0.5, 0]); dr.build(drop);
+}
+
+/* Static pipework: steam main, stop valve, gauge, lubricator, exhaust, drains. */
+function bentPipe(points, radius, bend = 0.15) {
+  // straight runs joined by quadratic bends
+  const cp = new THREE.CurvePath(); const P = points.map((p) => new V3(...p));
+  let start = P[0].clone();
+  for (let i = 1; i < P.length - 1; i++) {
+    const a = P[i - 1], b = P[i], c = P[i + 1];
+    const d1 = b.clone().sub(a).normalize(), d2 = c.clone().sub(b).normalize();
+    const e1 = b.clone().addScaledVector(d1, -bend), e2 = b.clone().addScaledVector(d2, bend);
+    cp.add(new THREE.LineCurve3(start, e1)); cp.add(new THREE.QuadraticBezierCurve3(e1, b, e2)); start = e2;
+  }
+  cp.add(new THREE.LineCurve3(start, P[P.length - 1]));
+  return new THREE.TubeGeometry(cp, Math.max(64, points.length * 40), radius, 24, false);
+}
+function flangePair(a, mat, p, d, r, bolts = 6) {
+  const dv = new V3(...d).normalize();
+  a.dir(disc(r, 0.022, 0.004, 40), mat, [p[0] - dv.x * 0.012, p[1] - dv.y * 0.012, p[2] - dv.z * 0.012], d);
+  a.dir(disc(r, 0.022, 0.004, 40), mat, [p[0] + dv.x * 0.012, p[1] + dv.y * 0.012, p[2] + dv.z * 0.012], d);
+  a.bolts(M.darkSteel, [p[0] + dv.x * 0.023, p[1] + dv.y * 0.023, p[2] + dv.z * 0.023], d, bolts, r * 0.78, 0.022);
+}
+function buildPipework() {
+  const a = new Asm();
+  const y = 1.645, z = GZ;
+  a.add(bentPipe([[GX - 0.21, y, z], [-2.35, y, z], [-2.35, 3.45, z], [-2.35, 3.45, -1.2], [ROOM.x0 + 0.02, 3.45, -1.2]], 0.056, 0.2), M.black);
+  flangePair(a, M.black, [GX - 0.225, y, z], [-1, 0, 0], 0.1);
+  // stop valve with red hand wheel
+  const sx = -1.98;
+  for (const dx of [-0.14, 0.14]) flangePair(a, M.black, [sx + dx, y, z], [1, 0, 0], 0.1);
+  a.add(revolve([[0, -0.08], [0.07, -0.08], [0.11, -0.03], [0.11, 0.03], [0.07, 0.08], [0, 0.08]], 40, 40), M.black, [sx, y, z], RZn, [1, 1.05, 1.05]);
+  a.add(revolve([[0, 0], [0.075, 0], [0.075, 0.03], [0.05, 0.05], [0.045, 0.16], [0.03, 0.18], [0, 0.18]], 32, 40), M.black, [sx, y + 0.07, z]);
+  a.add(revolve([[0.01, 0.16], [0.032, 0.16], [0.032, 0.19], [0.01, 0.19]], 24, 30), M.brass, [sx, y + 0.07, z]);
+  a.add(rod(0.011, 0.14, 12), M.steel, [sx, y + 0.26, z]);
+  a.add(new THREE.TorusGeometry(0.13, 0.013, 12, 60), M.red, [sx, y + 0.355, z], [Math.PI / 2, 0, 0]);
+  for (let i = 0; i < 5; i++) { const an = i / 5 * TAU; a.add(rbox(0.13, 0.012, 0.018, 0.004, 1), M.red, [sx + Math.cos(an) * 0.065, y + 0.355, z + Math.sin(an) * 0.065], [0, -an, 0]); }
+  a.add(disc(0.03, 0.03, 0.006), M.red, [sx, y + 0.355, z]);
+  a.nut(M.darkSteel, [sx, y + 0.37, z], [0, 1, 0], 0.024);
+  // sight-feed lubricator on the steam main
+  const lx = -1.72;
+  a.add(rod(0.012, 0.07, 12), M.brass, [lx, y + 0.05, z]);
+  a.add(revolve([[0, 0], [0.05, 0], [0.05, 0.03], [0.04, 0.04], [0.04, 0.2], [0.05, 0.21], [0.05, 0.24], [0.03, 0.26], [0.012, 0.27], [0, 0.28]], 32, 35), M.brass, [lx, y + 0.11, z]);
+  a.add(rod(0.018, 0.12, 16), M.glass, [lx, y + 0.155, z + 0.042]);
+  // pressure gauge on a pigtail siphon off the riser
+  const gx = -2.35, gy = 2.42, gz = z + 0.2;
+  a.add(rod(0.016, 0.1, 12), M.copper, [gx, gy - 0.3, z + 0.05], RX);
+  const helix = new THREE.Curve(); helix.getPoint = (t, o = new V3()) => o.set(gx + Math.cos(t * TAU * 2) * 0.04, gy - 0.3 + t * 0.14, gz - 0.05 + Math.sin(t * TAU * 2) * 0.04);
+  a.add(new THREE.TubeGeometry(helix, 80, 0.0065, 8, false), M.copper);
+  a.add(rod(0.007, 0.09, 8), M.copper, [gx + 0.04, gy - 0.16, gz - 0.05]);
+  a.add(revolve([[0, -0.03], [0.11, -0.03], [0.115, -0.02], [0.115, 0.02], [0.11, 0.03], [0, 0.03]], 64, 30), M.black, [gx, gy, gz], RX);
+  a.add(ring(0.098, 0.12, 0.022, 64, 0.004), M.brass, [gx, gy, gz + 0.03], RX);
+  a.add(rbox(0.04, 0.06, 0.04, 0.008), M.brass, [gx, gy - 0.12, gz - 0.03]);
+  // exhaust down into the foundation
+  a.add(bentPipe([[GX, 1.0, z], [GX, 0.62, z], [GX, 0.58, z + 0.0]], 0.07, 0.02), M.black);
+  flangePair(a, M.black, [GX, 1.0, z], [0, 1, 0], 0.11);
+  a.add(disc(0.12, 0.025, 0.004), M.black, [GX, 0.592, z]);
+  // drain-cock pipes into the gully
+  for (const x of [CYLX - 0.3, CYLX + 0.3]) a.add(bentPipe([[x, 1.02, 0.235], [x, 0.98, 0.33], [x, 0.66, 0.6], [x * 0.5 + GX * 0.5, 0.58, 0.8], [GX, 0.02, 0.86]], 0.011, 0.08), M.copper);
+  a.build(engine);
+
+  // gauge dial, glass and needle
+  const dial = new THREE.Mesh(new THREE.CircleGeometry(0.098, 64), new THREE.MeshStandardMaterial({ map: gaugeDial(), roughness: 0.4 }));
+  dial.position.set(gx, gy, gz + 0.031); engine.add(dial);
+  const needle = new THREE.Group(); needle.position.set(gx, gy, gz + 0.036); engine.add(needle); anim.needle = needle;
+  const na = new Asm(); na.add(rbox(0.085, 0.006, 0.002, 0.001, 1), M.black, [0.03, 0, 0]); na.add(disc(0.008, 0.004, 0.001, 16), M.brass, [0, 0, 0.002], RX); na.build(needle);
+  const glass = new THREE.Mesh(new THREE.CircleGeometry(0.1, 48), M.glass); glass.position.set(gx, gy, gz + 0.042); engine.add(glass);
+}
+
+function buildBelt() {
+  // open belt from the crankshaft pulley to the governor pulley, in the plane z = 0.70
+  const c1 = new THREE.Vector2(KX, CY), r1 = 0.125, c2 = new THREE.Vector2(GX, 2.06), r2 = 0.095;
+  const d = c2.clone().sub(c1), D = d.length(), phi = Math.atan2(d.y, d.x), gam = Math.acos((r1 - r2) / D);
+  const pts = [];  // [x, y, nx, ny]
+  const arc = (c, r, a0, a1, n) => { for (let i = 0; i < n; i++) { const a = a0 + (a1 - a0) * i / n; pts.push([c.x + Math.cos(a) * r, c.y + Math.sin(a) * r, Math.cos(a), Math.sin(a)]); } };
+  const na = phi + gam, nb = phi - gam;
+  pts.push([c1.x + r1 * Math.cos(na), c1.y + r1 * Math.sin(na), Math.cos(na), Math.sin(na)]);
+  for (let i = 1; i < 30; i++) { const t = i / 30; pts.push([lerp(c1.x + r1 * Math.cos(na), c2.x + r2 * Math.cos(na), t), lerp(c1.y + r1 * Math.sin(na), c2.y + r2 * Math.sin(na), t), Math.cos(na), Math.sin(na)]); }
+  arc(c2, r2, na, nb, 24);
+  pts.push([c2.x + r2 * Math.cos(nb), c2.y + r2 * Math.sin(nb), Math.cos(nb), Math.sin(nb)]);
+  for (let i = 1; i < 30; i++) { const t = i / 30; pts.push([lerp(c2.x + r2 * Math.cos(nb), c1.x + r1 * Math.cos(nb), t), lerp(c2.y + r2 * Math.sin(nb), c1.y + r1 * Math.sin(nb), t), Math.cos(nb), Math.sin(nb)]); }
+  arc(c1, r1, nb, na - TAU, 40);
+  const W = 0.055, Tk = 0.006, zc = 0.70;
+  const pos = [], nor = [], uv = [], idx = [];
+  let s = 0; const sv = [0];
+  for (let i = 1; i <= pts.length; i++) { const p = pts[i % pts.length], q = pts[i - 1]; s += Math.hypot(p[0] - q[0], p[1] - q[1]); sv.push(s); }
+  const faces = [[1, 0, 1, 1], [0, 0, -1, 0], [1, 0.5, 0, 0], [1, -0.5, 0, 0]];  // outer, inner, front side, back side
+  for (let f = 0; f < 4; f++) {
+    const base = pos.length / 3;
+    for (let i = 0; i <= pts.length; i++) {
+      const p = pts[i % pts.length], u = sv[i];
+      const corners = f === 0 ? [[Tk, -W / 2], [Tk, W / 2]] : f === 1 ? [[0, W / 2], [0, -W / 2]] : f === 2 ? [[0, W / 2], [Tk, W / 2]] : [[Tk, -W / 2], [0, -W / 2]];
+      for (const [o, zz] of corners) {
+        pos.push(p[0] + p[2] * o, p[1] + p[3] * o, zc + zz);
+        if (f === 0) nor.push(p[2], p[3], 0); else if (f === 1) nor.push(-p[2], -p[3], 0); else nor.push(0, 0, f === 2 ? 1 : -1);
+        uv.push(u, zz / W + 0.5);
+      }
+    }
+    for (let i = 0; i < pts.length; i++) { const k = base + i * 2; idx.push(k, k + 1, k + 2, k + 1, k + 3, k + 2); }
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3));
+  g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+  g.setIndex(idx);
+  const tex = beltTexture(); tex.repeat.set(1 / 1.6, 1);
+  const mat = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.62, metalness: 0, side: THREE.DoubleSide, transparent: true, opacity: 1 });
+  const belt = new THREE.Mesh(g, mat); belt.castShadow = true; belt.receiveShadow = true; engine.add(belt);
+  anim.belt = belt; anim.beltTex = tex; anim.beltLen = s; anim.beltR1 = r1; anim.beltR2 = r2;
+}
+
+function buildProps() {
+  // a long-spouted oil feeder left on the foundation
+  const a = new Asm();
+  const cx = 0.35, cz = 0.44, y0 = 0.58;
+  a.add(revolve([[0, 0], [0.07, 0], [0.075, 0.006], [0.075, 0.012], [0.06, 0.05], [0.025, 0.075], [0.018, 0.09], [0.022, 0.1], [0, 0.1]], 40, 40), M.brass, [cx, y0, cz]);
+  const d = new V3(0.8, 0.55, 0).normalize();
+  a.dir(revolve([[0, 0], [0.012, 0], [0.004, 0.26], [0, 0.26]], 12, 50), M.brass, [cx + 0.04, y0 + 0.05, cz], [d.x, d.y, d.z]);
+  a.add(new THREE.TorusGeometry(0.04, 0.006, 8, 24, Math.PI), M.brass, [cx - 0.06, y0 + 0.07, cz], [0, Math.PI / 2, Math.PI / 2]);
+  a.build(engine);
+}
+
+/* ===================================================================================
+   LIGHTING & ENVIRONMENT
+   =================================================================================== */
+function buildLights() {
+  const sun = new THREE.DirectionalLight(0xffe2b8, 4.2);
+  const tgt = new V3(-0.2, 1.0, -0.4);
+  sun.position.copy(tgt).addScaledVector(SUN_DIR, -14);
+  sun.target.position.copy(tgt); scene.add(sun.target);
+  sun.castShadow = true;
+  sun.shadow.mapSize.set(4096, 4096);
+  const sc = sun.shadow.camera; sc.left = -6.5; sc.right = 6.5; sc.top = 6.5; sc.bottom = -6.5; sc.near = 1; sc.far = 28;
+  sun.shadow.bias = -0.0002; sun.shadow.normalBias = 0.015; sun.shadow.radius = 3;
+  scene.add(sun);
+
+  const key = new THREE.SpotLight(0xffd8b0, 70, 18, 0.62, 0.85, 2);
+  key.position.set(3.2, 4.4, 4.6); key.target.position.set(-0.4, 1.1, 0.2); scene.add(key.target);
+  key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -0.0003; key.shadow.normalBias = 0.02; key.shadow.radius = 4;
+  key.shadow.camera.near = 1; key.shadow.camera.far = 16;
+  scene.add(key);
+
+  const back = new THREE.SpotLight(0xcfdcff, 40, 16, 0.7, 0.9, 2);
+  back.position.set(0.6, 4.0, -3.0); back.target.position.set(-0.3, 1.1, 0.2); scene.add(back.target); scene.add(back);
+
+  const sky = new THREE.RectAreaLight(0xdfe8ff, 3.2, 3.2, 1.8);
+  sky.position.set(-0.3, ROOM.h - 0.05, 0.3); sky.lookAt(-0.3, 0, 0.3); scene.add(sky);
+
+  const hemi = new THREE.HemisphereLight(0xb8c0c8, 0x3a2c20, 0.18); scene.add(hemi);
+  return { sun, key, back, sky, hemi };
+}
+// A rough proxy of the engine house, rendered once into a prefiltered env map for reflections.
+function buildEnvironment() {
+  const env = new THREE.Scene();
+  const box = new THREE.Mesh(new THREE.BoxGeometry(11, 7, 10), new THREE.MeshBasicMaterial({ color: 0x2b241d, side: THREE.BackSide }));
+  box.position.set(0.7, 3.4, 1.2); env.add(box);
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(11, 10), new THREE.MeshBasicMaterial({ color: 0x241f19 })); floor.rotation.x = -Math.PI / 2; floor.position.set(0.7, 0.01, 1.2); env.add(floor);
+  const patch = new THREE.Mesh(new THREE.PlaneGeometry(4, 3), new THREE.MeshBasicMaterial({ color: new THREE.Color(0.9, 0.75, 0.55) })); patch.rotation.x = -Math.PI / 2; patch.position.set(0.5, 0.02, 0.5); env.add(patch);
+  const winL = new THREE.MeshBasicMaterial({ color: new THREE.Color(9, 8, 6.5) });
+  const winB = new THREE.MeshBasicMaterial({ color: new THREE.Color(3, 3.2, 3.6) });
+  for (const zc of LEFT_WINDOWS) { const w = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 2.6), winL); w.position.set(-4.25, 3.4, zc); w.rotation.y = Math.PI / 2; env.add(w); }
+  for (const xc of BACK_WINDOWS) { const w = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 2.6), winB); w.position.set(xc, 3.5, -3.75); env.add(w); }
+  const sky = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 1.8), new THREE.MeshBasicMaterial({ color: new THREE.Color(4, 4.3, 4.8) })); sky.rotation.x = Math.PI / 2; sky.position.set(-0.3, 6.85, 0.3); env.add(sky);
+  const lamp = new THREE.MeshBasicMaterial({ color: new THREE.Color(12, 8, 4) });
+  for (const [x, z] of [[-1.7, -1.3], [1.5, -1.2]]) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.12, 12, 8), lamp); b.position.set(x, 4.8, z); env.add(b); }
+  const pm = new THREE.PMREMGenerator(renderer);
+  const rt = pm.fromScene(env, 0.035, 0.1, 40);
+  pm.dispose();
+  return rt.texture;
+}
+
+/* ===================================================================================
+   ATMOSPHERE: sun shafts, dust motes, steam
+   =================================================================================== */
+const fx = new THREE.Group(); scene.add(fx);
+function buildSunShafts() {
+  const mat = new THREE.ShaderMaterial({
+    uniforms: { uTime: { value: 0 }, uI: { value: 0.05 } },
+    vertexShader: /* glsl */`
+      varying vec3 vL; varying float vDist;
+      void main() { vL = position; vec4 mv = modelViewMatrix * vec4(position, 1.0); vDist = -mv.z; gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: /* glsl */`
+      varying vec3 vL; varying float vDist; uniform float uTime; uniform float uI;
+      float h(vec3 p) { p = fract(p * 0.3183 + 0.1); p *= 17.0; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+      float n3(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 * f);
+        return mix(mix(mix(h(i), h(i + vec3(1,0,0)), f.x), mix(h(i + vec3(0,1,0)), h(i + vec3(1,1,0)), f.x), f.y),
+                   mix(mix(h(i + vec3(0,0,1)), h(i + vec3(1,0,1)), f.x), mix(h(i + vec3(0,1,1)), h(i + vec3(1,1,1)), f.x), f.y), f.z); }
+      void main() {
+        float ex = 1.0 - smoothstep(0.2, 0.5, abs(vL.x));
+        float ey = 1.0 - smoothstep(0.25, 0.5, abs(vL.y));
+        float along = clamp(vL.z, 0.0, 1.0);
+        float fade = smoothstep(0.0, 0.06, along) * pow(1.0 - along, 1.3);
+        float n = n3(vec3(vL.x * 5.0, vL.y * 3.0, vL.z * 6.0 - uTime * 0.05)) * 0.6 + n3(vL * 13.0 + uTime * 0.03) * 0.4;
+        float a = ex * ey * fade * (0.55 + 0.7 * n) * uI * smoothstep(0.4, 2.5, vDist);
+        gl_FragColor = vec4(vec3(1.0, 0.84, 0.62) * a, 1.0);
+      }`,
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, fog: false
+  });
+  const geo = new THREE.BoxGeometry(1, 1, 1, 1, 1, 1); geo.translate(0, 0, 0.5);
+  const zAxis = SUN_DIR.clone(), xAxis = new V3().crossVectors(UP, zAxis).normalize(), yAxis = new V3().crossVectors(zAxis, xAxis);
+  const basis = new THREE.Matrix4().makeBasis(xAxis, yAxis, zAxis);
+  const beams = [];
+  for (const zc of LEFT_WINDOWS) {
+    const m = new THREE.Mesh(geo, mat);
+    m.position.set(ROOM.x0 - 0.1, (WIN.sill + WIN.spring + WIN.w / 2) / 2, zc);
+    m.quaternion.setFromRotationMatrix(basis);
+    m.scale.set(1.15, 2.4, 8.5);
+    fx.add(m); beams.push(m);
+  }
+  // dust motes drifting inside the beams
+  const N = 1400, pos = new Float32Array(N * 3), seedA = new Float32Array(N);
+  for (let i = 0; i < N; i++) {
+    const b = beams[i % beams.length];
+    const lp = new V3((rand() - 0.5) * 0.8, (rand() - 0.5) * 0.9, rand() * 0.75).multiply(b.scale);
+    lp.applyQuaternion(b.quaternion).add(b.position);
+    pos.set([lp.x, lp.y, lp.z], i * 3); seedA[i] = rand();
+  }
+  const dg = new THREE.BufferGeometry(); dg.setAttribute('position', new THREE.BufferAttribute(pos, 3)); dg.setAttribute('aSeed', new THREE.BufferAttribute(seedA, 1));
+  const dm = new THREE.ShaderMaterial({
+    uniforms: { uTime: { value: 0 }, uScale: { value: 400 } },
+    vertexShader: /* glsl */`
+      attribute float aSeed; uniform float uTime; uniform float uScale; varying float vA;
+      void main() {
+        vec3 p = position + vec3(sin(uTime * 0.11 + aSeed * 40.0), sin(uTime * 0.07 + aSeed * 17.0) * 0.6, cos(uTime * 0.09 + aSeed * 23.0)) * 0.12;
+        vec4 mv = modelViewMatrix * vec4(p, 1.0); gl_Position = projectionMatrix * mv;
+        gl_PointSize = clamp((0.0025 + aSeed * 0.003) * uScale / -mv.z, 1.0, 6.0);
+        vA = (0.35 + 0.65 * sin(uTime * (0.6 + aSeed) + aSeed * 30.0) * 0.5 + 0.5) * smoothstep(0.3, 1.5, -mv.z);
+      }`,
+    fragmentShader: /* glsl */`
+      varying float vA; void main() { float d = length(gl_PointCoord - 0.5); float a = smoothstep(0.5, 0.0, d) * vA * 0.55; gl_FragColor = vec4(vec3(1.0, 0.88, 0.7) * a, 1.0); }`,
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false
+  });
+  const dust = new THREE.Points(dg, dm); dust.frustumCulled = false; fx.add(dust);
+  return { mat, dm };
+}
+
+class Steam {
+  constructor(max = 900) {
+    this.max = max; this.n = 0;
+    this.p = new Float32Array(max * 3); this.v = new Float32Array(max * 3);
+    this.age = new Float32Array(max); this.life = new Float32Array(max); this.s0 = new Float32Array(max); this.s1 = new Float32Array(max); this.a0 = new Float32Array(max);
+    this.rot = new Float32Array(max);
+    const g = new THREE.BufferGeometry();
+    this.aPos = new THREE.BufferAttribute(new Float32Array(max * 3), 3).setUsage(THREE.DynamicDrawUsage);
+    this.aSize = new THREE.BufferAttribute(new Float32Array(max), 1).setUsage(THREE.DynamicDrawUsage);
+    this.aAlpha = new THREE.BufferAttribute(new Float32Array(max), 1).setUsage(THREE.DynamicDrawUsage);
+    this.aRot = new THREE.BufferAttribute(new Float32Array(max), 1).setUsage(THREE.DynamicDrawUsage);
+    g.setAttribute('position', this.aPos); g.setAttribute('aSize', this.aSize); g.setAttribute('aAlpha', this.aAlpha); g.setAttribute('aRot', this.aRot);
+    this.mat = new THREE.ShaderMaterial({
+      uniforms: { uTex: { value: puffTexture() }, uScale: { value: 500 }, uCol: { value: new THREE.Color(0.82, 0.8, 0.77) } },
+      vertexShader: /* glsl */`
+        attribute float aSize; attribute float aAlpha; attribute float aRot; uniform float uScale; varying float vA; varying float vR;
+        void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); gl_Position = projectionMatrix * mv; gl_PointSize = aSize * uScale / -mv.z; vA = aAlpha; vR = aRot; }`,
+      fragmentShader: /* glsl */`
+        uniform sampler2D uTex; uniform vec3 uCol; varying float vA; varying float vR;
+        void main() { vec2 p = gl_PointCoord - 0.5; float c = cos(vR), s = sin(vR); p = mat2(c, -s, s, c) * p;
+          float t = texture2D(uTex, p + 0.5).a; float a = t * vA; if (a < 0.002) discard; gl_FragColor = vec4(uCol, a); }`,
+      transparent: true, depthWrite: false
+    });
+    this.points = new THREE.Points(g, this.mat); this.points.frustumCulled = false; g.setDrawRange(0, 0);
+    fx.add(this.points);
+  }
+  emit(x, y, z, vx, vy, vz, life, s0, s1, a0) {
+    if (this.n >= this.max) return;
+    const i = this.n++;
+    this.p.set([x, y, z], i * 3); this.v.set([vx, vy, vz], i * 3);
+    this.age[i] = 0; this.life[i] = life; this.s0[i] = s0; this.s1[i] = s1; this.a0[i] = a0; this.rot[i] = rand() * TAU;
+  }
+  update(dt, t) {
+    const damp = Math.pow(0.12, dt);
+    for (let i = 0; i < this.n; i++) {
+      this.age[i] += dt;
+      if (this.age[i] >= this.life[i]) {   // swap-remove
+        const j = --this.n;
+        if (i !== j) {
+          this.p.copyWithin(i * 3, j * 3, j * 3 + 3); this.v.copyWithin(i * 3, j * 3, j * 3 + 3);
+          this.age[i] = this.age[j]; this.life[i] = this.life[j]; this.s0[i] = this.s0[j]; this.s1[i] = this.s1[j]; this.a0[i] = this.a0[j]; this.rot[i] = this.rot[j];
+        }
+        i--; continue;
+      }
+      const k = i * 3;
+      this.v[k] *= damp; this.v[k + 1] = this.v[k + 1] * damp + 0.45 * dt; this.v[k + 2] *= damp;
+      const px = this.p[k], py = this.p[k + 1], pz = this.p[k + 2];
+      this.v[k] += Math.sin(py * 3.1 + t * 1.3 + pz) * 0.08 * dt; this.v[k + 2] += Math.cos(px * 2.7 + t * 1.1) * 0.08 * dt;
+      this.p[k] += this.v[k] * dt; this.p[k + 1] += this.v[k + 1] * dt; this.p[k + 2] += this.v[k + 2] * dt;
+    }
+    const P = this.aPos.array, S = this.aSize.array, A = this.aAlpha.array, Rt = this.aRot.array;
+    for (let i = 0; i < this.n; i++) {
+      const u = this.age[i] / this.life[i];
+      P[i * 3] = this.p[i * 3]; P[i * 3 + 1] = this.p[i * 3 + 1]; P[i * 3 + 2] = this.p[i * 3 + 2];
+      S[i] = lerp(this.s0[i], this.s1[i], Math.sqrt(u));
+      A[i] = this.a0[i] * smooth(Math.min(1, u * 8)) * Math.pow(1 - u, 1.6);
+      Rt[i] = this.rot[i] + u * 1.5;
+    }
+    this.aPos.needsUpdate = this.aSize.needsUpdate = this.aAlpha.needsUpdate = this.aRot.needsUpdate = true;
+    this.points.geometry.setDrawRange(0, this.n);
+  }
+}
+
+/* ===================================================================================
+   POST PROCESSING
+   =================================================================================== */
+const GradeShader = {
+  uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uRes: { value: new THREE.Vector2(1, 1) }, uVig: { value: 0.32 } },
+  vertexShader: `varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+  fragmentShader: /* glsl */`
+    uniform sampler2D tDiffuse; uniform float uTime; uniform vec2 uRes; uniform float uVig; varying vec2 vUv;
+    float hh(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+    void main() {
+      vec2 c = vUv - 0.5;
+      float ca = 0.0012 * dot(c, c) * 4.0;
+      vec3 col;
+      col.r = texture2D(tDiffuse, vUv - c * ca).r;
+      col.g = texture2D(tDiffuse, vUv).g;
+      col.b = texture2D(tDiffuse, vUv + c * ca).b;
+      float v = smoothstep(0.95, 0.2, length(c * vec2(1.0, 0.85)));
+      col *= mix(1.0 - uVig, 1.0, v);
+      col = mix(col, col * vec3(1.03, 1.0, 0.96), 0.6);
+      col += (hh(vUv * uRes + fract(uTime * 7.13)) - 0.5) * 0.022;
+      gl_FragColor = vec4(col, 1.0);
+    }`
+};
+
+/* ===================================================================================
+   BUILD
+   =================================================================================== */
+let lights, shafts, steam, composer, gtao, bloom, grade, controls;
+const labelEls = [];
+
+async function build() {
+  await stage('Mixing enamel and brass…', 8);
+  buildMaterials();
+  await stage('Laying the engine-house floor…', 16);
+  buildRoom();
+  await stage('Setting the foundation stones…', 24);
+  buildFoundation(); buildBed();
+  await stage('Boring the cylinder…', 36);
+  buildCylinder(); buildValveChest(); buildGuides();
+  await stage('Forging the crankshaft and flywheel…', 50);
+  buildBearings(); buildCrankshaft(); buildFlywheel();
+  await stage('Fitting the motion work…', 62);
+  buildConrod(); buildCrosshead(); buildEccentric();
+  await stage('Assembling the governor…', 72);
+  buildGovernor(); buildPipework(); buildBelt(); buildProps();
+  await stage('Lighting the engine house…', 80);
+  lights = buildLights();
+  scene.environment = buildEnvironment();
+  shafts = buildSunShafts();
+  steam = new Steam();
+
+  composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(innerWidth * BASE_DPR, innerHeight * BASE_DPR, { type: THREE.HalfFloatType, samples: 4 }));
+  composer.setPixelRatio(BASE_DPR); composer.setSize(innerWidth, innerHeight);
+  composer.addPass(new RenderPass(scene, camera));
+  gtao = new GTAOPass(scene, camera, innerWidth, innerHeight);
+  gtao.output = GTAOPass.OUTPUT.Default;
+  gtao.blendIntensity = 0.9;
+  gtao.updateGtaoMaterial({ radius: 0.35, distanceExponent: 1.4, thickness: 1.2, scale: 1.0, samples: 16 });
+  gtao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 16 });
+  const aoRender = gtao.render.bind(gtao);
+  gtao.render = (...args) => { fx.visible = false; const gl = M.glass.visible; M.glass.visible = false; aoRender(...args); fx.visible = true; M.glass.visible = gl; };
+  composer.addPass(gtao);
+  bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), 0.32, 0.65, 0.9);
+  composer.addPass(bloom);
+  composer.addPass(new OutputPass());
+  grade = new ShaderPass(GradeShader);
+  composer.addPass(grade);
+
+  controls = new OrbitControls(camera, canvas);
+  controls.enableDamping = true; controls.dampingFactor = 0.07;
+  controls.target.set(-0.3, 1.2, 0.3);
+  controls.minDistance = 0.8; controls.maxDistance = 8.5;
+  controls.maxPolarAngle = Math.PI * 0.53;
+  controls.enabled = false;
+
+  // labels
+  for (const p of parts) {
+    if (!p.anchor) continue;
+    const el = document.createElement('div'); el.className = 'tag'; el.textContent = LABEL_NAMES[p.name] || p.name;
+    $('labels').appendChild(el); p.el = el;
+  }
+  await stage('Compiling shaders…', 90);
+  renderer.compile(scene, camera);
+  await stage('Raising steam…', 100);
+}
+const LABEL_NAMES = {
+  crankshaft: 'Crank & crankshaft', flywheel: 'Flywheel', conrod: 'Connecting rod', crosshead: 'Crosshead, piston rod & piston',
+  cylinder: 'Cylinder (lagged)', backCover: 'Back cover', frontCover: 'Front cover & gland', slideBars: 'Slide bars',
+  valveChest: 'Valve chest', chestCover: 'Chest cover', valve: 'Slide valve & spindle', eccentric: 'Eccentric & rod',
+  governor: 'Governor & throttle', mainCap: 'Main bearing', outerBearing: 'Outboard bearing'
+};
+
+/* ===================================================================================
+   KINEMATICS
+   =================================================================================== */
+const state = { theta: 0, rpm: 0, target: 62, beta: 0.38, explode: 0, explodeTarget: 0, labels: false, cocksUntil: 7.5, cocksManual: false, psi: 0 };
+function updateMotion(dt) {
+  const th = state.theta, s = Math.sin(th), c = Math.cos(th);
+  const px = KX + R * c, py = CY + R * s;
+  const xc = px - Math.sqrt(L * L - (R * s) ** 2);
+  anim.crosshead.position.set(xc, CY, 0);
+  anim.conrod.position.set(xc, CY, 0); anim.conrod.rotation.z = Math.atan2(py - CY, px - xc);
+  anim.crank.rotation.z = th; anim.fly.rotation.z = th;
+  const ea = th + ECC_LEAD, ex = KX + ECC * Math.cos(ea), ey = CY + ECC * Math.sin(ea);
+  const vx = ex - Math.sqrt(LE * LE - (ey - CY) ** 2);
+  anim.ecc.position.set(ex, ey, VZ); anim.ecc.rotation.z = Math.atan2(CY - ey, vx - ex);
+  anim.valve.position.set(vx, CY, VZ);
+
+  // governor: ball height follows speed with a little lag
+  const betaT = 0.36 + 0.52 * Math.pow(clamp(state.rpm / 110, 0, 1), 1.25);
+  state.beta += (betaT - state.beta) * (1 - Math.exp(-dt * 2.2));
+  const b = state.beta, la = 0.27, hm = 0.135;
+  const govSpin = th * 2.0 * (anim.beltR1 / anim.beltR2);
+  anim.govSpin.rotation.y = govSpin;
+  anim.govShaft.rotation.z = -th * (anim.beltR1 / anim.beltR2);
+  for (const a of anim.govArms) a.g.rotation.z = a.side * b;
+  const sleeveY = 2.575 - 2 * hm * Math.cos(b);
+  anim.govSleeve.position.set(0, sleeveY, 0);
+  for (const l of anim.govLinks) {
+    const mx = l.side * (0.035 + hm * Math.sin(b)), my = 2.575 - hm * Math.cos(b);
+    const bx = l.side * 0.02, by = sleeveY + 0.03;
+    l.g.position.set(bx, by, 0);
+    l.g.rotation.z = Math.atan2(-(mx - bx), my - by);
+    l.g.scale.y = Math.hypot(mx - bx, my - by) / 0.14;
+  }
+  const lever = (sleeveY - 2.33) * 1.8;
+  anim.govLever.rotation.z = -lever;
+  anim.govDrop.position.set(0.16 + 0.22 * Math.cos(lever), 2.24 - 0.22 * Math.sin(lever), 0);
+  anim.govDrop.scale.y = (anim.govDrop.position.y - 1.705) / 0.5;
+
+  anim.beltTex.offset.x = -(th * anim.beltR1) / 1.6;
+  const pressure = 82 - state.rpm * 0.12 + Math.sin(th * 2) * 1.6 * (state.rpm / 60);
+  state.psi += (pressure - state.psi) * (1 - Math.exp(-dt * 3));
+  anim.needle.rotation.z = -(GAUGE_A0 + (GAUGE_A1 - GAUGE_A0) * clamp(state.psi, 0, 160) / 160);
+}
+
+function updateExplode(dt) {
+  const k = state.explodeTarget > state.explode ? 0.55 : 0.75;
+  state.explode = clamp(state.explode + Math.sign(state.explodeTarget - state.explode) * dt * k, 0, 1);
+  if (Math.abs(state.explode - state.explodeTarget) < 0.002) state.explode = state.explodeTarget;
+  const E = state.explode;
+  const span = 0.45;
+  for (const p of parts) {
+    const local = clamp((E * (1 + span) - p.delay * (span / 0.35)) , 0, 1);
+    const e = local * local * (3 - 2 * local);
+    p.wrap.position.copy(p.offset).multiplyScalar(e);
+  }
+  const vis = clamp(1 - E * 6, 0, 1);
+  anim.belt.material.opacity = vis; anim.belt.visible = vis > 0.01;
+}
+
+const _lv = new V3();
+function updateLabels() {
+  const show = state.labels || state.explode > 0.6;
+  const a = state.labels ? 1 : clamp((state.explode - 0.6) / 0.3, 0, 1);
+  const w = innerWidth, h = innerHeight;
+  for (const p of parts) {
+    if (!p.el) continue;
+    if (!show) { p.el.style.opacity = 0; continue; }
+    _lv.copy(p.anchor).add(p.wrap.position).project(camera);
+    const vis = _lv.z < 1 && Math.abs(_lv.x) < 1.05 && Math.abs(_lv.y) < 1.05;
+    p.el.style.opacity = vis ? a : 0;
+    p.sx = (_lv.x + 1) / 2 * w; p.sy = (1 - _lv.y) / 2 * h - 14; p.vis = vis;
+    if (!p.ew) p.ew = p.el.offsetWidth || 120;
+  }
+  // nudge overlapping tags apart (greedy, top to bottom)
+  const vis = parts.filter((p) => p.el && show && p.vis).sort((a, b) => a.sy - b.sy);
+  for (let i = 0; i < vis.length; i++) for (let j = 0; j < i; j++) {
+    const A = vis[i], B = vis[j];
+    if (Math.abs(A.sx - B.sx) < (A.ew + B.ew) / 2 + 6 && A.sy - B.sy < 24) A.sy = B.sy + 24;
+  }
+  for (const p of vis) p.el.style.transform = `translate(${p.sx.toFixed(1)}px, ${p.sy.toFixed(1)}px) translate(-50%, -100%)`;
+}
+
+/* steam emitters */
+let lastTheta = 0, glandTimer = 0, leakTimer = 0;
+function updateSteam(dt, t) {
+  const cocks = state.cocksManual || t < state.cocksUntil;
+  const strokes = Math.floor(state.theta / Math.PI), prevStrokes = Math.floor(lastTheta / Math.PI);
+  const run = clamp(state.rpm / 60, 0, 1.5);
+  if (cocks && state.rpm > 2) {
+    const rate = 70 * run;
+    const n = Math.floor(rate * dt + rand());
+    for (let i = 0; i < n; i++) {
+      const back = (strokes % 2 === 0);
+      const x = CYLX + (back ? -0.3 : 0.3) + 0.07;
+      const sp = 1.4 + rand() * 1.2;
+      steam.emit(x, CY - 0.245, 0.24, (rand() - 0.5) * 0.4, -0.55 * sp, 0.9 * sp, 1.4 + rand() * 1.2, 0.05, 0.75 + rand() * 0.5, 0.42);
+    }
+  }
+  if (strokes !== prevStrokes && state.rpm > 4) {
+    for (let i = 0; i < 3; i++) steam.emit(CYLX + 0.58, CY + (rand() - 0.5) * 0.04, (rand() - 0.5) * 0.04, 0.05 + rand() * 0.1, 0.12, (rand() - 0.5) * 0.06, 2.2, 0.02, 0.22, 0.13);
+    steam.emit(-1.06, CY, VZ, 0.06, 0.1, 0.02, 2.0, 0.015, 0.15, 0.1);
+  }
+  leakTimer -= dt;
+  if (leakTimer < 0 && state.rpm > 1) { leakTimer = 0.35 + rand() * 0.5; steam.emit(-1.98, 1.645 + 0.25, GZ, 0, 0.12, 0, 2.6, 0.02, 0.2, 0.08); }
+  lastTheta = state.theta;
+  steam.update(dt, t);
+}
+
+/* ===================================================================================
+   CINEMATIC CAMERA
+   =================================================================================== */
+const SHOTS = [
+  { title: 'The Engine House', sub: 'Alderworth & Co. horizontal mill engine, 1889', dur: 11, p: [[5.2, 3.0, 5.4], [3.7, 2.15, 4.1]], t: [[-0.5, 1.15, 0.15], [-0.45, 1.2, 0.2]], fov: [40, 35] },
+  { title: 'Crosshead & Slide Bars', sub: 'the piston rod pulled true between polished guides', dur: 8, p: [[0.45, 1.5, -1.3], [-1.05, 1.42, -1.12]], t: [[-0.15, 1.25, 0], [-0.75, 1.25, 0]], fov: [34, 32] },
+  { title: 'Flywheel', sub: 'eight-spoke cast rim, 2.2 m across', dur: 8, p: [[3.0, 0.42, 3.4], [1.8, 0.38, 3.95]], t: [[0.9, 1.35, 0.95], [0.85, 1.45, 0.95]], fov: [42, 40] },
+  { title: 'Watt Governor', sub: 'flying balls rise with speed and trim the throttle', dur: 8, p: [[-0.65, 2.1, 1.8], [-0.95, 2.55, 1.45]], t: [[-1.45, 2.28, 0.43], [-1.45, 2.36, 0.43]], fov: [30, 28] },
+  { title: 'Cylinder & Valve Chest', sub: 'mahogany lagging, brass bands, soot from the steam joints', dur: 9, p: [[-3.4, 1.95, 2.6], [-2.75, 1.5, 1.6]], t: [[-1.45, 1.35, 0.3], [-1.35, 1.3, 0.35]], fov: [36, 34] },
+  { title: 'Eccentric & Valve Rod', sub: 'the eccentric shuffles the slide valve a quarter-turn ahead', dur: 7, p: [[-0.55, 1.58, 0.68], [-0.15, 1.48, 0.63]], t: [[0.9, 1.2, 0.42], [0.9, 1.22, 0.45]], fov: [46, 44] },
+  { title: 'Crank & Connecting Rod', sub: 'marine big-end on an overhung crank', dur: 8, p: [[2.1, 1.75, -1.75], [1.35, 1.35, -1.3]], t: [[0.6, 1.2, 0], [0.75, 1.2, 0]], fov: [34, 33] },
+  { title: 'Overhead', sub: '', dur: 8, p: [[0.6, 5.1, 2.1], [-0.8, 4.9, -0.5]], t: [[-0.3, 1.0, 0.25], [-0.4, 1.0, 0.3]], fov: [42, 42] },
+  { title: 'Exploded View', sub: 'every part drawn back along its line of assembly', dur: 13, orbit: { c: [-0.4, 1.5, 0.5], r: 5.4, a: [-0.55, 0.3], y: [3.4, 2.9] }, fov: [44, 44], explode: true }
+];
+const tour = { on: true, i: 0, t: 0 };
+const _cp = new V3(), _ct = new V3();
+function shotPose(sh, u) {
+  const e = lerp(u, smooth(u), 0.6);
+  if (sh.orbit) {
+    const o = sh.orbit, a = lerp(o.a[0], o.a[1], e);
+    _cp.set(o.c[0] + Math.sin(a) * o.r, lerp(o.y[0], o.y[1], e), o.c[2] + Math.cos(a) * o.r);
+    _ct.set(...o.c);
+  } else {
+    _cp.set(lerp(sh.p[0][0], sh.p[1][0], e), lerp(sh.p[0][1], sh.p[1][1], e), lerp(sh.p[0][2], sh.p[1][2], e));
+    _ct.set(lerp(sh.t[0][0], sh.t[1][0], e), lerp(sh.t[0][1], sh.t[1][1], e), lerp(sh.t[0][2], sh.t[1][2], e));
+  }
+  return lerp(sh.fov[0], sh.fov[1], e);
+}
+function startShot(i) {
+  tour.i = (i + SHOTS.length) % SHOTS.length; tour.t = 0;
+  const sh = SHOTS[tour.i];
+  const el = $('shot'); el.innerHTML = sh.title + (sh.sub ? `<small>${sh.sub}</small>` : ''); el.style.opacity = 0;
+  if (sh.explode) state.explodeTarget = 1; else if (!manualExplode) state.explodeTarget = 0;
+}
+let manualExplode = false;
+function updateTour(dt, now) {
+  const sh = SHOTS[tour.i];
+  tour.t += dt;
+  const u = clamp(tour.t / sh.dur, 0, 1);
+  const fov = shotPose(sh, u);
+  // gentle hand-held drift
+  _cp.x += Math.sin(now * 0.53) * 0.012 + Math.sin(now * 1.37) * 0.004;
+  _cp.y += Math.sin(now * 0.71 + 1.0) * 0.009;
+  camera.position.copy(_cp); camera.lookAt(_ct);
+  if (Math.abs(camera.fov - fov) > 0.01) { camera.fov = fov; camera.updateProjectionMatrix(); }
+  if (sh.explode && tour.t > sh.dur - 3.2) state.explodeTarget = 0;
+  const fadeIn = clamp(tour.t / 0.6, 0, 1), fadeOut = clamp((sh.dur - tour.t) / 0.6, 0, 1);
+  $('fade').style.opacity = (1 - Math.min(fadeIn, fadeOut)).toFixed(3);
+  $('shot').style.opacity = (tour.t > 0.8 && tour.t < sh.dur - 1.6) ? 1 : 0;
+  if (tour.t >= sh.dur) startShot(tour.i + 1);
+}
+
+/* ===================================================================================
+   SOUND (synthesised: exhaust beats, valve-gear clack, steam hiss)
+   =================================================================================== */
+const audio = { ctx: null, on: false, noise: null, hiss: null, master: null };
+function initAudio() {
+  const ctx = new (window.AudioContext || window.webkitAudioContext)();
+  const len = ctx.sampleRate * 2, buf = ctx.createBuffer(1, len, ctx.sampleRate), d = buf.getChannelData(0);
+  let b0 = 0; for (let i = 0; i < len; i++) { const w = Math.random() * 2 - 1; b0 = 0.97 * b0 + 0.03 * w; d[i] = w * 0.5 + b0 * 3; }
+  audio.ctx = ctx; audio.noise = buf;
+  audio.master = ctx.createGain(); audio.master.gain.value = 0.0; audio.master.connect(ctx.destination);
+  const src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
+  const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 3000;
+  audio.hiss = ctx.createGain(); audio.hiss.gain.value = 0.02;
+  src.connect(hp).connect(audio.hiss).connect(audio.master); src.start();
+}
+function chuff(strength) {
+  const ctx = audio.ctx, t = ctx.currentTime;
+  const s = ctx.createBufferSource(); s.buffer = audio.noise; s.playbackRate.value = 0.8 + Math.random() * 0.2;
+  const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 420 + Math.random() * 120; bp.Q.value = 0.9;
+  const g = ctx.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.5 * strength, t + 0.015); g.gain.exponentialRampToValueAtTime(0.001, t + 0.32);
+  s.connect(bp).connect(g).connect(audio.master); s.start(t, Math.random()); s.stop(t + 0.4);
+  const o = ctx.createOscillator(); o.type = 'triangle'; o.frequency.setValueAtTime(140, t); o.frequency.exponentialRampToValueAtTime(60, t + 0.05);
+  const og = ctx.createGain(); og.gain.setValueAtTime(0.06 * strength, t); og.gain.exponentialRampToValueAtTime(0.0005, t + 0.07);
+  o.connect(og).connect(audio.master); o.start(t); o.stop(t + 0.08);
+}
+let lastBeat = 0;
+function updateAudio(t) {
+  if (!audio.on || !audio.ctx) return;
+  const beat = Math.floor((state.theta + 0.4) / Math.PI);
+  if (beat !== lastBeat && state.rpm > 3) chuff(clamp(state.rpm / 70, 0.2, 1.1));
+  lastBeat = beat;
+  const cocks = state.cocksManual || t < state.cocksUntil;
+  audio.hiss.gain.setTargetAtTime((cocks ? 0.16 : 0.012) * clamp(state.rpm / 40, 0.15, 1), audio.ctx.currentTime, 0.2);
+}
+
+/* ===================================================================================
+   UI
+   =================================================================================== */
+const QUALITY = ['High', 'Medium', 'Low'];
+let quality = 0;
+function applyQuality() {
+  $('bQuality').textContent = QUALITY[quality];
+  gtao.enabled = quality === 0;
+  bloom.enabled = quality < 2;
+  const dpr = quality === 2 ? Math.min(BASE_DPR, 1) : BASE_DPR;
+  renderer.setPixelRatio(dpr); composer.setPixelRatio(dpr); onResize();
+}
+function setMode(cine) {
+  tour.on = cine; controls.enabled = !cine;
+  $('bTour').classList.toggle('on', cine); $('bOrbit').classList.toggle('on', !cine);
+  $('hint').style.opacity = cine ? 0 : 1;
+  if (cine) { startShot(tour.i); }
+  else {
+    $('fade').style.opacity = 0; $('shot').style.opacity = 0;
+    const dir = new V3(); camera.getWorldDirection(dir);
+    controls.target.copy(camera.position).addScaledVector(dir, clamp(camera.position.distanceTo(new V3(-0.3, 1.2, 0.3)), 1.5, 6));
+    if (camera.fov !== 38) { camera.fov = 38; camera.updateProjectionMatrix(); }
+    if (!manualExplode) state.explodeTarget = 0;
+  }
+}
+function wireUI() {
+  $('bTour').onclick = () => setMode(true);
+  $('bOrbit').onclick = () => setMode(false);
+  const toggleExplode = () => { manualExplode = state.explodeTarget < 0.5; state.explodeTarget = manualExplode ? 1 : 0; $('bExplode').classList.toggle('on', manualExplode); };
+  $('bExplode').onclick = toggleExplode;
+  const toggleLabels = () => { state.labels = !state.labels; $('bLabels').classList.toggle('on', state.labels); };
+  $('bLabels').onclick = toggleLabels;
+  $('bCocks').onclick = () => { state.cocksManual = !state.cocksManual; $('bCocks').classList.toggle('on', state.cocksManual); };
+  $('speed').oninput = (e) => { state.target = +e.target.value; };
+  $('bSound').onclick = () => {
+    if (!audio.ctx) initAudio();
+    audio.on = !audio.on; audio.ctx.resume();
+    audio.master.gain.setTargetAtTime(audio.on ? 0.9 : 0, audio.ctx.currentTime, 0.1);
+    $('bSound').classList.toggle('on', audio.on);
+  };
+  $('bQuality').onclick = () => { quality = (quality + 1) % 3; perf.done = true; applyQuality(); };
+  canvas.addEventListener('pointerdown', () => { if (tour.on) setMode(false); });
+  canvas.addEventListener('wheel', () => { if (tour.on) setMode(false); }, { passive: true });
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'e' || e.key === 'E') toggleExplode();
+    else if (e.key === 'l' || e.key === 'L') toggleLabels();
+    else if (e.key === 'c' || e.key === 'C') setMode(!tour.on);
+    else if (e.key === 'ArrowRight' && tour.on) startShot(tour.i + 1);
+    else if (e.key === 'ArrowLeft' && tour.on) startShot(tour.i - 1);
+  });
+}
+function onResize() {
+  const w = innerWidth, h = innerHeight;
+  camera.aspect = w / h; camera.updateProjectionMatrix();
+  renderer.setSize(w, h, false); composer.setSize(w, h);
+  const dpr = renderer.getPixelRatio();
+  grade.uniforms.uRes.value.set(w * dpr, h * dpr);
+  const sc = h * dpr / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2));
+  steam.mat.uniforms.uScale.value = sc; shafts.dm.uniforms.uScale.value = sc;
+}
+window.addEventListener('resize', () => { if (composer) onResize(); });
+
+function clampCamera() {
+  const p = camera.position;
+  p.x = clamp(p.x, ROOM.x0 + 0.3, ROOM.x1 - 0.3); p.z = clamp(p.z, ROOM.z0 + 0.3, ROOM.z1 - 0.3); p.y = clamp(p.y, 0.25, ROOM.h - 0.4);
+}
+
+/* ===================================================================================
+   MAIN LOOP
+   =================================================================================== */
+const clock = new THREE.Clock();
+let elapsed = 0;
+const perf = { frames: 0, time: -2, done: /[?&]nofallback/.test(location.search), tries: 0 };
+function frame() {
+  const dt = Math.min(clock.getDelta(), 1 / 20);
+  elapsed += dt;
+  // regulator: speed eases toward the setting, slowly at first while the engine warms
+  const tau = elapsed < 8 ? 3.2 : 1.6;
+  const target = elapsed < 1.2 ? 0 : state.target;
+  state.rpm += (target - state.rpm) * (1 - Math.exp(-dt / tau));
+  state.theta += state.rpm / 60 * TAU * dt;
+
+  updateMotion(dt);
+  updateExplode(dt);
+  updateSteam(dt, elapsed);
+  updateAudio(elapsed);
+  shafts.mat.uniforms.uTime.value = elapsed; shafts.dm.uniforms.uTime.value = elapsed;
+  grade.uniforms.uTime.value = elapsed;
+
+  if (tour.on) updateTour(dt, elapsed);
+  else { controls.update(); clampCamera(); }
+  const sc = renderer.getPixelRatio() * innerHeight / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2));
+  steam.mat.uniforms.uScale.value = sc; shafts.dm.uniforms.uScale.value = sc;
+
+  updateLabels();
+  $('rpm').textContent = state.rpm.toFixed(0) + ' rpm';
+  $('psi').textContent = state.psi.toFixed(0) + ' psi';
+  $('ang').textContent = ((state.theta * 180 / Math.PI) % 360).toFixed(0) + '°';
+  composer.render(dt);
+  perf.frames++; perf.time += dt;
+  if (perf.time > 4 && !perf.done) {
+    const fps = perf.frames / perf.time;
+    if (fps < 28 && quality < 2) { quality++; applyQuality(); perf.frames = 0; perf.time = 0; perf.tries++; if (perf.tries > 2) perf.done = true; }
+    else perf.done = true;
+  }
+  requestAnimationFrame(frame);
+}
+
+// Test hook for headless checks: window.__engine.pose(shotIndex, u)
+window.__engine = {
+  state, SHOTS,
+  pose(i, u = 0.5, explode = null) {
+    setMode(true); startShot(i); const sh = SHOTS[tour.i]; tour.t = u * sh.dur;
+    if (explode !== null) { state.explodeTarget = explode; state.explode = explode; }
+    elapsed = Math.max(elapsed, 9); state.rpm = state.target;
+  },
+  orbit(pos, tgt) { setMode(false); camera.position.set(...pos); controls.target.set(...tgt); controls.update(); }
+};
+
+build().then(() => {
+  wireUI(); onResize(); applyQuality();
+  startShot(0);
+  $('boot').style.opacity = 0; setTimeout(() => $('boot').remove(), 1000);
+  clock.start();
+  requestAnimationFrame(frame);
+}).catch(fail);
+</script>
+</body>
+</html>
