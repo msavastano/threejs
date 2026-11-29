@@ -1,0 +1,21 @@
+00:00.063  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+swarm gather_wren: 173 cubes, frames 433..462 (shown to 462)
+swarm gather_pebble: 231 cubes, frames 469..498 (shown to 498)
+swarm gather_hobb: 122 cubes, frames 493..522 (shown to 522)
+swarm gather_garra: 240 cubes, frames 499..528 (shown to 528)
+swarm gather_wolf: 481 cubes, frames 961..978 (shown to 978)
+swarm debris_0: 1552 cubes, frames 1345..1419 (shown to 1607)
+swarm debris_1: 1552 cubes, frames 1608..1766 (shown to 1766)
+swarm fx: 238 cubes, frames 499..1365 (shown to 1365)
+swarm dream_garra: 737 cubes, frames 1657..1775 (shown to 1775)
+swarm dream_hobb: 313 cubes, frames 1681..1799 (shown to 1799)
+swarm dream_pebble: 688 cubes, frames 1705..1823 (shown to 1823)
+swarm dream_wren: 480 cubes, frames 1765..1883 (shown to 1883)
+swarm bead: 2 cubes, frames 1765..1921 (shown to 1921)
+wrote camera.json and events.json
+baked 2160 frames
+Info: Saved as "scene.blend"
+saved C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

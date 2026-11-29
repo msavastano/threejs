@@ -28,3 +28,7 @@ Thumbs.db
 
 # TypeScript incremental build info
 *.tsbuildinfo
+
+**/frames_*
+
+mona-lisa-ballet/prep/final_video.mp4

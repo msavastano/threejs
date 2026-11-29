@@ -1,0 +1,23 @@
+00:00.062  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+ℹ️  blendkit: Verbose is enabled [18:47:43.343, addon_updater.py:150]
+ℹ️  blendkit: Read in JSON settings from file [18:47:43.354, addon_updater.py:150]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [18:47:43.357, client_lib.py:163]
+BlenderMCP addon registered
+Created history step 1c065c70-f37c-4219-b5f7-73ca98d01c6b
+ℹ️  blendkit: Created new search history step [18:47:43.385, search.py:2741]
+ℹ️  blendkit: No temporarily enabled addons to clean up [18:47:43.385, download.py:431]
+00:04.328  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\mona-lisa-ballet\prep\scene.blend"
+ℹ️  blendkit: No temporarily enabled addons to clean up [18:47:43.735, download.py:431]
+00:50.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\mona-lisa-ballet\prep\look\e_0001.jpg'
+STILL 1 45.5s
+00:52.609  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\mona-lisa-ballet\prep\look\e_0612.jpg'
+STILL 612 2.3s
+00:54.937  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\mona-lisa-ballet\prep\look\e_1300.jpg'
+STILL 1300 2.3s
+STILLS DONE
+ℹ️  blendkit: Unregistering Blendkit add-on [18:48:34.047, __init__.py:3030]
+ℹ️  blendkit: No temporarily enabled addons to clean up [18:48:34.048, download.py:431]
+BlenderMCP addon unregistered
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

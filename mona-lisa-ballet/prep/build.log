@@ -1,0 +1,8 @@
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+C:\Users\millh\Local Documents\Claude_Cowork\threejs\mona-lisa-ballet\blender\build_scene.py:149: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+Info: Saved as "scene.blend"
+saved C:\Users\millh\Local Documents\Claude_Cowork\threejs\mona-lisa-ballet\prep\scene.blend
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

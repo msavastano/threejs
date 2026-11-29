@@ -1,0 +1,1983 @@
+00:00.047  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+ℹ️  blendkit: Verbose is enabled [21:09:28.351, addon_updater.py:150]
+ℹ️  blendkit: Read in JSON settings from file [21:09:28.362, addon_updater.py:150]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [21:09:28.366, client_lib.py:163]
+BlenderMCP addon registered
+Created history step 3ad38816-4a32-4584-abe4-b19279624ba5
+ℹ️  blendkit: Created new search history step [21:09:28.394, search.py:2741]
+ℹ️  blendkit: No temporarily enabled addons to clean up [21:09:28.395, download.py:431]
+00:05.500  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+ℹ️  blendkit: No temporarily enabled addons to clean up [21:09:28.568, download.py:431]
+RENDER preview BLENDER_EEVEE 960x540 8 samples, frames 1-2160 (2160 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540
+00:20.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0001.png'
+FRAME 1 15.0s eta 9h01m
+00:24.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0002.png'
+FRAME 2 3.8s eta 5h39m
+00:29.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0003.png'
+FRAME 3 4.4s eta 4h38m
+00:31.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0004.png'
+FRAME 4 2.8s eta 3h54m
+00:36.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0005.png'
+FRAME 5 4.4s eta 3h38m
+00:39.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0006.png'
+FRAME 6 2.8s eta 3h19m
+00:42.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0007.png'
+FRAME 7 2.9s eta 3h05m
+00:44.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0008.png'
+FRAME 8 3.0s eta 2h55m
+00:47.859  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0009.png'
+FRAME 9 2.9s eta 2h47m
+00:50.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0010.png'
+FRAME 10 2.9s eta 2h40m
+00:53.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0011.png'
+FRAME 11 2.9s eta 1h57m
+00:56.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0012.png'
+FRAME 12 2.8s eta 1h53m
+00:59.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0013.png'
+FRAME 13 3.0s eta 1h48m
+01:02.297  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0014.png'
+FRAME 14 2.8s eta 1h48m
+01:05.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0015.png'
+FRAME 15 2.8s eta 1h43m
+01:08.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0016.png'
+FRAME 16 2.9s eta 1h43m
+01:10.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0017.png'
+FRAME 17 2.9s eta 1h43m
+01:13.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0018.png'
+FRAME 18 2.4s eta 1h41m
+01:16.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0019.png'
+FRAME 19 2.9s eta 1h41m
+01:18.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0020.png'
+FRAME 20 2.2s eta 1h38m
+01:21.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0021.png'
+FRAME 21 2.9s eta 1h38m
+01:24.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0022.png'
+FRAME 22 2.8s eta 1h38m
+01:27.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0023.png'
+FRAME 23 3.0s eta 1h38m
+01:29.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0024.png'
+FRAME 24 2.4s eta 1h37m
+01:32.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0025.png'
+FRAME 25 2.7s eta 1h36m
+01:34.813  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0026.png'
+FRAME 26 2.5s eta 1h35m
+01:37.609  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0027.png'
+FRAME 27 2.8s eta 1h34m
+01:41.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0028.png'
+FRAME 28 3.8s eta 1h39m
+01:44.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0029.png'
+FRAME 29 2.8s eta 1h39m
+01:47.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0030.png'
+FRAME 30 3.0s eta 1h42m
+01:50.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0031.png'
+FRAME 31 2.8s eta 1h41m
+01:53.781  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0032.png'
+FRAME 32 3.8s eta 1h45m
+01:56.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0033.png'
+FRAME 33 3.0s eta 1h45m
+01:59.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0034.png'
+FRAME 34 2.4s eta 1h45m
+02:02.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0035.png'
+FRAME 35 3.0s eta 1h45m
+02:06.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0036.png'
+FRAME 36 3.8s eta 1h50m
+02:09.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0037.png'
+FRAME 37 3.0s eta 1h51m
+02:11.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0038.png'
+FRAME 38 2.4s eta 1h46m
+02:14.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0039.png'
+FRAME 39 2.9s eta 1h46m
+02:17.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0040.png'
+FRAME 40 2.9s eta 1h46m
+02:20.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0041.png'
+FRAME 41 2.8s eta 1h45m
+02:22.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0042.png'
+FRAME 42 2.5s eta 1h41m
+02:25.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0043.png'
+FRAME 43 2.9s eta 1h40m
+02:28.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0044.png'
+FRAME 44 2.9s eta 1h42m
+02:31.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0045.png'
+FRAME 45 2.9s eta 1h41m
+02:33.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0046.png'
+FRAME 46 2.4s eta 1h36m
+02:36.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0047.png'
+FRAME 47 2.8s eta 1h35m
+02:38.641  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0048.png'
+FRAME 48 2.4s eta 1h35m
+02:41.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0049.png'
+FRAME 49 2.6s eta 1h34m
+02:43.781  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0050.png'
+FRAME 50 2.5s eta 1h33m
+02:47.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0051.png'
+FRAME 51 4.1s eta 1h37m
+02:50.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0052.png'
+FRAME 52 2.4s eta 1h37m
+02:54.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0053.png'
+FRAME 53 4.4s eta 1h43m
+02:57.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0054.png'
+FRAME 54 2.7s eta 1h42m
+03:00.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0055.png'
+FRAME 55 2.7s eta 1h42m
+03:02.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0056.png'
+FRAME 56 2.5s eta 1h42m
+03:07.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0057.png'
+FRAME 57 4.4s eta 1h47m
+03:09.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0058.png'
+FRAME 58 2.9s eta 1h49m
+03:13.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0059.png'
+FRAME 59 3.0s eta 1h51m
+03:15.609  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0060.png'
+FRAME 60 2.6s eta 1h51m
+03:18.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0061.png'
+FRAME 61 3.2s eta 1h48m
+03:21.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0062.png'
+FRAME 62 2.2s eta 1h47m
+03:24.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0063.png'
+FRAME 63 3.0s eta 1h42m
+03:26.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0064.png'
+FRAME 64 2.4s eta 1h41m
+03:30.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0065.png'
+FRAME 65 4.4s eta 1h46m
+03:33.688  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0066.png'
+FRAME 66 2.9s eta 1h48m
+03:36.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0067.png'
+FRAME 67 2.9s eta 1h43m
+03:39.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0068.png'
+FRAME 68 2.9s eta 1h42m
+03:42.344  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0069.png'
+FRAME 69 2.9s eta 1h42m
+03:45.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0070.png'
+FRAME 70 2.8s eta 1h43m
+03:48.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0071.png'
+FRAME 71 2.9s eta 1h41m
+03:50.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0072.png'
+FRAME 72 2.9s eta 1h44m
+03:53.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0073.png'
+FRAME 73 3.0s eta 1h44m
+03:56.766  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0074.png'
+FRAME 74 2.8s eta 1h45m
+03:59.688  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0075.png'
+FRAME 75 2.9s eta 1h40m
+04:02.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0076.png'
+FRAME 76 2.8s eta 1h40m
+04:05.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0077.png'
+FRAME 77 2.9s eta 1h40m
+04:08.297  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0078.png'
+FRAME 78 2.9s eta 1h39m
+04:12.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0079.png'
+FRAME 79 4.4s eta 1h45m
+04:15.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0080.png'
+FRAME 80 3.0s eta 1h45m
+04:18.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0081.png'
+FRAME 81 2.9s eta 1h45m
+04:21.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0082.png'
+FRAME 82 2.9s eta 1h45m
+04:24.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0083.png'
+FRAME 83 2.9s eta 1h45m
+04:27.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0084.png'
+FRAME 84 2.9s eta 1h45m
+04:30.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0085.png'
+FRAME 85 2.9s eta 1h45m
+04:33.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0086.png'
+FRAME 86 3.0s eta 1h46m
+04:35.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0087.png'
+FRAME 87 2.6s eta 1h44m
+04:39.953  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0088.png'
+FRAME 88 4.2s eta 1h49m
+04:44.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0089.png'
+FRAME 89 4.4s eta 1h49m
+04:47.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0090.png'
+FRAME 90 3.0s eta 1h49m
+04:50.344  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0091.png'
+FRAME 91 3.0s eta 1h49m
+04:53.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0092.png'
+FRAME 92 2.9s eta 1h49m
+04:56.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0093.png'
+FRAME 93 2.9s eta 1h49m
+04:58.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0094.png'
+FRAME 94 2.5s eta 1h47m
+05:01.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0095.png'
+FRAME 95 2.9s eta 1h47m
+05:04.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0096.png'
+FRAME 96 2.5s eta 1h46m
+05:07.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0097.png'
+FRAME 97 3.0s eta 1h47m
+05:09.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0098.png'
+FRAME 98 2.5s eta 1h41m
+05:12.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0099.png'
+FRAME 99 3.0s eta 1h36m
+05:14.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0100.png'
+FRAME 100 2.4s eta 1h34m
+05:19.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0101.png'
+FRAME 101 4.5s eta 1h40m
+05:21.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0102.png'
+FRAME 102 2.5s eta 1h38m
+05:26.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0103.png'
+FRAME 103 4.4s eta 1h43m
+05:28.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0104.png'
+FRAME 104 2.5s eta 1h43m
+05:31.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0105.png'
+FRAME 105 3.0s eta 1h43m
+05:34.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0106.png'
+FRAME 106 2.5s eta 1h44m
+05:37.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0107.png'
+FRAME 107 3.0s eta 1h43m
+05:40.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0108.png'
+FRAME 108 2.8s eta 1h44m
+05:43.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0109.png'
+FRAME 109 3.0s eta 1h44m
+05:45.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0110.png'
+FRAME 110 2.5s eta 1h44m
+05:48.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0111.png'
+FRAME 111 2.9s eta 1h39m
+05:52.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0112.png'
+FRAME 112 4.4s eta 1h45m
+05:55.859  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0113.png'
+FRAME 113 2.9s eta 1h40m
+05:58.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0114.png'
+FRAME 114 3.0s eta 1h42m
+06:03.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0115.png'
+FRAME 115 4.4s eta 1h47m
+06:07.375  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0116.png'
+FRAME 116 4.1s eta 1h52m
+06:11.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0117.png'
+FRAME 117 4.5s eta 1h57m
+06:14.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0118.png'
+FRAME 118 2.4s eta 1h55m
+06:18.781  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0119.png'
+FRAME 119 4.6s eta 2h01m
+06:22.813  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0120.png'
+FRAME 120 4.0s eta 2h06m
+06:27.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0121.png'
+FRAME 121 4.5s eta 2h11m
+06:30.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0122.png'
+FRAME 122 2.7s eta 2h06m
+06:33.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0123.png'
+FRAME 123 3.0s eta 2h06m
+06:34.938  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0124.png'
+FRAME 124 1.9s eta 2h02m
+06:39.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0125.png'
+FRAME 125 4.6s eta 2h02m
+06:42.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0126.png'
+FRAME 126 3.2s eta 1h59m
+06:47.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0127.png'
+FRAME 127 4.5s eta 2h00m
+06:49.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0128.png'
+FRAME 128 2.7s eta 2h01m
+06:54.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0129.png'
+FRAME 129 4.5s eta 2h00m
+06:57.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0130.png'
+FRAME 130 3.0s eta 1h57m
+07:00.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0131.png'
+FRAME 131 3.1s eta 1h52m
+07:03.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0132.png'
+FRAME 132 2.5s eta 1h51m
+07:06.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0133.png'
+FRAME 133 3.0s eta 1h51m
+07:10.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0134.png'
+FRAME 134 4.1s eta 1h58m
+07:13.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0135.png'
+FRAME 135 2.9s eta 1h53m
+07:15.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0136.png'
+FRAME 136 2.8s eta 1h51m
+07:18.859  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0137.png'
+FRAME 137 3.0s eta 1h46m
+07:21.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0138.png'
+FRAME 138 2.7s eta 1h46m
+07:24.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0139.png'
+FRAME 139 3.0s eta 1h41m
+07:27.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0140.png'
+FRAME 140 2.8s eta 1h40m
+07:30.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0141.png'
+FRAME 141 3.0s eta 1h40m
+07:33.344  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0142.png'
+FRAME 142 3.0s eta 1h42m
+07:37.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0143.png'
+FRAME 143 4.6s eta 1h47m
+07:41.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0144.png'
+FRAME 144 3.1s eta 1h44m
+07:44.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0145.png'
+FRAME 145 3.3s eta 1h45m
+07:49.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0146.png'
+FRAME 146 4.7s eta 1h51m
+07:52.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0147.png'
+FRAME 147 3.4s eta 1h52m
+07:55.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0148.png'
+FRAME 148 3.1s eta 1h53m
+08:00.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0149.png'
+FRAME 149 4.6s eta 1h59m
+08:04.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0150.png'
+FRAME 150 4.0s eta 2h03m
+08:07.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0151.png'
+FRAME 151 3.0s eta 2h03m
+08:10.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0152.png'
+FRAME 152 3.0s eta 2h03m
+08:14.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0153.png'
+FRAME 153 4.5s eta 2h02m
+08:17.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0154.png'
+FRAME 154 2.6s eta 2h01m
+08:20.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0155.png'
+FRAME 155 3.0s eta 1h59m
+08:24.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0156.png'
+FRAME 156 4.3s eta 1h58m
+08:27.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0157.png'
+FRAME 157 3.1s eta 1h57m
+08:30.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0158.png'
+FRAME 158 2.7s eta 1h56m
+08:33.344  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0159.png'
+FRAME 159 3.1s eta 1h50m
+08:36.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0160.png'
+FRAME 160 2.7s eta 1h46m
+08:40.609  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0161.png'
+FRAME 161 4.6s eta 1h51m
+08:43.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0162.png'
+FRAME 162 2.9s eta 1h51m
+08:47.859  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0163.png'
+FRAME 163 4.3s eta 1h50m
+08:52.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0164.png'
+FRAME 164 4.3s eta 1h56m
+08:55.297  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0165.png'
+FRAME 165 3.1s eta 1h56m
+08:59.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0166.png'
+FRAME 166 4.4s eta 1h56m
+09:02.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0167.png'
+FRAME 167 3.1s eta 1h56m
+09:05.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0168.png'
+FRAME 168 3.2s eta 1h58m
+09:09.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0169.png'
+FRAME 169 3.2s eta 1h58m
+09:12.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0170.png'
+FRAME 170 2.9s eta 1h59m
+09:16.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0171.png'
+FRAME 171 4.4s eta 1h58m
+09:19.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0172.png'
+FRAME 172 3.2s eta 1h59m
+09:22.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0173.png'
+FRAME 173 3.1s eta 1h55m
+09:25.859  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0174.png'
+FRAME 174 3.1s eta 1h51m
+09:29.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0175.png'
+FRAME 175 3.3s eta 1h51m
+09:31.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0176.png'
+FRAME 176 2.6s eta 1h45m
+09:36.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0177.png'
+FRAME 177 4.4s eta 1h50m
+09:39.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0178.png'
+FRAME 178 3.1s eta 1h49m
+09:43.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0179.png'
+FRAME 179 4.4s eta 1h53m
+09:46.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0180.png'
+FRAME 180 3.0s eta 1h53m
+09:50.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0181.png'
+FRAME 181 4.3s eta 1h53m
+09:53.641  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0182.png'
+FRAME 182 2.8s eta 1h52m
+09:58.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0183.png'
+FRAME 183 4.4s eta 1h56m
+10:01.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0184.png'
+FRAME 184 3.0s eta 1h55m
+10:05.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0185.png'
+FRAME 185 4.4s eta 1h59m
+10:09.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0186.png'
+FRAME 186 4.3s eta 2h05m
+10:12.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0187.png'
+FRAME 187 3.2s eta 2h01m
+10:15.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0188.png'
+FRAME 188 2.9s eta 2h00m
+10:20.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0189.png'
+FRAME 189 4.3s eta 2h00m
+10:22.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0190.png'
+FRAME 190 2.7s eta 1h59m
+10:27.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0191.png'
+FRAME 191 4.4s eta 1h59m
+10:30.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0192.png'
+FRAME 192 3.1s eta 2h00m
+10:35.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0193.png'
+FRAME 193 4.7s eta 2h01m
+10:38.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0194.png'
+FRAME 194 3.1s eta 2h01m
+10:42.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0195.png'
+FRAME 195 4.3s eta 2h01m
+10:46.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0196.png'
+FRAME 196 4.4s eta 2h01m
+10:51.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0197.png'
+FRAME 197 4.3s eta 2h05m
+10:53.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0198.png'
+FRAME 198 2.8s eta 2h04m
+10:58.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0199.png'
+FRAME 199 4.4s eta 2h04m
+11:02.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0200.png'
+FRAME 200 4.4s eta 2h10m
+11:05.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0201.png'
+FRAME 201 3.2s eta 2h06m
+11:08.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0202.png'
+FRAME 202 2.3s eta 2h03m
+11:11.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0203.png'
+FRAME 203 3.2s eta 1h58m
+11:14.375  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0204.png'
+FRAME 204 3.0s eta 1h58m
+11:17.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0205.png'
+FRAME 205 3.2s eta 1h54m
+11:20.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0206.png'
+FRAME 206 3.1s eta 1h49m
+11:25.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0207.png'
+FRAME 207 4.6s eta 1h50m
+11:28.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0208.png'
+FRAME 208 3.0s eta 1h51m
+11:31.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0209.png'
+FRAME 209 3.2s eta 1h47m
+11:34.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0210.png'
+FRAME 210 3.0s eta 1h43m
+11:37.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0211.png'
+FRAME 211 3.1s eta 1h42m
+11:41.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0212.png'
+FRAME 212 4.4s eta 1h49m
+11:44.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0213.png'
+FRAME 213 3.0s eta 1h49m
+11:48.125  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0214.png'
+FRAME 214 3.2s eta 1h49m
+11:51.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0215.png'
+FRAME 215 3.1s eta 1h49m
+11:54.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0216.png'
+FRAME 216 3.2s eta 1h49m
+11:57.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0217.png'
+FRAME 217 3.1s eta 1h44m
+12:00.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0218.png'
+FRAME 218 3.0s eta 1h44m
+12:05.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0219.png'
+FRAME 219 4.5s eta 1h48m
+12:09.641  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0220.png'
+FRAME 220 4.6s eta 1h53m
+12:12.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0221.png'
+FRAME 221 3.1s eta 1h53m
+12:15.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0222.png'
+FRAME 222 3.1s eta 1h49m
+12:18.813  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0223.png'
+FRAME 223 3.0s eta 1h49m
+12:21.938  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0224.png'
+FRAME 224 3.1s eta 1h49m
+12:26.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0225.png'
+FRAME 225 4.5s eta 1h53m
+12:29.688  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0226.png'
+FRAME 226 3.2s eta 1h53m
+12:32.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0227.png'
+FRAME 227 3.0s eta 1h53m
+12:35.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0228.png'
+FRAME 228 3.1s eta 1h53m
+12:40.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0229.png'
+FRAME 229 4.5s eta 1h53m
+12:43.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0230.png'
+FRAME 230 2.9s eta 1h48m
+12:46.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0231.png'
+FRAME 231 3.0s eta 1h47m
+12:49.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0232.png'
+FRAME 232 3.1s eta 1h47m
+12:52.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0233.png'
+FRAME 233 3.0s eta 1h47m
+12:55.375  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0234.png'
+FRAME 234 3.1s eta 1h47m
+12:58.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0235.png'
+FRAME 235 3.1s eta 1h42m
+13:02.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0236.png'
+FRAME 236 4.5s eta 1h46m
+13:06.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0237.png'
+FRAME 237 3.2s eta 1h47m
+13:09.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0238.png'
+FRAME 238 3.0s eta 1h46m
+13:13.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0239.png'
+FRAME 239 4.5s eta 1h46m
+13:16.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0240.png'
+FRAME 240 3.1s eta 1h47m
+13:21.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0241.png'
+FRAME 241 4.4s eta 1h51m
+13:24.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0242.png'
+FRAME 242 3.2s eta 1h52m
+13:27.375  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0243.png'
+FRAME 243 3.0s eta 1h52m
+13:30.344  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0244.png'
+FRAME 244 3.0s eta 1h51m
+13:33.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0245.png'
+FRAME 245 3.0s eta 1h51m
+13:36.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0246.png'
+FRAME 246 2.9s eta 1h46m
+13:39.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0247.png'
+FRAME 247 3.0s eta 1h45m
+13:42.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0248.png'
+FRAME 248 3.0s eta 1h45m
+13:45.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0249.png'
+FRAME 249 3.0s eta 1h40m
+13:48.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0250.png'
+FRAME 250 3.0s eta 1h40m
+13:51.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0251.png'
+FRAME 251 3.0s eta 1h35m
+13:54.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0252.png'
+FRAME 252 3.0s eta 1h34m
+13:57.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0253.png'
+FRAME 253 3.0s eta 1h34m
+14:00.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0254.png'
+FRAME 254 2.9s eta 1h34m
+14:03.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0255.png'
+FRAME 255 3.0s eta 1h34m
+14:06.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0256.png'
+FRAME 256 3.0s eta 1h34m
+14:09.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0257.png'
+FRAME 257 3.0s eta 1h34m
+14:12.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0258.png'
+FRAME 258 3.0s eta 1h34m
+14:15.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0259.png'
+FRAME 259 3.0s eta 1h34m
+14:18.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0260.png'
+FRAME 260 3.0s eta 1h34m
+14:21.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0261.png'
+FRAME 261 2.9s eta 1h34m
+14:24.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0262.png'
+FRAME 262 3.0s eta 1h34m
+14:27.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0263.png'
+FRAME 263 3.0s eta 1h34m
+14:29.906  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0264.png'
+FRAME 264 2.9s eta 1h34m
+14:32.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0265.png'
+FRAME 265 2.9s eta 1h34m
+14:35.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0266.png'
+FRAME 266 2.9s eta 1h33m
+14:38.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0267.png'
+FRAME 267 3.0s eta 1h33m
+14:41.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0268.png'
+FRAME 268 2.9s eta 1h33m
+14:44.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0269.png'
+FRAME 269 3.1s eta 1h33m
+14:47.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0270.png'
+FRAME 270 2.9s eta 1h33m
+14:50.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0271.png'
+FRAME 271 2.8s eta 1h33m
+14:53.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0272.png'
+FRAME 272 2.9s eta 1h32m
+14:56.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0273.png'
+FRAME 273 2.9s eta 1h32m
+14:59.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0274.png'
+FRAME 274 2.8s eta 1h31m
+15:02.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0275.png'
+FRAME 275 2.9s eta 1h31m
+15:04.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0276.png'
+FRAME 276 2.9s eta 1h31m
+15:07.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0277.png'
+FRAME 277 2.8s eta 1h30m
+15:10.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0278.png'
+FRAME 278 2.8s eta 1h30m
+15:13.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0279.png'
+FRAME 279 2.9s eta 1h29m
+15:16.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0280.png'
+FRAME 280 2.9s eta 1h29m
+15:19.125  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0281.png'
+FRAME 281 2.8s eta 1h29m
+15:21.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0282.png'
+FRAME 282 2.7s eta 1h28m
+15:24.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0283.png'
+FRAME 283 2.8s eta 1h28m
+15:27.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0284.png'
+FRAME 284 2.8s eta 1h28m
+15:30.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0285.png'
+FRAME 285 2.9s eta 1h28m
+15:33.297  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0286.png'
+FRAME 286 3.0s eta 1h28m
+15:35.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0287.png'
+FRAME 287 2.7s eta 1h28m
+15:38.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0288.png'
+FRAME 288 2.7s eta 1h27m
+15:41.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0289.png'
+FRAME 289 2.7s eta 1h27m
+15:44.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0290.png'
+FRAME 290 2.8s eta 1h26m
+15:46.766  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0291.png'
+FRAME 291 2.6s eta 1h26m
+15:49.688  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0292.png'
+FRAME 292 2.9s eta 1h26m
+15:52.375  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0293.png'
+FRAME 293 2.7s eta 1h26m
+15:54.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0294.png'
+FRAME 294 2.2s eta 1h24m
+15:57.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0295.png'
+FRAME 295 2.7s eta 1h23m
+16:00.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0296.png'
+FRAME 296 2.8s eta 1h23m
+16:02.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0297.png'
+FRAME 297 2.8s eta 1h23m
+16:05.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0298.png'
+FRAME 298 2.6s eta 1h23m
+16:08.297  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0299.png'
+FRAME 299 2.9s eta 1h23m
+16:11.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0300.png'
+FRAME 300 2.8s eta 1h23m
+16:13.688  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0301.png'
+FRAME 301 2.6s eta 1h23m
+16:16.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0302.png'
+FRAME 302 2.6s eta 1h22m
+16:18.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0303.png'
+FRAME 303 2.6s eta 1h21m
+16:21.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0304.png'
+FRAME 304 2.6s eta 1h23m
+16:23.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0305.png'
+FRAME 305 2.6s eta 1h22m
+16:26.641  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0306.png'
+FRAME 306 2.7s eta 1h22m
+16:29.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0307.png'
+FRAME 307 2.7s eta 1h21m
+16:32.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0308.png'
+FRAME 308 2.7s eta 1h22m
+16:34.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0309.png'
+FRAME 309 2.6s eta 1h21m
+16:37.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0310.png'
+FRAME 310 2.6s eta 1h20m
+16:39.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0311.png'
+FRAME 311 2.7s eta 1h20m
+16:42.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0312.png'
+FRAME 312 2.5s eta 1h20m
+16:45.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0313.png'
+FRAME 313 2.6s eta 1h20m
+16:47.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0314.png'
+FRAME 314 2.5s eta 1h20m
+16:50.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0315.png'
+FRAME 315 2.8s eta 1h21m
+16:52.953  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0316.png'
+FRAME 316 2.6s eta 1h20m
+16:55.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0317.png'
+FRAME 317 2.6s eta 1h20m
+16:58.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0318.png'
+FRAME 318 2.6s eta 1h20m
+17:00.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0319.png'
+FRAME 319 2.5s eta 1h19m
+17:03.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0320.png'
+FRAME 320 2.6s eta 1h19m
+17:05.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0321.png'
+FRAME 321 2.7s eta 1h19m
+17:08.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0322.png'
+FRAME 322 2.7s eta 1h20m
+17:11.375  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0323.png'
+FRAME 323 2.8s eta 1h20m
+17:13.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0324.png'
+FRAME 324 2.5s eta 1h20m
+17:16.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0325.png'
+FRAME 325 2.6s eta 1h19m
+17:19.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0326.png'
+FRAME 326 2.6s eta 1h19m
+17:21.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0327.png'
+FRAME 327 2.7s eta 1h20m
+17:24.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0328.png'
+FRAME 328 2.8s eta 1h20m
+17:27.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0329.png'
+FRAME 329 2.6s eta 1h20m
+17:29.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0330.png'
+FRAME 330 2.8s eta 1h21m
+17:32.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0331.png'
+FRAME 331 2.6s eta 1h20m
+17:35.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0332.png'
+FRAME 332 2.6s eta 1h20m
+17:37.906  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0333.png'
+FRAME 333 2.8s eta 1h20m
+17:40.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0334.png'
+FRAME 334 2.6s eta 1h21m
+17:43.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0335.png'
+FRAME 335 2.7s eta 1h21m
+17:45.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0336.png'
+FRAME 336 2.7s eta 1h21m
+17:48.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0337.png'
+FRAME 337 2.8s eta 1h21m
+17:51.297  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0338.png'
+FRAME 338 2.7s eta 1h21m
+17:53.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0339.png'
+FRAME 339 2.6s eta 1h21m
+17:56.688  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0340.png'
+FRAME 340 2.8s eta 1h21m
+17:59.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0341.png'
+FRAME 341 2.7s eta 1h21m
+18:02.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0342.png'
+FRAME 342 2.6s eta 1h21m
+18:04.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0343.png'
+FRAME 343 2.6s eta 1h20m
+18:07.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0344.png'
+FRAME 344 2.6s eta 1h20m
+18:09.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0345.png'
+FRAME 345 2.6s eta 1h20m
+18:12.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0346.png'
+FRAME 346 2.7s eta 1h20m
+18:15.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0347.png'
+FRAME 347 2.7s eta 1h20m
+18:17.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0348.png'
+FRAME 348 2.4s eta 1h19m
+18:20.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0349.png'
+FRAME 349 2.7s eta 1h19m
+18:22.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0350.png'
+FRAME 350 2.1s eta 1h17m
+18:25.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0351.png'
+FRAME 351 2.7s eta 1h17m
+18:27.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0352.png'
+FRAME 352 2.7s eta 1h17m
+18:30.375  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0353.png'
+FRAME 353 2.7s eta 1h17m
+18:33.125  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0354.png'
+FRAME 354 2.7s eta 1h17m
+18:35.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0355.png'
+FRAME 355 2.5s eta 1h17m
+18:38.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0356.png'
+FRAME 356 2.8s eta 1h18m
+18:41.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0357.png'
+FRAME 357 2.7s eta 1h17m
+18:43.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0358.png'
+FRAME 358 2.7s eta 1h18m
+18:46.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0359.png'
+FRAME 359 2.6s eta 1h18m
+18:49.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0360.png'
+FRAME 360 2.8s eta 1h20m
+18:51.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0361.png'
+FRAME 361 2.5s eta 1h20m
+18:54.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0362.png'
+FRAME 362 2.5s eta 1h19m
+18:56.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0363.png'
+FRAME 363 2.6s eta 1h19m
+18:59.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0364.png'
+FRAME 364 2.8s eta 1h19m
+19:02.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0365.png'
+FRAME 365 2.4s eta 1h18m
+19:04.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0366.png'
+FRAME 366 2.6s eta 1h18m
+19:07.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0367.png'
+FRAME 367 2.8s eta 1h18m
+19:10.297  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0368.png'
+FRAME 368 2.8s eta 1h19m
+19:12.953  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0369.png'
+FRAME 369 2.7s eta 1h19m
+19:15.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0370.png'
+FRAME 370 2.6s eta 1h18m
+19:18.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0371.png'
+FRAME 371 2.7s eta 1h19m
+19:21.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0372.png'
+FRAME 372 2.8s eta 1h19m
+19:23.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0373.png'
+FRAME 373 2.7s eta 1h20m
+19:26.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0374.png'
+FRAME 374 2.7s eta 1h19m
+19:29.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0375.png'
+FRAME 375 2.6s eta 1h20m
+19:31.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0376.png'
+FRAME 376 2.5s eta 1h19m
+19:34.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0377.png'
+FRAME 377 2.5s eta 1h19m
+19:36.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0378.png'
+FRAME 378 2.6s eta 1h18m
+19:39.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0379.png'
+FRAME 379 2.6s eta 1h18m
+19:41.813  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0380.png'
+FRAME 380 2.5s eta 1h18m
+19:44.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0381.png'
+FRAME 381 2.6s eta 1h17m
+19:46.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0382.png'
+FRAME 382 2.6s eta 1h16m
+19:49.641  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0383.png'
+FRAME 383 2.6s eta 1h16m
+19:52.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0384.png'
+FRAME 384 2.5s eta 1h15m
+19:54.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0385.png'
+FRAME 385 2.6s eta 1h16m
+19:57.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0386.png'
+FRAME 386 2.7s eta 1h16m
+20:00.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0387.png'
+FRAME 387 2.7s eta 1h17m
+20:03.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0388.png'
+FRAME 388 2.8s eta 1h17m
+20:05.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0389.png'
+FRAME 389 2.5s eta 1h17m
+20:08.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0390.png'
+FRAME 390 2.7s eta 1h17m
+20:10.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0391.png'
+FRAME 391 2.5s eta 1h17m
+20:13.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0392.png'
+FRAME 392 2.8s eta 1h18m
+20:16.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0393.png'
+FRAME 393 2.7s eta 1h18m
+20:18.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0394.png'
+FRAME 394 2.8s eta 1h19m
+20:21.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0395.png'
+FRAME 395 2.5s eta 1h18m
+20:23.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0396.png'
+FRAME 396 2.1s eta 1h16m
+20:26.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0397.png'
+FRAME 397 2.6s eta 1h16m
+20:28.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0398.png'
+FRAME 398 2.7s eta 1h15m
+20:31.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0399.png'
+FRAME 399 2.5s eta 1h15m
+20:34.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0400.png'
+FRAME 400 2.6s eta 1h15m
+20:36.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0401.png'
+FRAME 401 2.6s eta 1h15m
+20:39.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0402.png'
+FRAME 402 2.6s eta 1h15m
+20:41.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0403.png'
+FRAME 403 2.5s eta 1h14m
+20:44.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0404.png'
+FRAME 404 2.6s eta 1h13m
+20:47.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0405.png'
+FRAME 405 2.8s eta 1h14m
+20:49.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0406.png'
+FRAME 406 2.5s eta 1h15m
+20:52.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0407.png'
+FRAME 407 2.5s eta 1h15m
+20:54.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0408.png'
+FRAME 408 2.4s eta 1h14m
+20:57.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0409.png'
+FRAME 409 2.8s eta 1h15m
+21:00.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0410.png'
+FRAME 410 2.7s eta 1h15m
+21:02.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0411.png'
+FRAME 411 2.5s eta 1h15m
+21:05.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0412.png'
+FRAME 412 2.7s eta 1h15m
+21:07.688  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0413.png'
+FRAME 413 2.5s eta 1h15m
+21:10.375  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0414.png'
+FRAME 414 2.7s eta 1h15m
+21:13.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0415.png'
+FRAME 415 2.7s eta 1h15m
+21:15.609  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0416.png'
+FRAME 416 2.5s eta 1h15m
+21:18.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0417.png'
+FRAME 417 2.7s eta 1h16m
+21:21.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0418.png'
+FRAME 418 2.7s eta 1h16m
+21:23.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0419.png'
+FRAME 419 2.6s eta 1h16m
+21:26.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0420.png'
+FRAME 420 2.8s eta 1h16m
+21:29.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0421.png'
+FRAME 421 2.7s eta 1h17m
+21:31.766  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0422.png'
+FRAME 422 2.7s eta 1h17m
+21:34.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0423.png'
+FRAME 423 2.5s eta 1h16m
+21:36.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0424.png'
+FRAME 424 2.7s eta 1h16m
+21:39.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0425.png'
+FRAME 425 2.6s eta 1h16m
+21:42.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0426.png'
+FRAME 426 2.6s eta 1h16m
+21:44.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0427.png'
+FRAME 427 2.6s eta 1h16m
+21:47.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0428.png'
+FRAME 428 2.6s eta 1h15m
+21:50.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0429.png'
+FRAME 429 2.7s eta 1h16m
+21:52.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0430.png'
+FRAME 430 2.5s eta 1h15m
+21:55.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0431.png'
+FRAME 431 2.7s eta 1h15m
+21:58.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0432.png'
+FRAME 432 2.8s eta 1h15m
+22:03.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0433.png'
+FRAME 433 5.9s eta 1h25m
+22:06.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0434.png'
+FRAME 434 2.4s eta 1h24m
+22:08.938  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0435.png'
+FRAME 435 2.7s eta 1h24m
+22:11.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0436.png'
+FRAME 436 2.5s eta 1h24m
+22:14.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0437.png'
+FRAME 437 2.6s eta 1h24m
+22:16.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0438.png'
+FRAME 438 2.7s eta 1h24m
+22:19.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0439.png'
+FRAME 439 2.5s eta 1h23m
+22:21.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0440.png'
+FRAME 440 2.6s eta 1h24m
+22:24.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0441.png'
+FRAME 441 2.7s eta 1h24m
+22:27.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0442.png'
+FRAME 442 2.8s eta 1h23m
+22:30.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0443.png'
+FRAME 443 2.8s eta 1h15m
+22:32.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0444.png'
+FRAME 444 2.6s eta 1h15m
+22:35.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0445.png'
+FRAME 445 2.8s eta 1h15m
+22:37.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0446.png'
+FRAME 446 2.0s eta 1h14m
+22:40.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0447.png'
+FRAME 447 2.8s eta 1h14m
+22:42.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0448.png'
+FRAME 448 2.3s eta 1h13m
+22:45.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0449.png'
+FRAME 449 2.6s eta 1h13m
+22:47.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0450.png'
+FRAME 450 2.8s eta 1h14m
+22:50.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0451.png'
+FRAME 451 2.5s eta 1h13m
+22:53.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0452.png'
+FRAME 452 2.7s eta 1h13m
+22:56.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0453.png'
+FRAME 453 2.8s eta 1h13m
+22:58.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0454.png'
+FRAME 454 2.6s eta 1h13m
+23:01.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0455.png'
+FRAME 455 2.6s eta 1h13m
+23:03.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0456.png'
+FRAME 456 2.6s eta 1h14m
+23:06.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0457.png'
+FRAME 457 2.7s eta 1h14m
+23:09.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0458.png'
+FRAME 458 2.8s eta 1h15m
+23:11.906  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0459.png'
+FRAME 459 2.7s eta 1h15m
+23:14.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0460.png'
+FRAME 460 2.6s eta 1h15m
+23:17.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0461.png'
+FRAME 461 2.7s eta 1h15m
+23:19.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0462.png'
+FRAME 462 2.0s eta 1h13m
+23:22.125  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0463.png'
+FRAME 463 2.9s eta 1h13m
+23:24.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0464.png'
+FRAME 464 2.5s eta 1h13m
+23:27.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0465.png'
+FRAME 465 2.5s eta 1h13m
+23:30.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0466.png'
+FRAME 466 2.9s eta 1h14m
+23:32.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0467.png'
+FRAME 467 2.8s eta 1h14m
+23:35.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0468.png'
+FRAME 468 2.7s eta 1h14m
+23:38.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0469.png'
+FRAME 469 3.0s eta 1h14m
+23:41.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0470.png'
+FRAME 470 2.9s eta 1h15m
+23:44.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0471.png'
+FRAME 471 2.7s eta 1h15m
+23:46.906  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0472.png'
+FRAME 472 2.8s eta 1h17m
+23:49.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0473.png'
+FRAME 473 3.0s eta 1h18m
+23:52.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0474.png'
+FRAME 474 3.0s eta 1h19m
+23:55.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0475.png'
+FRAME 475 2.9s eta 1h20m
+23:58.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0476.png'
+FRAME 476 2.8s eta 1h19m
+24:01.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0477.png'
+FRAME 477 2.9s eta 1h20m
+24:04.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0478.png'
+FRAME 478 2.9s eta 1h20m
+24:07.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0479.png'
+FRAME 479 3.1s eta 1h21m
+24:10.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0480.png'
+FRAME 480 2.8s eta 1h20m
+24:13.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0481.png'
+FRAME 481 3.2s eta 1h22m
+24:16.641  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0482.png'
+FRAME 482 3.2s eta 1h23m
+24:19.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0483.png'
+FRAME 483 3.2s eta 1h23m
+24:22.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0484.png'
+FRAME 484 3.2s eta 1h24m
+24:26.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0485.png'
+FRAME 485 3.2s eta 1h24m
+24:29.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0486.png'
+FRAME 486 3.2s eta 1h25m
+24:32.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0487.png'
+FRAME 487 3.2s eta 1h26m
+24:35.781  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0488.png'
+FRAME 488 3.2s eta 1h27m
+24:39.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0489.png'
+FRAME 489 3.2s eta 1h27m
+24:42.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0490.png'
+FRAME 490 3.1s eta 1h28m
+24:45.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0491.png'
+FRAME 491 3.2s eta 1h28m
+24:48.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0492.png'
+FRAME 492 3.2s eta 1h28m
+24:51.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0493.png'
+FRAME 493 3.2s eta 1h28m
+24:54.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0494.png'
+FRAME 494 3.2s eta 1h28m
+24:58.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0495.png'
+FRAME 495 3.2s eta 1h28m
+25:01.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0496.png'
+FRAME 496 3.2s eta 1h28m
+25:04.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0497.png'
+FRAME 497 3.3s eta 1h28m
+25:07.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0498.png'
+FRAME 498 3.2s eta 1h28m
+25:11.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0499.png'
+FRAME 499 3.2s eta 1h28m
+25:14.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0500.png'
+FRAME 500 3.3s eta 1h28m
+25:17.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0501.png'
+FRAME 501 3.5s eta 1h29m
+25:22.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0502.png'
+FRAME 502 4.3s eta 1h32m
+25:25.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0503.png'
+FRAME 503 3.1s eta 1h32m
+25:28.297  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0504.png'
+FRAME 504 3.1s eta 1h32m
+25:31.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0505.png'
+FRAME 505 3.1s eta 1h31m
+25:34.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0506.png'
+FRAME 506 3.2s eta 1h31m
+25:37.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0507.png'
+FRAME 507 3.2s eta 1h31m
+25:40.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0508.png'
+FRAME 508 3.1s eta 1h30m
+25:43.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0509.png'
+FRAME 509 3.2s eta 1h30m
+25:47.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0510.png'
+FRAME 510 3.2s eta 1h30m
+25:50.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0511.png'
+FRAME 511 3.1s eta 1h29m
+25:53.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0512.png'
+FRAME 512 3.1s eta 1h26m
+25:56.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0513.png'
+FRAME 513 3.1s eta 1h26m
+25:59.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0514.png'
+FRAME 514 3.1s eta 1h26m
+26:02.859  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0515.png'
+FRAME 515 3.2s eta 1h26m
+26:06.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0516.png'
+FRAME 516 3.2s eta 1h26m
+26:09.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0517.png'
+FRAME 517 3.2s eta 1h26m
+26:12.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0518.png'
+FRAME 518 3.3s eta 1h26m
+26:15.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0519.png'
+FRAME 519 3.1s eta 1h26m
+26:18.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0520.png'
+FRAME 520 3.1s eta 1h26m
+26:21.906  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0521.png'
+FRAME 521 3.2s eta 1h26m
+26:25.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0522.png'
+FRAME 522 3.2s eta 1h26m
+26:28.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0523.png'
+FRAME 523 3.1s eta 1h26m
+26:31.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0524.png'
+FRAME 524 3.1s eta 1h26m
+26:34.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0525.png'
+FRAME 525 3.2s eta 1h26m
+26:37.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0526.png'
+FRAME 526 3.3s eta 1h26m
+26:42.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0527.png'
+FRAME 527 4.7s eta 1h30m
+26:45.609  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0528.png'
+FRAME 528 3.1s eta 1h30m
+26:49.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0529.png'
+FRAME 529 3.4s eta 1h30m
+26:52.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0530.png'
+FRAME 530 3.3s eta 1h31m
+26:55.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0531.png'
+FRAME 531 3.3s eta 1h31m
+26:58.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0532.png'
+FRAME 532 3.3s eta 1h31m
+27:02.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0533.png'
+FRAME 533 3.2s eta 1h31m
+27:05.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0534.png'
+FRAME 534 3.3s eta 1h32m
+27:10.125  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0535.png'
+FRAME 535 4.7s eta 1h36m
+27:13.344  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0536.png'
+FRAME 536 3.2s eta 1h36m
+27:16.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0537.png'
+FRAME 537 3.3s eta 1h32m
+27:19.906  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0538.png'
+FRAME 538 3.3s eta 1h32m
+27:23.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0539.png'
+FRAME 539 3.3s eta 1h32m
+27:26.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0540.png'
+FRAME 540 3.2s eta 1h32m
+27:31.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0541.png'
+FRAME 541 4.7s eta 1h36m
+27:34.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0542.png'
+FRAME 542 3.2s eta 1h35m
+27:37.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0543.png'
+FRAME 543 3.3s eta 1h36m
+27:40.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0544.png'
+FRAME 544 3.2s eta 1h35m
+27:44.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0545.png'
+FRAME 545 3.3s eta 1h31m
+27:47.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0546.png'
+FRAME 546 3.3s eta 1h31m
+27:50.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0547.png'
+FRAME 547 3.3s eta 1h31m
+27:54.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0548.png'
+FRAME 548 3.3s eta 1h31m
+27:57.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0549.png'
+FRAME 549 3.3s eta 1h31m
+28:00.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0550.png'
+FRAME 550 3.2s eta 1h31m
+28:03.781  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0551.png'
+FRAME 551 3.2s eta 1h27m
+28:07.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0552.png'
+FRAME 552 3.2s eta 1h27m
+28:10.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0553.png'
+FRAME 553 3.1s eta 1h26m
+28:14.781  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0554.png'
+FRAME 554 4.7s eta 1h30m
+28:17.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0555.png'
+FRAME 555 3.2s eta 1h30m
+28:21.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0556.png'
+FRAME 556 3.2s eta 1h30m
+28:24.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0557.png'
+FRAME 557 3.3s eta 1h29m
+28:28.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0558.png'
+FRAME 558 4.5s eta 1h33m
+28:32.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0559.png'
+FRAME 559 3.2s eta 1h32m
+28:35.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0560.png'
+FRAME 560 3.3s eta 1h33m
+28:38.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0561.png'
+FRAME 561 3.2s eta 1h33m
+28:41.938  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0562.png'
+FRAME 562 3.2s eta 1h32m
+28:46.641  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0563.png'
+FRAME 563 4.7s eta 1h37m
+28:49.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0564.png'
+FRAME 564 3.2s eta 1h33m
+28:53.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0565.png'
+FRAME 565 3.3s eta 1h33m
+28:56.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0566.png'
+FRAME 566 3.3s eta 1h33m
+28:59.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0567.png'
+FRAME 567 3.3s eta 1h33m
+29:03.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0568.png'
+FRAME 568 3.3s eta 1h30m
+29:07.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0569.png'
+FRAME 569 4.7s eta 1h34m
+29:10.938  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0570.png'
+FRAME 570 3.2s eta 1h33m
+29:14.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0571.png'
+FRAME 571 3.3s eta 1h34m
+29:17.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0572.png'
+FRAME 572 3.3s eta 1h34m
+29:20.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0573.png'
+FRAME 573 3.3s eta 1h30m
+29:24.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0574.png'
+FRAME 574 3.3s eta 1h30m
+29:27.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0575.png'
+FRAME 575 3.3s eta 1h30m
+29:30.813  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0576.png'
+FRAME 576 3.3s eta 1h30m
+29:33.953  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0577.png'
+FRAME 577 3.1s eta 1h30m
+29:37.344  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0578.png'
+FRAME 578 3.4s eta 1h30m
+29:40.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0579.png'
+FRAME 579 3.1s eta 1h26m
+29:43.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0580.png'
+FRAME 580 3.1s eta 1h25m
+29:46.766  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0581.png'
+FRAME 581 3.2s eta 1h25m
+29:50.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0582.png'
+FRAME 582 3.3s eta 1h25m
+29:53.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0583.png'
+FRAME 583 3.2s eta 1h25m
+29:57.953  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0584.png'
+FRAME 584 4.7s eta 1h28m
+30:01.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0585.png'
+FRAME 585 3.2s eta 1h28m
+30:04.344  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0586.png'
+FRAME 586 3.2s eta 1h27m
+30:07.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0587.png'
+FRAME 587 3.2s eta 1h28m
+30:10.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0588.png'
+FRAME 588 3.2s eta 1h27m
+30:14.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0589.png'
+FRAME 589 3.2s eta 1h27m
+30:17.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0590.png'
+FRAME 590 3.4s eta 1h28m
+30:20.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0591.png'
+FRAME 591 3.1s eta 1h28m
+30:23.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0592.png'
+FRAME 592 3.2s eta 1h27m
+30:26.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0593.png'
+FRAME 593 3.2s eta 1h27m
+30:30.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0594.png'
+FRAME 594 3.2s eta 1h23m
+30:33.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0595.png'
+FRAME 595 3.3s eta 1h23m
+30:36.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0596.png'
+FRAME 596 3.3s eta 1h24m
+30:41.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0597.png'
+FRAME 597 4.8s eta 1h28m
+30:44.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0598.png'
+FRAME 598 3.1s eta 1h27m
+30:49.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0599.png'
+FRAME 599 4.8s eta 1h31m
+30:52.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0600.png'
+FRAME 600 3.3s eta 1h31m
+30:55.953  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0601.png'
+FRAME 601 3.3s eta 1h32m
+30:59.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0602.png'
+FRAME 602 3.3s eta 1h32m
+31:02.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0603.png'
+FRAME 603 3.3s eta 1h32m
+31:05.938  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0604.png'
+FRAME 604 3.4s eta 1h33m
+31:09.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0605.png'
+FRAME 605 3.3s eta 1h33m
+31:13.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0606.png'
+FRAME 606 4.7s eta 1h36m
+31:17.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0607.png'
+FRAME 607 3.3s eta 1h32m
+31:22.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0608.png'
+FRAME 608 4.8s eta 1h37m
+31:25.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0609.png'
+FRAME 609 3.3s eta 1h33m
+31:29.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0610.png'
+FRAME 610 4.7s eta 1h36m
+31:33.375  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0611.png'
+FRAME 611 3.4s eta 1h36m
+31:36.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0612.png'
+FRAME 612 3.2s eta 1h36m
+31:39.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0613.png'
+FRAME 613 2.9s eta 1h35m
+31:42.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0614.png'
+FRAME 614 3.2s eta 1h34m
+31:47.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0615.png'
+FRAME 615 4.6s eta 1h37m
+31:50.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0616.png'
+FRAME 616 3.1s eta 1h33m
+31:53.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0617.png'
+FRAME 617 3.2s eta 1h33m
+31:58.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0618.png'
+FRAME 618 4.7s eta 1h32m
+32:01.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0619.png'
+FRAME 619 3.2s eta 1h32m
+32:04.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0620.png'
+FRAME 620 3.1s eta 1h28m
+32:07.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0621.png'
+FRAME 621 3.2s eta 1h27m
+32:10.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0622.png'
+FRAME 622 3.0s eta 1h27m
+32:13.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0623.png'
+FRAME 623 3.1s eta 1h27m
+32:16.859  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0624.png'
+FRAME 624 3.1s eta 1h27m
+32:21.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0625.png'
+FRAME 625 4.6s eta 1h27m
+32:24.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0626.png'
+FRAME 626 3.0s eta 1h27m
+32:28.859  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0627.png'
+FRAME 627 4.4s eta 1h30m
+32:32.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0628.png'
+FRAME 628 3.2s eta 1h26m
+32:35.125  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0629.png'
+FRAME 629 3.1s eta 1h26m
+32:39.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0630.png'
+FRAME 630 4.6s eta 1h29m
+32:42.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0631.png'
+FRAME 631 3.0s eta 1h29m
+32:45.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0632.png'
+FRAME 632 3.0s eta 1h29m
+32:48.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0633.png'
+FRAME 633 3.1s eta 1h29m
+32:52.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0634.png'
+FRAME 634 3.1s eta 1h29m
+32:55.125  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0635.png'
+FRAME 635 3.1s eta 1h25m
+32:58.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0636.png'
+FRAME 636 3.2s eta 1h25m
+33:01.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0637.png'
+FRAME 637 3.1s eta 1h22m
+33:04.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0638.png'
+FRAME 638 3.1s eta 1h22m
+33:07.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0639.png'
+FRAME 639 3.0s eta 1h22m
+33:10.641  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0640.png'
+FRAME 640 3.1s eta 1h18m
+33:13.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0641.png'
+FRAME 641 3.1s eta 1h18m
+33:18.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0642.png'
+FRAME 642 4.3s eta 1h21m
+33:21.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0643.png'
+FRAME 643 3.1s eta 1h21m
+33:25.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0644.png'
+FRAME 644 4.3s eta 1h24m
+33:28.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0645.png'
+FRAME 645 3.0s eta 1h24m
+33:31.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0646.png'
+FRAME 646 3.1s eta 1h23m
+33:35.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0647.png'
+FRAME 647 4.4s eta 1h27m
+33:39.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0648.png'
+FRAME 648 3.2s eta 1h27m
+33:43.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0649.png'
+FRAME 649 4.4s eta 1h30m
+33:46.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0650.png'
+FRAME 650 3.1s eta 1h30m
+33:49.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0651.png'
+FRAME 651 3.1s eta 1h30m
+33:54.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0652.png'
+FRAME 652 4.4s eta 1h30m
+33:57.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0653.png'
+FRAME 653 3.0s eta 1h30m
+34:00.344  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0654.png'
+FRAME 654 3.2s eta 1h27m
+34:03.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0655.png'
+FRAME 655 3.1s eta 1h27m
+34:06.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0656.png'
+FRAME 656 3.1s eta 1h27m
+34:11.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0657.png'
+FRAME 657 4.5s eta 1h28m
+34:14.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0658.png'
+FRAME 658 3.1s eta 1h27m
+34:17.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0659.png'
+FRAME 659 3.2s eta 1h24m
+34:20.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0660.png'
+FRAME 660 3.2s eta 1h25m
+34:23.953  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0661.png'
+FRAME 661 3.2s eta 1h25m
+34:27.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0662.png'
+FRAME 662 3.3s eta 1h22m
+34:30.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0663.png'
+FRAME 663 3.3s eta 1h23m
+34:33.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0664.png'
+FRAME 664 3.3s eta 1h23m
+34:37.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0665.png'
+FRAME 665 3.4s eta 1h24m
+34:41.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0666.png'
+FRAME 666 4.6s eta 1h27m
+34:44.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0667.png'
+FRAME 667 3.1s eta 1h24m
+34:49.609  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0668.png'
+FRAME 668 4.7s eta 1h27m
+34:52.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0669.png'
+FRAME 669 3.1s eta 1h27m
+34:57.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0670.png'
+FRAME 670 4.7s eta 1h31m
+35:00.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0671.png'
+FRAME 671 3.3s eta 1h31m
+35:03.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0672.png'
+FRAME 672 3.3s eta 1h31m
+35:07.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0673.png'
+FRAME 673 3.3s eta 1h31m
+35:10.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0674.png'
+FRAME 674 3.3s eta 1h31m
+35:13.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0675.png'
+FRAME 675 3.2s eta 1h30m
+35:17.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0676.png'
+FRAME 676 3.2s eta 1h27m
+35:20.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0677.png'
+FRAME 677 3.2s eta 1h27m
+35:25.016  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0678.png'
+FRAME 678 4.8s eta 1h27m
+35:28.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0679.png'
+FRAME 679 3.3s eta 1h27m
+35:31.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0680.png'
+FRAME 680 3.2s eta 1h23m
+35:34.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0681.png'
+FRAME 681 3.1s eta 1h23m
+35:37.875  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0682.png'
+FRAME 682 3.3s eta 1h23m
+35:44.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0683.png'
+FRAME 683 6.2s eta 1h30m
+35:47.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0684.png'
+FRAME 684 3.6s eta 1h31m
+35:52.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0685.png'
+FRAME 685 4.4s eta 1h34m
+35:55.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0686.png'
+FRAME 686 3.3s eta 1h34m
+36:00.125  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0687.png'
+FRAME 687 4.7s eta 1h37m
+36:03.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0688.png'
+FRAME 688 3.2s eta 1h33m
+36:06.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0689.png'
+FRAME 689 3.3s eta 1h34m
+36:09.938  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0690.png'
+FRAME 690 3.3s eta 1h34m
+36:13.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0691.png'
+FRAME 691 3.3s eta 1h34m
+36:16.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0692.png'
+FRAME 692 3.2s eta 1h34m
+36:19.688  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0693.png'
+FRAME 693 3.3s eta 1h26m
+36:22.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0694.png'
+FRAME 694 3.2s eta 1h25m
+36:26.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0695.png'
+FRAME 695 3.3s eta 1h23m
+36:29.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0696.png'
+FRAME 696 3.3s eta 1h23m
+36:32.609  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0697.png'
+FRAME 697 3.2s eta 1h19m
+36:35.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0698.png'
+FRAME 698 3.2s eta 1h19m
+36:39.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0699.png'
+FRAME 699 3.3s eta 1h19m
+36:42.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0700.png'
+FRAME 700 3.3s eta 1h19m
+36:45.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0701.png'
+FRAME 701 3.3s eta 1h19m
+36:48.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0702.png'
+FRAME 702 3.3s eta 1h19m
+36:53.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0703.png'
+FRAME 703 4.8s eta 1h22m
+36:56.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0704.png'
+FRAME 704 3.2s eta 1h22m
+37:01.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0705.png'
+FRAME 705 4.8s eta 1h26m
+37:04.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0706.png'
+FRAME 706 3.2s eta 1h26m
+37:08.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0707.png'
+FRAME 707 3.3s eta 1h26m
+37:11.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0708.png'
+FRAME 708 3.3s eta 1h26m
+37:14.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0709.png'
+FRAME 709 3.3s eta 1h26m
+37:18.125  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0710.png'
+FRAME 710 3.3s eta 1h26m
+37:22.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0711.png'
+FRAME 711 4.7s eta 1h29m
+37:26.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0712.png'
+FRAME 712 3.2s eta 1h29m
+37:29.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0713.png'
+FRAME 713 3.3s eta 1h25m
+37:33.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0714.png'
+FRAME 714 4.6s eta 1h29m
+37:37.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0715.png'
+FRAME 715 3.2s eta 1h25m
+37:41.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0716.png'
+FRAME 716 4.8s eta 1h28m
+37:45.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0717.png'
+FRAME 717 3.3s eta 1h28m
+37:48.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0718.png'
+FRAME 718 3.1s eta 1h28m
+37:51.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0719.png'
+FRAME 719 3.1s eta 1h27m
+37:54.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0720.png'
+FRAME 720 3.3s eta 1h27m
+37:59.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0721.png'
+FRAME 721 4.5s eta 1h27m
+38:03.859  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0722.png'
+FRAME 722 4.7s eta 1h30m
+38:07.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0723.png'
+FRAME 723 3.3s eta 1h30m
+38:12.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0724.png'
+FRAME 724 5.0s eta 1h31m
+38:16.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0725.png'
+FRAME 725 4.4s eta 1h34m
+38:19.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0726.png'
+FRAME 726 3.3s eta 1h30m
+38:22.953  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0727.png'
+FRAME 727 3.2s eta 1h30m
+38:27.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0728.png'
+FRAME 728 4.7s eta 1h33m
+38:31.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0729.png'
+FRAME 729 3.4s eta 1h34m
+38:35.844  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0730.png'
+FRAME 730 4.8s eta 1h38m
+38:39.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0731.png'
+FRAME 731 3.2s eta 1h34m
+38:43.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0732.png'
+FRAME 732 4.7s eta 1h34m
+38:47.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0733.png'
+FRAME 733 3.3s eta 1h34m
+38:50.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0734.png'
+FRAME 734 3.3s eta 1h30m
+38:53.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0735.png'
+FRAME 735 3.3s eta 1h28m
+38:58.531  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0736.png'
+FRAME 736 4.8s eta 1h31m
+39:03.281  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0737.png'
+FRAME 737 4.8s eta 1h35m
+39:06.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0738.png'
+FRAME 738 3.3s eta 1h32m
+39:09.859  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0739.png'
+FRAME 739 3.3s eta 1h31m
+39:13.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0740.png'
+FRAME 740 3.4s eta 1h28m
+39:17.953  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0741.png'
+FRAME 741 4.7s eta 1h32m
+39:22.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0742.png'
+FRAME 742 4.9s eta 1h32m
+39:27.750  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0743.png'
+FRAME 743 4.9s eta 1h36m
+39:31.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0744.png'
+FRAME 744 3.4s eta 1h36m
+39:36.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0745.png'
+FRAME 745 4.8s eta 1h39m
+39:39.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0746.png'
+FRAME 746 3.3s eta 1h36m
+39:44.125  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0747.png'
+FRAME 747 4.8s eta 1h36m
+39:47.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0748.png'
+FRAME 748 3.3s eta 1h36m
+39:50.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0749.png'
+FRAME 749 3.4s eta 1h36m
+39:54.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0750.png'
+FRAME 750 3.2s eta 1h35m
+39:57.359  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0751.png'
+FRAME 751 3.3s eta 1h32m
+40:00.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0752.png'
+FRAME 752 3.4s eta 1h28m
+40:04.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0753.png'
+FRAME 753 3.3s eta 1h25m
+40:08.813  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0754.png'
+FRAME 754 4.8s eta 1h28m
+40:12.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0755.png'
+FRAME 755 3.3s eta 1h24m
+40:17.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0756.png'
+FRAME 756 4.8s eta 1h28m
+40:20.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0757.png'
+FRAME 757 3.4s eta 1h24m
+40:23.766  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0758.png'
+FRAME 758 3.4s eta 1h24m
+40:27.188  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0759.png'
+FRAME 759 3.4s eta 1h24m
+40:31.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0760.png'
+FRAME 760 4.7s eta 1h28m
+40:35.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0761.png'
+FRAME 761 3.4s eta 1h28m
+40:38.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0762.png'
+FRAME 762 3.4s eta 1h28m
+40:41.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0763.png'
+FRAME 763 3.4s eta 1h28m
+40:45.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0764.png'
+FRAME 764 3.3s eta 1h24m
+40:48.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0765.png'
+FRAME 765 3.4s eta 1h24m
+40:53.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0766.png'
+FRAME 766 4.8s eta 1h24m
+40:58.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0767.png'
+FRAME 767 4.7s eta 1h27m
+41:02.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0768.png'
+FRAME 768 4.8s eta 1h30m
+41:07.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0769.png'
+FRAME 769 4.7s eta 1h34m
+41:12.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0770.png'
+FRAME 770 4.7s eta 1h33m
+41:15.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0771.png'
+FRAME 771 3.5s eta 1h34m
+41:19.250  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0772.png'
+FRAME 772 3.3s eta 1h33m
+41:22.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0773.png'
+FRAME 773 3.5s eta 1h34m
+41:26.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0774.png'
+FRAME 774 3.4s eta 1h34m
+41:29.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0775.png'
+FRAME 775 3.3s eta 1h34m
+41:32.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0776.png'
+FRAME 776 3.3s eta 1h30m
+41:37.406  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0777.png'
+FRAME 777 4.7s eta 1h30m
+41:40.688  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0778.png'
+FRAME 778 3.3s eta 1h26m
+41:44.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0779.png'
+FRAME 779 3.4s eta 1h23m
+41:48.563  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0780.png'
+FRAME 780 4.5s eta 1h23m
+41:51.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0781.png'
+FRAME 781 3.4s eta 1h22m
+41:55.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0782.png'
+FRAME 782 3.2s eta 1h22m
+41:58.469  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0783.png'
+FRAME 783 3.2s eta 1h22m
+42:01.766  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0784.png'
+FRAME 784 3.3s eta 1h21m
+42:04.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0785.png'
+FRAME 785 3.2s eta 1h21m
+42:08.297  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0786.png'
+FRAME 786 3.3s eta 1h21m
+42:11.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0787.png'
+FRAME 787 3.3s eta 1h18m
+42:14.969  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0788.png'
+FRAME 788 3.3s eta 1h18m
+42:18.328  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0789.png'
+FRAME 789 3.4s eta 1h18m
+42:21.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0790.png'
+FRAME 790 3.3s eta 1h15m
+42:24.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0791.png'
+FRAME 791 3.3s eta 1h15m
+42:28.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0792.png'
+FRAME 792 3.3s eta 1h15m
+42:31.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0793.png'
+FRAME 793 3.2s eta 1h15m
+42:34.781  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0794.png'
+FRAME 794 3.3s eta 1h15m
+42:38.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0795.png'
+FRAME 795 3.3s eta 1h15m
+42:42.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0796.png'
+FRAME 796 4.8s eta 1h18m
+42:46.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0797.png'
+FRAME 797 3.3s eta 1h18m
+42:51.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0798.png'
+FRAME 798 4.8s eta 1h21m
+42:54.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0799.png'
+FRAME 799 3.3s eta 1h21m
+42:57.625  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0800.png'
+FRAME 800 3.3s eta 1h21m
+43:00.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0801.png'
+FRAME 801 3.3s eta 1h21m
+43:05.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0802.png'
+FRAME 802 4.8s eta 1h24m
+43:08.984  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0803.png'
+FRAME 803 3.3s eta 1h24m
+43:13.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0804.png'
+FRAME 804 4.8s eta 1h28m
+43:17.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0805.png'
+FRAME 805 3.3s eta 1h28m
+43:21.656  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0806.png'
+FRAME 806 4.6s eta 1h27m
+43:25.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0807.png'
+FRAME 807 3.3s eta 1h27m
+43:29.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0808.png'
+FRAME 808 4.8s eta 1h27m
+43:36.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0809.png'
+FRAME 809 7.1s eta 1h35m
+43:44.906  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0810.png'
+FRAME 810 8.0s eta 1h46m
+43:49.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0811.png'
+FRAME 811 4.8s eta 1h49m
+43:54.578  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0812.png'
+FRAME 812 4.9s eta 1h49m
+43:59.516  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0813.png'
+FRAME 813 4.9s eta 1h53m
+44:04.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0814.png'
+FRAME 814 4.7s eta 1h52m
+44:08.766  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0815.png'
+FRAME 815 4.6s eta 1h55m
+44:13.641  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0816.png'
+FRAME 816 4.9s eta 1h56m
+44:18.234  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0817.png'
+FRAME 817 4.6s eta 1h59m
+44:23.078  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0818.png'
+FRAME 818 4.8s eta 1h59m
+44:28.031  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0819.png'
+FRAME 819 4.9s eta 1h54m
+44:31.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0820.png'
+FRAME 820 3.4s eta 1h43m
+44:36.094  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0821.png'
+FRAME 821 4.6s eta 1h43m
+44:41.047  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0822.png'
+FRAME 822 4.9s eta 1h43m
+44:45.813  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0823.png'
+FRAME 823 4.8s eta 1h43m
+44:50.641  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0824.png'
+FRAME 824 4.8s eta 1h43m
+44:55.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0825.png'
+FRAME 825 4.9s eta 1h44m
+45:00.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0826.png'
+FRAME 826 4.6s eta 1h43m
+45:04.672  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0827.png'
+FRAME 827 4.5s eta 1h43m
+45:09.484  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0828.png'
+FRAME 828 4.8s eta 1h43m
+45:14.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0829.png'
+FRAME 829 4.8s eta 1h42m
+45:17.766  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0830.png'
+FRAME 830 3.5s eta 1h42m
+45:22.313  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0831.png'
+FRAME 831 4.5s eta 1h42m
+45:27.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0832.png'
+FRAME 832 4.8s eta 1h42m
+45:30.609  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0833.png'
+FRAME 833 3.5s eta 1h39m
+45:35.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0834.png'
+FRAME 834 4.6s eta 1h38m
+45:39.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0835.png'
+FRAME 835 4.5s eta 1h37m
+45:44.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0836.png'
+FRAME 836 4.7s eta 1h37m
+45:49.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0837.png'
+FRAME 837 4.8s eta 1h38m
+45:53.719  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0838.png'
+FRAME 838 4.5s eta 1h37m
+45:58.344  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0839.png'
+FRAME 839 4.6s eta 1h36m
+46:03.156  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0840.png'
+FRAME 840 4.8s eta 1h39m
+46:07.703  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0841.png'
+FRAME 841 4.6s eta 1h39m
+46:12.266  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0842.png'
+FRAME 842 4.6s eta 1h39m
+46:17.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0843.png'
+FRAME 843 4.8s eta 1h41m
+46:20.547  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0844.png'
+FRAME 844 3.5s eta 1h39m
+46:25.141  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0845.png'
+FRAME 845 4.6s eta 1h39m
+46:29.828  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0846.png'
+FRAME 846 4.7s eta 1h39m
+46:34.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0847.png'
+FRAME 847 4.6s eta 1h39m
+46:39.063  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0848.png'
+FRAME 848 4.6s eta 1h39m
+46:43.734  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0849.png'
+FRAME 849 4.7s eta 1h39m
+46:48.938  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0850.png'
+FRAME 850 5.2s eta 1h39m
+46:56.438  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0851.png'
+FRAME 851 7.5s eta 1h46m
+47:01.188  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.203  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.203  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.203  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.203  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.219  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.219  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.219  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.219  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.234  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0852.png'
+FRAME 852 4.9s eta 1h47m
+47:01.453  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.469  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.469  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.469  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.484  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.484  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.484  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.500  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.500  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.500  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.500  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.500  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.500  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.516  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.594  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0853.png'
+FRAME 853 0.2s eta 1h37m
+47:01.734  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.750  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.766  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.766  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.766  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.766  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.766  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.781  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.781  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.781  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.781  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.781  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.797  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.797  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.891  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0854.png'
+FRAME 854 0.3s eta 1h29m
+47:01.969  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.969  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.984  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.984  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.984  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.984  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:01.984  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.000  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.000  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.000  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.000  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.000  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.016  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.016  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.109  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0855.png'
+FRAME 855 0.2s eta 1h20m
+47:02.281  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.313  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.328  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.344  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.344  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.344  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.359  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.375  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.375  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.375  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.391  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.391  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.406  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.422  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.500  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0856.png'
+FRAME 856 0.4s eta 1h10m
+47:02.672  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.719  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.781  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.781  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.828  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.844  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.875  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.891  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.906  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.906  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.953  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.969  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.984  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:02.984  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.219  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0857.png'
+FRAME 857 0.7s eta 1h02m
+47:03.516  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.609  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.672  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.672  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.703  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.703  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.719  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.734  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.750  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.750  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.813  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.813  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.828  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:03.844  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.000  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0858.png'
+FRAME 858 0.8s eta 0h54m
+47:04.203  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.281  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.313  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.313  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.344  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.344  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.375  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.391  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.422  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.422  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.469  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.469  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.500  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.500  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.688  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0859.png'
+FRAME 859 0.7s eta 0h45m
+47:04.859  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.891  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.938  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.938  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.953  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.969  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:04.984  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.000  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.016  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.016  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.031  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.047  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.047  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.063  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.203  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0860.png'
+FRAME 860 0.5s eta 0h35m
+47:05.359  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.406  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.438  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.438  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.469  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.469  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.500  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.500  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.547  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.563  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.609  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.609  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.625  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.641  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:05.797  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0861.png'
+FRAME 861 0.6s eta 0h20m
+47:06.000  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.047  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.078  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.078  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.141  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.141  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.172  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.172  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.188  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.203  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.219  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.219  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.234  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.250  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.391  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0862.png'
+FRAME 862 0.6s eta 0h10m
+47:06.563  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.594  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.641  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.641  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.672  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.672  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.688  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.703  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.734  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.734  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.750  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.750  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.766  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.766  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:06.922  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0863.png'
+FRAME 863 0.5s eta 0h11m
+47:07.109  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.156  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.188  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.188  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.203  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.219  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.234  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.234  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.266  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.281  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.297  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.297  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.328  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.328  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0864.png'
+FRAME 864 0.5s eta 0h12m
+47:07.625  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.641  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.672  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.688  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.703  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.703  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.734  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.734  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.766  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.766  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.781  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.797  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.813  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.813  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:07.938  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0865.png'
+FRAME 865 0.5s eta 0h12m
+47:08.125  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.141  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.172  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.172  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.203  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.203  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.234  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.250  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.266  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.266  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.281  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.281  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.297  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.313  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.422  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0866.png'
+FRAME 866 0.5s eta 0h12m
+47:08.531  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.563  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.578  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.594  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.609  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.609  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.625  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.625  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.641  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.641  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.656  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.656  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.688  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.688  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+47:08.781  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_540\f0867.png'
+FRAME 867 0.4s eta 0h11m
+Error   : EXCEPTION_ACCESS_VIOLATION
+Address : 0x00007FF77E38A8C0
+Module  : blender.exe
+Thread  : 00003170
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (1049017506 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (1037538358 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (1056035258 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (1373303320 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (1058013184 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (1041235968 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (1107296256 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (1373304856 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (786531352 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (79955142 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (764489104 / 2048)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (1065154513 / 2048)
+Writing: C:\Users\millh\AppData\Local\Temp\scene.crash.txt

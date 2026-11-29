@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Muse Code — Happy Drone (20s)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body {
+    height: 100%; overflow: hidden; background: #04060c; color: #f2ede4;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  #app, #app canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #vignette {
+    position: fixed; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse at center, transparent 52%, rgba(0,0,0,0.55) 100%);
+  }
+  #fade { position: fixed; inset: 0; background: #04060c; opacity: 1; pointer-events: none; }
+  #brand {
+    position: fixed; top: 18px; left: 22px; z-index: 5;
+    font-size: 12px; letter-spacing: 0.22em; font-weight: 800;
+    display: flex; gap: 12px; align-items: baseline;
+  }
+  #brand b { color: #e8763e; }
+  #brand span { color: rgba(242,237,228,0.55); font-weight: 600; letter-spacing: 0.18em; font-size: 11px; }
+  #titlecard {
+    position: fixed; inset: 0; z-index: 4; pointer-events: none;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 0 24px;
+  }
+  #titlecard h1 {
+    font-size: min(10vw, 112px); font-weight: 900; letter-spacing: 0.03em; line-height: 1;
+    text-shadow: 0 4px 40px rgba(0,0,0,0.6);
+  }
+  #titlecard h1 span { color: #e8763e; }
+  #titlecard p { margin-top: 14px; font-size: 12px; letter-spacing: 0.4em; color: rgba(242,237,228,0.8); }
+  #caption { position: fixed; left: 22px; bottom: 78px; z-index: 5; pointer-events: none; }
+  #caption .ph { font-size: 13px; font-weight: 800; letter-spacing: 0.2em; color: #ffb37e; }
+  #caption .sub { font-size: 12px; color: rgba(242,237,228,0.65); margin-top: 3px; letter-spacing: 0.04em; }
+  #bar {
+    position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 6;
+    width: min(700px, calc(100vw - 32px));
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 12px; border-radius: 10px;
+    background: rgba(8,10,16,0.8); border: 1px solid rgba(242,237,228,0.14);
+  }
+  #bar button {
+    font: 700 11px system-ui, sans-serif; letter-spacing: 0.08em; color: #f2ede4;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(242,237,228,0.16);
+    border-radius: 7px; padding: 7px 11px; cursor: pointer; white-space: nowrap;
+  }
+  #bar button:hover { background: rgba(255,255,255,0.13); }
+  #bar button.off { opacity: 0.45; }
+  #scrub { flex: 1; accent-color: #e8763e; cursor: pointer; }
+  #tc { font-variant-numeric: tabular-nums; font-size: 11px; color: rgba(242,237,228,0.6); min-width: 86px; text-align: right; }
+  @media (max-width: 560px) { #caption { display: none; } #brand span { display: none; } #tc { display: none; } }
+</style>
+</head>
+<body>
+<div id="app"><canvas id="scene"></canvas></div>
+<div id="vignette"></div>
+<div id="fade"></div>
+<header id="brand"><b>MUSE CODE</b><span>HAPPY DRONE · 20s REEL</span></header>
+<div id="titlecard"><h1>MUSE <span>CODE</span></h1><p>HAPPY DRONE · A 20-SECOND FLIGHT</p></div>
+<div id="caption"><div class="ph" id="capPhase">TAKEOFF</div><div class="sub" id="capSub"></div></div>
+<div id="bar">
+  <button id="btnPlay">PAUSE</button>
+  <button id="btnRestart" title="Restart (R)">&#8635;</button>
+  <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Scrub timeline" />
+  <span id="tc">00.0 / 20.0</span>
+  <button id="btnSound" class="off">SOUND OFF</button>
+  <button id="btnLoop">LOOP ON</button>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+
+/* ================= 1. timing + helpers ================= */
+const DURATION = 20; // seconds, one loop of the reel
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const smooth = (a, b, x) => { const k = clamp((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+const easeIO = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const wrapAngle = (a) => { while (a > Math.PI) a -= Math.PI * 2; while (a < -Math.PI) a += Math.PI * 2; return a; };
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ================= 2. renderer / scene / lights ================= */
+const canvas = document.getElementById('scene');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.15;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x070b16);
+scene.fog = new THREE.Fog(0x070b16, 60, 340);
+const camera = new THREE.PerspectiveCamera(58, 16 / 9, 0.1, 1200);
+
+function resize() {
+  renderer.setSize(innerWidth, innerHeight, false);
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize);
+resize();
+
+scene.add(new THREE.HemisphereLight(0x8fb4ff, 0x2a1c12, 0.55));
+const moonLight = new THREE.DirectionalLight(0xbfd4ff, 0.7);
+moonLight.position.set(-60, 90, -40);
+scene.add(moonLight);
+const droneLight = new THREE.PointLight(0xffb46b, 60, 55, 1.8); // warm glow carried by the drone
+
+/* ================= 3. canvas textures ================= */
+function makeFacade(seed) {
+  const rnd = mulberry32(seed);
+  const W = 128, H = 256;
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const e = document.createElement('canvas'); e.width = W; e.height = H;
+  const x = c.getContext('2d'), xe = e.getContext('2d');
+  x.fillStyle = '#141824'; x.fillRect(0, 0, W, H);
+  xe.fillStyle = '#000'; xe.fillRect(0, 0, W, H);
+  const cols = 6, rows = 18, mx = 8, my = 8;
+  const ww = (W - mx * 2) / cols, wh = (H - my * 2) / rows;
+  for (let r = 0; r < rows; r++) for (let q = 0; q < cols; q++) {
+    const px = mx + q * ww + 2, py = my + r * wh + 3, pw = ww - 4, ph = wh - 6;
+    if (rnd() < 0.55) {
+      const warm = rnd() < 0.6;
+      const col = warm
+        ? `rgb(255,${(180 + rnd() * 40) | 0},${(110 + rnd() * 60) | 0})`
+        : `rgb(${(150 + rnd() * 40) | 0},${(200 + rnd() * 30) | 0},255)`;
+      x.fillStyle = '#2a3040'; x.fillRect(px, py, pw, ph);
+      xe.globalAlpha = 0.5 + rnd() * 0.5; xe.fillStyle = col; xe.fillRect(px, py, pw, ph);
+      xe.globalAlpha = 1;
+    } else { x.fillStyle = '#0d1017'; x.fillRect(px, py, pw, ph); }
+  }
+  const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace;
+  const emissive = new THREE.CanvasTexture(e); emissive.colorSpace = THREE.SRGBColorSpace;
+  return { map, emissive };
+}
+
+function makeGround() {
+  const S = 1024, WORLD = 420;
+  const c = document.createElement('canvas'); c.width = c.height = S;
+  const x = c.getContext('2d');
+  x.fillStyle = '#0a0d15'; x.fillRect(0, 0, S, S);
+  const px = (w) => ((w / WORLD) + 0.5) * S;
+  x.fillStyle = '#0e1220'; // city blocks (avenue at x=0 stays street)
+  for (let ix = -3; ix <= 3; ix++) for (let iz = -3; iz <= 3; iz++) {
+    if (ix === 0) continue;
+    const bx = ix * 30, bz = iz * 30;
+    x.fillRect(px(bx - 11), px(bz - 11), px(bx + 11) - px(bx - 11), px(bz + 11) - px(bz - 11));
+  }
+  x.strokeStyle = 'rgba(255,190,120,0.45)'; x.lineWidth = 2; x.setLineDash([10, 12]);
+  for (let k = -3; k <= 3; k++) {
+    const s = k * 30 + 15;
+    x.beginPath(); x.moveTo(px(s), 0); x.lineTo(px(s), S); x.stroke();
+    x.beginPath(); x.moveTo(0, px(s)); x.lineTo(S, px(s)); x.stroke();
+  }
+  x.setLineDash([]);
+  x.fillStyle = '#12151f'; x.fillRect(px(-9), 0, px(9) - px(-9), S); // main avenue
+  x.strokeStyle = 'rgba(255,170,90,0.85)'; x.lineWidth = 3; x.setLineDash([16, 14]);
+  x.beginPath(); x.moveTo(px(0), 0); x.lineTo(px(0), S); x.stroke();
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  return t;
+}
+
+function makeLogoFace() {
+  const S = 512, c = document.createElement('canvas'); c.width = c.height = S;
+  const x = c.getContext('2d');
+  const grd = x.createRadialGradient(S / 2, S / 2, 40, S / 2, S / 2, S / 2);
+  grd.addColorStop(0, '#222839'); grd.addColorStop(1, '#101218');
+  x.fillStyle = grd; x.beginPath(); x.arc(S / 2, S / 2, S / 2, 0, Math.PI * 2); x.fill();
+  x.strokeStyle = '#e8763e'; x.lineWidth = 24;
+  x.beginPath(); x.arc(S / 2, S / 2, S / 2 - 28, 0, Math.PI * 2); x.stroke();
+  // M badge up top (3D eyes + smile live in the middle)
+  x.strokeStyle = '#e8763e'; x.lineWidth = 7;
+  x.beginPath(); x.arc(S / 2, 76, 38, 0, Math.PI * 2); x.stroke();
+  x.fillStyle = '#f4ede2'; x.textAlign = 'center'; x.textBaseline = 'middle';
+  x.font = '900 52px system-ui, sans-serif';
+  x.fillText('M', S / 2, 78);
+  // wordmark along the bottom
+  x.fillStyle = '#e8763e';
+  x.font = '800 35px system-ui, sans-serif';
+  x.fillText('MUSE CODE', S / 2, 442);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  return t;
+}
+
+/* ================= 4. city ================= */
+const cityGroup = new THREE.Group();
+scene.add(cityGroup);
+const dummy = new THREE.Object3D();
+const colTmp = new THREE.Color();
+
+{ // ground
+  const g = new THREE.PlaneGeometry(420, 420);
+  const m = new THREE.MeshStandardMaterial({ map: makeGround(), roughness: 0.95, metalness: 0 });
+  const ground = new THREE.Mesh(g, m);
+  ground.rotation.x = -Math.PI / 2;
+  scene.add(ground);
+}
+
+// building plots: grid pitch 30, central avenue at x=0 kept clear
+const plots = [];
+{
+  const rnd = mulberry32(2026);
+  for (let ix = -3; ix <= 3; ix++) {
+    if (ix === 0) continue;
+    for (let iz = -3; iz <= 3; iz++) {
+      for (let k = 0; k < 2; k++) {
+        const w = 7 + rnd() * 3, d = 7 + rnd() * 3;
+        let h = 8 + Math.pow(rnd(), 1.4) * 26;
+        h *= 1 + (1 - clamp(Math.hypot(ix * 30, iz * 30) / 140)) * 0.35; // taller downtown
+        plots.push({
+          x: ix * 30 + (k === 0 ? -5.5 : 5.5) + (rnd() - 0.5) * 2,
+          z: iz * 30 + (rnd() - 0.5) * 8, w, d, h,
+        });
+      }
+    }
+  }
+}
+function buildTowers(list, fac) {
+  const g = new THREE.BoxGeometry(1, 1, 1);
+  g.translate(0, 0.5, 0);
+  const m = new THREE.MeshStandardMaterial({
+    map: fac.map, emissiveMap: fac.emissive, emissive: 0xffffff,
+    emissiveIntensity: 1.0, roughness: 0.85, metalness: 0.1,
+  });
+  const mesh = new THREE.InstancedMesh(g, m, list.length);
+  mesh.frustumCulled = false;
+  list.forEach((p, i) => {
+    dummy.position.set(p.x, 0, p.z);
+    dummy.scale.set(p.w, p.h, p.d);
+    dummy.rotation.set(0, 0, 0);
+    dummy.updateMatrix();
+    mesh.setMatrixAt(i, dummy.matrix);
+    const v = 0.75 + ((i * 37) % 40) / 100;
+    mesh.setColorAt(i, colTmp.setRGB(v, v * 1.02, Math.min(1.2, v * 1.12)));
+  });
+  mesh.instanceMatrix.needsUpdate = true;
+  if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+  cityGroup.add(mesh);
+}
+buildTowers(plots.filter((_, i) => i % 2 === 0), makeFacade(11));
+buildTowers(plots.filter((_, i) => i % 2 === 1), makeFacade(77));
+
+// rooftop beacons (two phases, alternate blink)
+function buildBeacons(list) {
+  const g = new THREE.SphereGeometry(0.35, 8, 8);
+  const m = new THREE.MeshBasicMaterial({ color: 0xff4433 });
+  const mesh = new THREE.InstancedMesh(g, m, Math.max(list.length, 1));
+  mesh.frustumCulled = false;
+  const d = new THREE.Object3D();
+  if (list.length === 0) { d.position.set(0, -100, 0); d.updateMatrix(); mesh.setMatrixAt(0, d.matrix); }
+  list.forEach((p, i) => { d.position.copy(p); d.updateMatrix(); mesh.setMatrixAt(i, d.matrix); });
+  mesh.instanceMatrix.needsUpdate = true;
+  cityGroup.add(mesh);
+  return mesh;
+}
+const beaconPos = plots.filter((p) => p.h > 22).map((p) => V3(p.x, p.h + 0.6, p.z));
+const beaconsA = buildBeacons(beaconPos.filter((_, i) => i % 2 === 0));
+const beaconsB = buildBeacons(beaconPos.filter((_, i) => i % 2 === 1));
+
+{ // avenue street lamps
+  const poleG = new THREE.CylinderGeometry(0.12, 0.16, 5.2, 6); poleG.translate(0, 2.6, 0);
+  const poleM = new THREE.MeshStandardMaterial({ color: 0x1a1e28, roughness: 0.8 });
+  const headG = new THREE.SphereGeometry(0.32, 10, 10);
+  const headM = new THREE.MeshBasicMaterial({ color: 0xffc98a });
+  const spots = [];
+  for (let z = -110; z <= 110; z += 20) spots.push([-9.5, z], [9.5, z]);
+  const poles = new THREE.InstancedMesh(poleG, poleM, spots.length);
+  const heads = new THREE.InstancedMesh(headG, headM, spots.length);
+  poles.frustumCulled = heads.frustumCulled = false;
+  const d = new THREE.Object3D();
+  spots.forEach((s, i) => {
+    d.position.set(s[0], 0, s[1]); d.rotation.set(0, 0, 0); d.scale.set(1, 1, 1); d.updateMatrix();
+    poles.setMatrixAt(i, d.matrix);
+    d.position.set(s[0], 5.4, s[1]); d.updateMatrix();
+    heads.setMatrixAt(i, d.matrix);
+  });
+  poles.instanceMatrix.needsUpdate = heads.instanceMatrix.needsUpdate = true;
+  cityGroup.add(poles, heads);
+}
+
+{ // stars + moon
+  const N = 700, pos = new Float32Array(N * 3), rnd = mulberry32(99);
+  for (let i = 0; i < N; i++) {
+    const th = rnd() * Math.PI * 2, ph = Math.acos(rnd() * 0.85), r = 800;
+    pos[i * 3] = r * Math.sin(ph) * Math.cos(th);
+    pos[i * 3 + 1] = r * Math.cos(ph) * 0.6 + 40;
+    pos[i * 3 + 2] = r * Math.sin(ph) * Math.sin(th);
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  scene.add(new THREE.Points(g, new THREE.PointsMaterial({
+    color: 0xcfe0ff, size: 1.6, sizeAttenuation: false,
+    transparent: true, opacity: 0.8, fog: false,
+  })));
+  const moon = new THREE.Mesh(
+    new THREE.CircleGeometry(14, 32),
+    new THREE.MeshBasicMaterial({ color: 0xe8eeff, fog: false })
+  );
+  moon.position.set(-260, 230, -420);
+  moon.lookAt(0, 30, 0);
+  scene.add(moon);
+}
+
+// avenue traffic: glowing cars streaming both directions
+const cars = (() => {
+  const N = 36;
+  const mesh = new THREE.InstancedMesh(
+    new THREE.BoxGeometry(1.7, 0.7, 3.4),
+    new THREE.MeshBasicMaterial({ color: 0xffffff })
+  );
+  mesh.frustumCulled = false;
+  const rnd = mulberry32(5), data = [];
+  for (let i = 0; i < N; i++) {
+    const lane = [-6, -2.5, 2.5, 6][i % 4];
+    const dir = lane < 0 ? 1 : -1;
+    data.push({ lane: lane + (rnd() - 0.5) * 0.8, z0: -115 + rnd() * 230, speed: (9 + rnd() * 9) * dir });
+    mesh.setColorAt(i, colTmp.set(rnd() < 0.7 ? 0xffe6b8 : 0xff5a4a));
+  }
+  if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+  scene.add(mesh);
+  const d = new THREE.Object3D();
+  function update(t) {
+    for (let i = 0; i < N; i++) {
+      const c = data[i];
+      let z = (c.z0 + c.speed * t + 115) % 230;
+      if (z < 0) z += 230;
+      z -= 115;
+      d.position.set(c.lane, 0.45, z);
+      d.rotation.set(0, 0, 0); d.scale.set(1, 1, 1); d.updateMatrix();
+      mesh.setMatrixAt(i, d.matrix);
+    }
+    mesh.instanceMatrix.needsUpdate = true;
+  }
+  return { update };
+})();
+
+/* ================= 5. the happy drone ================= */
+const drone = new THREE.Group();
+scene.add(drone);
+const coin = new THREE.Group(); // the spinning Muse Code logo
+drone.add(coin);
+
+const MAT = {
+  frame: new THREE.MeshStandardMaterial({ color: 0x232833, roughness: 0.45, metalness: 0.65 }),
+  dark: new THREE.MeshStandardMaterial({ color: 0x14171f, roughness: 0.6, metalness: 0.4 }),
+  accent: new THREE.MeshBasicMaterial({ color: 0xe8763e }),
+  white: new THREE.MeshBasicMaterial({ color: 0xffffff }),
+  pupil: new THREE.MeshBasicMaterial({ color: 0x14100c }),
+  cheek: new THREE.MeshBasicMaterial({ color: 0xe8763e, transparent: true, opacity: 0.6 }),
+  blade: new THREE.MeshStandardMaterial({ color: 0x30343f, roughness: 0.4, metalness: 0.5 }),
+  blur: new THREE.MeshBasicMaterial({
+    color: 0xdfe8ff, transparent: true, opacity: 0.1, side: THREE.DoubleSide, depthWrite: false,
+  }),
+};
+
+{ // logo coin: textured faces front + back, metal edge
+  const logo = makeLogoFace();
+  const faceM = new THREE.MeshStandardMaterial({
+    map: logo, emissive: 0xffffff, emissiveMap: logo,
+    emissiveIntensity: 0.5, roughness: 0.55, metalness: 0.05,
+  });
+  const edgeM = new THREE.MeshStandardMaterial({ color: 0x2b303c, roughness: 0.35, metalness: 0.7 });
+  const g = new THREE.CylinderGeometry(1.8, 1.8, 0.5, 56);
+  g.rotateX(Math.PI / 2); // faces point +/-Z; materials: [side, front, back]
+  coin.add(new THREE.Mesh(g, [edgeM, faceM, faceM]));
+  coin.add(new THREE.Mesh(new THREE.TorusGeometry(1.8, 0.06, 10, 64), MAT.accent));
+}
+
+const eyeWhites = [], pupils = [], smiles = [];
+function makeFace(dir) {
+  const f = new THREE.Group();
+  f.position.z = dir * 0.26;
+  if (dir < 0) f.rotation.y = Math.PI;
+  const mkEye = (sx) => {
+    const eg = new THREE.Group();
+    eg.position.set(sx, 0.55, 0.01);
+    eg.add(new THREE.Mesh(new THREE.CircleGeometry(0.34, 24), MAT.white));
+    const p = new THREE.Mesh(new THREE.CircleGeometry(0.15, 20), MAT.pupil);
+    p.position.set(0, -0.02, 0.012);
+    eg.add(p);
+    pupils.push({ m: p, bx: 0 });
+    eyeWhites.push(eg);
+    f.add(eg);
+  };
+  mkEye(-0.62); mkEye(0.62);
+  const arc = Math.PI * 0.8;
+  const sm = new THREE.Mesh(new THREE.TorusGeometry(0.45, 0.085, 10, 32, arc), MAT.white);
+  sm.position.set(0, -0.3, 0.01);
+  sm.rotation.z = -Math.PI / 2 - arc / 2; // arc centered at the bottom = smile
+  smiles.push(sm);
+  f.add(sm);
+  const chL = new THREE.Mesh(new THREE.CircleGeometry(0.16, 16), MAT.cheek);
+  chL.position.set(-1.05, -0.12, 0.008);
+  f.add(chL);
+  const chR = chL.clone(); chR.position.x = 1.05; f.add(chR);
+  coin.add(f);
+}
+makeFace(1); makeFace(-1); // a happy face on both sides, since the logo spins
+
+const props = [];
+{ // quadcopter frame riding above the coin
+  const hub = new THREE.Mesh(new THREE.SphereGeometry(0.42, 20, 16), MAT.frame);
+  hub.position.y = 2.6;
+  drone.add(hub);
+  const mast = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 1.0, 10), MAT.dark);
+  mast.position.y = 2.15;
+  drone.add(mast);
+  for (let k = 0; k < 4; k++) {
+    const a = Math.PI / 4 + (k * Math.PI) / 2;
+    const dx = Math.cos(a), dz = Math.sin(a);
+    const arm = new THREE.Mesh(new THREE.BoxGeometry(2.9, 0.14, 0.2), MAT.frame);
+    arm.position.set(dx * 1.55, 2.6, dz * 1.55);
+    arm.rotation.y = -a;
+    drone.add(arm);
+    const mot = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.24, 0.34, 12), MAT.dark);
+    mot.position.set(dx * 2.9, 2.6, dz * 2.9);
+    drone.add(mot);
+    const pg = new THREE.Group();
+    pg.position.set(dx * 2.9, 2.86, dz * 2.9);
+    const b1 = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.05, 0.18), MAT.blade);
+    pg.add(b1);
+    const b2 = b1.clone(); b2.rotation.y = Math.PI / 2; pg.add(b2);
+    const disc = new THREE.Mesh(new THREE.CircleGeometry(1.2, 24), MAT.blur);
+    disc.rotation.x = -Math.PI / 2;
+    pg.add(disc);
+    drone.add(pg);
+    props.push(pg);
+    const nav = new THREE.Mesh(
+      new THREE.SphereGeometry(0.11, 8, 8),
+      new THREE.MeshBasicMaterial({ color: k % 2 === 0 ? 0xff4d4d : 0x51ff7a })
+    );
+    nav.position.set(dx * 2.9, 2.42, dz * 2.9);
+    drone.add(nav);
+  }
+  for (const sx of [-1.1, 1.1]) { // landing skids
+    const rail = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.14, 2.6), MAT.frame);
+    rail.position.set(sx, -2.55, 0);
+    drone.add(rail);
+    for (const sz of [-0.8, 0.8]) {
+      const strut = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.8, 8), MAT.dark);
+      strut.position.set(sx, -2.2, sz);
+      drone.add(strut);
+    }
+  }
+}
+const ledMat = new THREE.MeshBasicMaterial({ color: 0xffc06a });
+{
+  const led = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.12, 0.1), ledMat);
+  led.position.set(0, 2.32, 0.42);
+  drone.add(led);
+}
+droneLight.position.set(0, 1.2, 0);
+drone.add(droneLight);
+
+/* ================= 6. flight path + poses (pure functions of t) ================= */
+const curve = new THREE.CatmullRomCurve3([
+  V3(0, 6, 105), V3(13, 8, 74), V3(-13, 11, 47), V3(15, 10, 20), V3(-14, 13, -7),
+  V3(13, 17, -33), V3(-9, 23, -59), V3(0, 31, -85), V3(-28, 37, -72), V3(-45, 40, -38),
+  V3(-45, 39, 8), V3(-32, 32, 52), V3(-13, 15, 90),
+], true, 'centripetal');
+
+// full 2PI trick rotation eased across [t0, t1], 0 outside
+function trickTurns(t, t0, t1) {
+  if (t < t0 || t > t1) return 0;
+  return easeIO((t - t0) / (t1 - t0)) * Math.PI * 2;
+}
+
+const _p = new THREE.Vector3(), _ahead = new THREE.Vector3();
+const _t0 = new THREE.Vector3(), _t1 = new THREE.Vector3();
+function updateDrone(t) {
+  const u = t / DURATION;
+  curve.getPointAt(u, _p);
+  const bob = Math.sin(t * Math.PI * 2 * 0.9) * 0.35;
+  const wig = Math.sin(t * Math.PI * 2 * 1.7 + 1.3) * 0.35;
+  drone.position.set(_p.x + wig * 0.5, _p.y + bob, _p.z);
+  curve.getPointAt((u + 0.012) % 1, _ahead);
+  drone.lookAt(_ahead);
+  // bank into turns from the heading change just ahead
+  curve.getTangentAt(u, _t0);
+  curve.getTangentAt((u + 0.012) % 1, _t1);
+  const bank = clamp(
+    -wrapAngle(Math.atan2(_t1.x, _t1.z) - Math.atan2(_t0.x, _t0.z)) * 4, -0.8, 0.8
+  );
+  const roll = trickTurns(t, 7.2, 8.2) + trickTurns(t, 8.6, 9.6); // double barrel roll
+  const flip = trickTurns(t, 5.0, 5.9);                            // backflip
+  drone.rotateZ(bank + roll);
+  drone.rotateX(-0.08 + flip);
+  coin.rotation.y = u * Math.PI * 2 * 10; // the logo spins: 10 revolutions per loop
+  for (let i = 0; i < props.length; i++) props[i].rotation.y = t * 44 + i * 1.7;
+  // happy face: blink, finale wink, look into turns, grin widens for tricks
+  const blink = (t % 3.1) < 0.12 ? 0.1 : 1;
+  const wink = t > 18.1 && t < 19.1;
+  eyeWhites.forEach((e, i) => { e.scale.y = (wink && i % 2 === 0) ? 0.1 : blink; });
+  const look = clamp(-bank * 0.5 + wig * 0.1, -0.12, 0.12);
+  pupils.forEach((p) => { p.m.position.x = p.bx + look; });
+  const inTrick = ((t > 4.9 && t < 6.0) || (t > 7.1 && t < 9.7)) ? 1 : 0;
+  const s = 1 + 0.12 * Math.sin(t * 2.3) + 0.3 * inTrick;
+  smiles.forEach((m) => m.scale.set(s, s, 1));
+  ledMat.color.set(Math.sin(t * 9) > -0.2 ? 0xffc06a : 0x5a3a1a);
+}
+
+const _tan = new THREE.Vector3(), _chase = new THREE.Vector3();
+const _front = new THREE.Vector3(), _look = new THREE.Vector3(), UPV = V3(0, 1, 0);
+function updateCamera(t) {
+  const u = t / DURATION;
+  curve.getPointAt(u, _p);
+  curve.getTangentAt(u, _tan);
+  _chase.copy(_p).addScaledVector(_tan, -13).addScaledVector(UPV, 4.6);
+  _chase.x += Math.sin(t * 0.9) * 1.2;
+  _front.copy(_p).addScaledVector(_tan, 10.5).addScaledVector(UPV, 1.2);
+  camera.position.lerpVectors(_chase, _front, smooth(17.2, 18.4, t)); // swing round front for the finale
+  if (!REDUCED) {
+    camera.position.x += Math.sin(t * 27) * 0.07;
+    camera.position.y += Math.sin(t * 31 + 2) * 0.06;
+  }
+  _look.copy(drone.position).addScaledVector(_tan, 5);
+  camera.lookAt(_look);
+  const kick = REDUCED ? 0 : (smooth(13.8, 14.6, t) - smooth(16.4, 17.2, t)) * 8; // FOV punch on the dive
+  camera.fov = 58 + kick;
+  camera.updateProjectionMatrix();
+}
+
+/* ================= 7. happy music (synthesized 20s loop) ================= */
+// The whole mix is rendered once to a buffer with OfflineAudioContext, then
+// looped in sync with the reel. Browsers need a click before audio plays, so
+// music starts from the SOUND button and follows play / pause / scrub / loop.
+const BEAT = 0.5; // 120 BPM: 40 beats = exactly 20 s
+const BARS = [
+  { root: 48, tri: [60, 64, 67] }, // C
+  { root: 43, tri: [59, 62, 67] }, // G
+  { root: 45, tri: [57, 60, 64] }, // Am
+  { root: 41, tri: [57, 60, 65] }, // F
+  { root: 48, tri: [60, 64, 67] }, // C
+  { root: 43, tri: [59, 62, 67] }, // G
+  { root: 45, tri: [57, 60, 64] }, // Am
+  { root: 41, tri: [57, 60, 65] }, // F
+  { root: 43, tri: [59, 62, 67] }, // G
+  { root: 48, tri: [60, 64, 67] }, // C
+];
+// [beatInBar, midi, beatsLong]: bouncy pentatonic lead, one phrase per bar
+const LEAD = [
+  [[0, 64, 1], [1, 67, 1], [2, 69, 1], [3, 67, 1]],
+  [[0, 69, 1], [1, 71, 1], [2, 74, 2]],
+  [[0, 72, 1], [1, 71, 1], [2, 69, 1], [3, 67, 1]],
+  [[0, 69, 1], [1, 67, 1], [2, 64, 2]],
+  [[0, 64, 1], [1, 67, 1], [2, 69, 1], [3, 72, 1]],
+  [[0, 74, 1], [1, 72, 1], [2, 71, 1], [3, 69, 1]],
+  [[0, 72, 1], [1, 69, 1], [2, 67, 1], [3, 64, 1]],
+  [[0, 65, 1], [1, 69, 1], [2, 67, 2]],
+  [[0, 74, 1], [1, 71, 1], [2, 67, 1], [3, 71, 1]],
+  [[0, 72, 1], [1, 74, 0.5], [1.5, 76, 0.5], [2, 72, 2]],
+];
+const mf = (m) => 440 * Math.pow(2, (m - 69) / 12);
+
+let musicBuf = null, musicJob = null;
+function renderMusic() {
+  if (musicBuf) return Promise.resolve(musicBuf);
+  if (musicJob) return musicJob;
+  musicJob = (async () => {
+    const sr = 44100;
+    const ctx = new OfflineAudioContext(2, Math.ceil(sr * DURATION), sr);
+    const master = ctx.createGain(); master.gain.value = 0.9;
+    const comp = ctx.createDynamicsCompressor();
+    comp.threshold.value = -14; comp.ratio.value = 4;
+    master.connect(comp); comp.connect(ctx.destination);
+    const dly = ctx.createDelay(1); dly.delayTime.value = 0.375; // dotted-8th sparkle
+    const fb = ctx.createGain(); fb.gain.value = 0.25;
+    const wet = ctx.createGain(); wet.gain.value = 0.16;
+    dly.connect(fb); fb.connect(dly); dly.connect(wet); wet.connect(master);
+    const noiseBuf = ctx.createBuffer(1, sr * 2, sr);
+    { const d = noiseBuf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
+
+    function tone(o) {
+      const t = o.at, dur = o.dur;
+      const osc = ctx.createOscillator(), g = ctx.createGain();
+      osc.type = o.type || 'sine';
+      osc.frequency.setValueAtTime(o.freq, t);
+      if (o.freqEnd) osc.frequency.exponentialRampToValueAtTime(Math.max(o.freqEnd, 1), t + dur);
+      let head = osc;
+      if (o.lp) {
+        const f = ctx.createBiquadFilter();
+        f.type = 'lowpass'; f.frequency.value = o.lp;
+        osc.connect(f); head = f;
+      }
+      head.connect(g); g.connect(master);
+      if (o.echo) g.connect(dly);
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(o.gain, t + (o.attack || 0.008));
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      osc.start(t); osc.stop(t + dur + 0.05);
+    }
+    function noise(o) {
+      const t = o.at, dur = o.dur;
+      const s = ctx.createBufferSource(); s.buffer = noiseBuf; s.loop = true;
+      s.playbackRate.value = 0.7 + Math.random() * 0.6;
+      const f = ctx.createBiquadFilter();
+      f.type = o.ftype || 'highpass'; f.Q.value = o.q || 1;
+      f.frequency.setValueAtTime(o.freq, t);
+      if (o.freqEnd) f.frequency.exponentialRampToValueAtTime(Math.max(o.freqEnd, 10), t + dur);
+      const g = ctx.createGain();
+      s.connect(f); f.connect(g); g.connect(master);
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(o.gain, t + 0.005);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      s.start(t); s.stop(t + dur + 0.05);
+    }
+    const kick = (at, g = 0.5) => tone({ at, dur: 0.28, freq: 150, freqEnd: 42, gain: g });
+    const snare = (at, g = 0.22) => {
+      noise({ at, dur: 0.16, ftype: 'bandpass', freq: 1800, q: 0.8, gain: g });
+      tone({ at, dur: 0.1, freq: 190, gain: 0.18 });
+    };
+    const hat = (at, g = 0.07) => noise({ at, dur: 0.045, ftype: 'highpass', freq: 7500, gain: g });
+
+    const BOUNCE = [0, 7, 12, 7, 0, 7, 12, 7];
+    for (let bar = 0; bar < 10; bar++) {
+      const bs = bar * 4 * BEAT, ch = BARS[bar];
+      for (let e = 0; e < 8; e++) { // bouncy eighth-note bass + soft sub
+        const tm = bs + e * BEAT * 0.5;
+        tone({ at: tm, dur: 0.23, type: 'triangle', freq: mf(ch.root + BOUNCE[e]), gain: 0.2 });
+        tone({ at: tm, dur: 0.23, type: 'sine', freq: mf(ch.root + BOUNCE[e] - 12), gain: 0.1 });
+      }
+      for (const b of [0.5, 1.5, 2.5, 3.5]) // offbeat chord skanks
+        for (const n of ch.tri)
+          tone({ at: bs + b * BEAT, dur: 0.16, type: 'triangle', freq: mf(n), gain: 0.06 });
+      for (const [b, n, len] of LEAD[bar]) // lead melody
+        tone({ at: bs + b * BEAT, dur: len * BEAT * 0.92, type: 'square', freq: mf(n), lp: 2400, gain: 0.085, echo: true });
+      kick(bs); snare(bs + BEAT); kick(bs + 2 * BEAT); snare(bs + 3 * BEAT);
+      for (let e = 0; e < 8; e++) hat(bs + e * BEAT * 0.5, e % 2 === 0 ? 0.075 : 0.05);
+      if (bar === 9) { // turnaround fill into the loop
+        snare(bs + 2.5 * BEAT, 0.18);
+        kick(bs + 3.5 * BEAT, 0.4);
+      }
+    }
+    // trick SFX synced to the reel: slide-whistle backflip, roll "whees",
+    // dive riser + chime, and a two-note wink goodbye at the finale
+    tone({ at: 5.0, dur: 0.9, freq: 500, freqEnd: 1400, gain: 0.12 });
+    tone({ at: 7.2, dur: 0.9, freq: 800, freqEnd: 1700, gain: 0.1 });
+    tone({ at: 8.6, dur: 0.9, freq: 900, freqEnd: 1900, gain: 0.1 });
+    noise({ at: 13.4, dur: 1.1, ftype: 'lowpass', freq: 400, freqEnd: 6000, gain: 0.12 });
+    tone({ at: 14.55, dur: 0.9, freq: 1568, gain: 0.1 });
+    tone({ at: 18.2, dur: 0.35, freq: 1319, gain: 0.1 });
+    tone({ at: 18.6, dur: 0.6, freq: 1760, gain: 0.1 });
+
+    musicBuf = await ctx.startRendering();
+    return musicBuf;
+  })();
+  return musicJob;
+}
+
+let actx = null, musicSrc = null, musicOn = false;
+function syncSound() {
+  btnSound.textContent = musicOn ? 'SOUND ON' : 'SOUND OFF';
+  btnSound.classList.toggle('off', !musicOn);
+}
+function stopMusic() {
+  if (musicSrc) {
+    try { musicSrc.stop(); } catch (e) { /* already stopped */ }
+    try { musicSrc.disconnect(); } catch (e) { /* already gone */ }
+    musicSrc = null;
+  }
+}
+function startMusic(offset) {
+  if (!actx || !musicBuf) return;
+  stopMusic();
+  musicSrc = actx.createBufferSource();
+  musicSrc.buffer = musicBuf;
+  musicSrc.loop = loop;
+  musicSrc.connect(actx.destination);
+  musicSrc.start(0, clamp(offset, 0, DURATION - 0.05));
+}
+function pokeAudio() { if (actx && actx.state === 'suspended') actx.resume(); }
+async function setMusic(on) {
+  musicOn = on;
+  syncSound();
+  if (!on) { stopMusic(); return; }
+  try {
+    if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+    if (actx.state === 'suspended') await actx.resume();
+    btnSound.textContent = 'LOADING…';
+    await renderMusic();
+    if (!musicOn) return; // toggled off while rendering
+    syncSound();
+    if (playing) startMusic(t % DURATION);
+  } catch (e) {
+    musicOn = false;
+    syncSound();
+  }
+}
+
+/* ================= 8. captions / transport / main loop ================= */
+const $ = (id) => document.getElementById(id);
+const btnPlay = $('btnPlay'), btnRestart = $('btnRestart'), btnLoop = $('btnLoop');
+const btnSound = $('btnSound');
+const scrub = $('scrub'), tc = $('tc');
+const capPh = $('capPhase'), capSub = $('capSub');
+const title = $('titlecard'), fade = $('fade');
+
+const PHASES = [
+  [0, 'TAKEOFF', 'Muse Code is cleared for takeoff'],
+  [2.5, 'CITY WEAVE', 'threading the downtown canyon'],
+  [5.0, 'BACKFLIP', 'one happy backflip'],
+  [7.2, 'BARREL ROLLS', 'a double roll over the cross streets'],
+  [10.5, 'SKYLINE CLIMB', 'up above the rooftops'],
+  [14.0, 'AVENUE DIVE', 'full send down Main Street'],
+  [17.2, 'HERO HOVER', 'hold the smile for the loop point'],
+];
+
+let t = 0, playing = !REDUCED, loop = true, capIdx = -1;
+let last = performance.now();
+const fmt = (x) => x.toFixed(1).padStart(4, '0');
+function syncPlay() { btnPlay.textContent = playing ? 'PAUSE' : 'PLAY'; }
+
+btnPlay.onclick = () => {
+  if (!playing && t >= DURATION) t = 0;
+  playing = !playing;
+  syncPlay();
+  pokeAudio();
+  if (musicOn) { if (playing) startMusic(t % DURATION); else stopMusic(); }
+};
+btnRestart.onclick = () => {
+  t = 0; playing = true; syncPlay(); pokeAudio();
+  if (musicOn) startMusic(0);
+};
+btnLoop.onclick = () => {
+  loop = !loop;
+  btnLoop.textContent = loop ? 'LOOP ON' : 'LOOP OFF';
+  btnLoop.classList.toggle('off', !loop);
+  if (musicSrc) musicSrc.loop = loop;
+};
+btnSound.onclick = () => setMusic(!musicOn);
+scrub.addEventListener('input', () => {
+  t = (scrub.value / 1000) * DURATION;
+  if (musicOn && playing) startMusic(t);
+});
+addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); btnPlay.click(); }
+  else if (e.key === 'r' || e.key === 'R') btnRestart.click();
+  else if (e.key === 'l' || e.key === 'L') btnLoop.click();
+  else if (e.key === 'm' || e.key === 'M') btnSound.click();
+});
+syncPlay();
+syncSound();
+
+function render(tt) {
+  updateDrone(tt);
+  cars.update(tt);
+  updateCamera(tt);
+  const ph = (tt % 1.2) < 0.6;
+  beaconsA.visible = ph; beaconsB.visible = !ph;
+  renderer.render(scene, camera);
+  // overlays
+  if (document.activeElement !== scrub) scrub.value = Math.round((tt / DURATION) * 1000);
+  tc.textContent = fmt(tt) + ' / 20.0';
+  let pi = 0;
+  for (let i = 0; i < PHASES.length; i++) if (tt >= PHASES[i][0]) pi = i;
+  if (pi !== capIdx) { capIdx = pi; capPh.textContent = PHASES[pi][1]; capSub.textContent = PHASES[pi][2]; }
+  title.style.opacity = String(1 - smooth(1.4, 2.8, tt));
+  title.style.transform = `translateY(${-30 * smooth(1.0, 2.8, tt)}px)`;
+  fade.style.opacity = String(Math.max(1 - smooth(0, 0.6, tt), smooth(19.5, 19.98, tt)));
+}
+
+function frame(now) {
+  requestAnimationFrame(frame);
+  const dt = Math.min((now - last) / 1000, 0.1);
+  last = now;
+  if (playing) {
+    t += dt;
+    if (t >= DURATION) {
+      if (loop) { t %= DURATION; if (musicOn) startMusic(t); } // resync audio at the loop point
+      else { t = DURATION; playing = false; syncPlay(); stopMusic(); }
+    }
+  }
+  render(t);
+}
+render(0);
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

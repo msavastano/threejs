@@ -1,0 +1,2467 @@
+CHUNK 1-120 (2160 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [07:09:51.757, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [07:09:51.759, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [07:09:51.763, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step 8a56e11f-6754-4a89-b9c3-5fcc4ef9eed3
+  â„¹ï¸?  blendkit: Created new search history step [07:09:51.781, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:09:51.781, download.py:431]
+  00:03.375  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:09:51.944, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1-120 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 1 5.6s left 2159 eta 3h21m
+FRAME 2 3.4s left 2158 eta 2h41m
+FRAME 3 3.3s left 2157 eta 2h27m
+FRAME 4 3.3s left 2156 eta 2h20m
+FRAME 5 3.3s left 2155 eta 2h15m
+FRAME 6 3.3s left 2154 eta 2h12m
+FRAME 7 3.3s left 2153 eta 2h10m
+FRAME 8 3.4s left 2152 eta 2h09m
+FRAME 9 3.3s left 2151 eta 2h08m
+FRAME 10 3.3s left 2150 eta 2h07m
+FRAME 11 3.3s left 2149 eta 2h06m
+FRAME 12 3.4s left 2148 eta 2h05m
+FRAME 13 3.4s left 2147 eta 2h05m
+FRAME 14 3.4s left 2146 eta 2h05m
+FRAME 15 3.3s left 2145 eta 2h04m
+FRAME 16 3.4s left 2144 eta 2h04m
+FRAME 17 3.3s left 2143 eta 2h03m
+FRAME 18 3.3s left 2142 eta 2h03m
+FRAME 19 3.4s left 2141 eta 2h03m
+FRAME 20 3.4s left 2140 eta 2h03m
+FRAME 21 3.4s left 2139 eta 1h59m
+FRAME 22 3.3s left 2138 eta 1h59m
+FRAME 23 3.4s left 2137 eta 1h59m
+FRAME 24 3.3s left 2136 eta 1h59m
+FRAME 25 3.3s left 2135 eta 1h59m
+FRAME 26 3.3s left 2134 eta 1h58m
+FRAME 27 3.3s left 2133 eta 1h58m
+FRAME 28 3.4s left 2132 eta 1h58m
+FRAME 29 3.3s left 2131 eta 1h58m
+FRAME 30 3.4s left 2130 eta 1h58m
+FRAME 31 3.4s left 2129 eta 1h59m
+FRAME 32 3.4s left 2128 eta 1h58m
+FRAME 33 3.4s left 2127 eta 1h58m
+FRAME 34 3.4s left 2126 eta 1h58m
+FRAME 35 3.4s left 2125 eta 1h59m
+FRAME 36 3.4s left 2124 eta 1h58m
+FRAME 37 3.4s left 2123 eta 1h59m
+FRAME 38 3.4s left 2122 eta 1h59m
+FRAME 39 3.4s left 2121 eta 1h59m
+FRAME 40 3.4s left 2120 eta 1h59m
+FRAME 41 3.4s left 2119 eta 1h59m
+FRAME 42 3.4s left 2118 eta 1h59m
+FRAME 43 3.4s left 2117 eta 1h59m
+FRAME 44 3.4s left 2116 eta 1h59m
+FRAME 45 3.4s left 2115 eta 1h59m
+FRAME 46 3.4s left 2114 eta 1h59m
+FRAME 47 3.4s left 2113 eta 1h59m
+FRAME 48 3.4s left 2112 eta 1h59m
+FRAME 49 3.7s left 2111 eta 2h00m
+FRAME 50 3.7s left 2110 eta 2h00m
+FRAME 51 3.7s left 2109 eta 2h01m
+FRAME 52 3.7s left 2108 eta 2h01m
+FRAME 53 3.7s left 2107 eta 2h02m
+FRAME 54 4.1s left 2106 eta 2h03m
+FRAME 55 3.8s left 2105 eta 2h03m
+FRAME 56 3.7s left 2104 eta 2h04m
+FRAME 57 3.8s left 2103 eta 2h04m
+FRAME 58 3.7s left 2102 eta 2h05m
+FRAME 59 3.7s left 2101 eta 2h05m
+FRAME 60 3.7s left 2100 eta 2h06m
+FRAME 61 3.7s left 2099 eta 2h06m
+FRAME 62 3.7s left 2098 eta 2h07m
+FRAME 63 4.0s left 2097 eta 2h08m
+FRAME 64 4.0s left 2096 eta 2h09m
+FRAME 65 3.7s left 2095 eta 2h09m
+FRAME 66 3.8s left 2094 eta 2h10m
+FRAME 67 3.8s left 2093 eta 2h10m
+FRAME 68 3.7s left 2092 eta 2h11m
+FRAME 69 3.7s left 2091 eta 2h11m
+FRAME 70 3.9s left 2090 eta 2h11m
+FRAME 71 3.7s left 2089 eta 2h11m
+FRAME 72 3.7s left 2088 eta 2h11m
+FRAME 73 3.7s left 2087 eta 2h11m
+FRAME 74 3.7s left 2086 eta 2h10m
+FRAME 75 3.7s left 2085 eta 2h10m
+FRAME 76 3.7s left 2084 eta 2h10m
+FRAME 77 3.8s left 2083 eta 2h10m
+FRAME 78 3.8s left 2082 eta 2h10m
+FRAME 79 3.8s left 2081 eta 2h10m
+FRAME 80 3.8s left 2080 eta 2h10m
+FRAME 81 3.8s left 2079 eta 2h10m
+FRAME 82 3.8s left 2078 eta 2h10m
+FRAME 83 3.8s left 2077 eta 2h10m
+FRAME 84 3.8s left 2076 eta 2h10m
+FRAME 85 3.8s left 2075 eta 2h10m
+FRAME 86 3.8s left 2074 eta 2h10m
+FRAME 87 3.8s left 2073 eta 2h10m
+FRAME 88 3.8s left 2072 eta 2h10m
+FRAME 89 3.8s left 2071 eta 2h10m
+FRAME 90 3.8s left 2070 eta 2h10m
+FRAME 91 3.8s left 2069 eta 2h10m
+FRAME 92 3.9s left 2068 eta 2h10m
+FRAME 93 3.9s left 2067 eta 2h10m
+FRAME 94 3.8s left 2066 eta 2h10m
+FRAME 95 4.0s left 2065 eta 2h11m
+FRAME 96 3.8s left 2064 eta 2h11m
+FRAME 97 4.2s left 2063 eta 2h12m
+FRAME 98 4.7s left 2062 eta 2h13m
+FRAME 99 4.5s left 2061 eta 2h14m
+FRAME 100 4.5s left 2060 eta 2h15m
+FRAME 101 4.5s left 2059 eta 2h16m
+FRAME 102 4.5s left 2058 eta 2h18m
+FRAME 103 4.5s left 2057 eta 2h19m
+FRAME 104 4.7s left 2056 eta 2h20m
+FRAME 105 4.6s left 2055 eta 2h21m
+FRAME 106 4.5s left 2054 eta 2h23m
+FRAME 107 4.6s left 2053 eta 2h24m
+FRAME 108 4.6s left 2052 eta 2h25m
+FRAME 109 4.6s left 2051 eta 2h26m
+FRAME 110 4.7s left 2050 eta 2h28m
+FRAME 111 4.6s left 2049 eta 2h29m
+FRAME 112 4.5s left 2048 eta 2h30m
+FRAME 113 4.6s left 2047 eta 2h31m
+FRAME 114 4.6s left 2046 eta 2h33m
+FRAME 115 4.6s left 2045 eta 2h34m
+FRAME 116 4.9s left 2044 eta 2h35m
+FRAME 117 4.7s left 2043 eta 2h36m
+FRAME 118 4.6s left 2042 eta 2h36m
+FRAME 119 4.9s left 2041 eta 2h36m
+FRAME 120 4.8s left 2040 eta 2h37m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [07:17:27.833, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:17:27.833, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 121-240 (2040 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [07:17:34.107, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [07:17:34.109, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [07:17:34.115, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step fd12ddb5-78d5-46e9-93bc-b2ac4ec53ed7
+  â„¹ï¸?  blendkit: Created new search history step [07:17:34.137, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:17:34.137, download.py:431]
+  00:04.843  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:17:34.390, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 121-240 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 121 6.7s left 2039 eta 2h41m
+FRAME 122 4.8s left 2038 eta 2h41m
+FRAME 123 4.8s left 2037 eta 2h41m
+FRAME 124 4.8s left 2036 eta 2h42m
+FRAME 125 4.8s left 2035 eta 2h42m
+FRAME 126 4.8s left 2034 eta 2h42m
+FRAME 127 4.8s left 2033 eta 2h42m
+FRAME 128 4.8s left 2032 eta 2h43m
+FRAME 129 4.8s left 2031 eta 2h43m
+FRAME 130 4.9s left 2030 eta 2h43m
+FRAME 131 4.8s left 2029 eta 2h44m
+FRAME 132 4.9s left 2028 eta 2h44m
+FRAME 133 4.9s left 2027 eta 2h45m
+FRAME 134 4.8s left 2026 eta 2h45m
+FRAME 135 4.9s left 2025 eta 2h45m
+FRAME 136 4.8s left 2024 eta 2h45m
+FRAME 137 4.9s left 2023 eta 2h45m
+FRAME 138 4.8s left 2022 eta 2h45m
+FRAME 139 4.8s left 2021 eta 2h45m
+FRAME 140 4.8s left 2020 eta 2h45m
+FRAME 141 5.5s left 2019 eta 2h43m
+FRAME 142 4.9s left 2018 eta 2h43m
+FRAME 143 5.0s left 2017 eta 2h43m
+FRAME 144 4.9s left 2016 eta 2h43m
+FRAME 145 5.2s left 2015 eta 2h44m
+FRAME 146 4.8s left 2014 eta 2h44m
+FRAME 147 4.8s left 2013 eta 2h44m
+FRAME 148 4.8s left 2012 eta 2h44m
+FRAME 149 4.8s left 2011 eta 2h44m
+FRAME 150 4.8s left 2010 eta 2h43m
+FRAME 151 5.0s left 2009 eta 2h44m
+FRAME 152 4.8s left 2008 eta 2h43m
+FRAME 153 5.1s left 2007 eta 2h44m
+FRAME 154 4.9s left 2006 eta 2h44m
+FRAME 155 4.9s left 2005 eta 2h44m
+FRAME 156 4.9s left 2004 eta 2h44m
+FRAME 157 4.8s left 2003 eta 2h44m
+FRAME 158 4.9s left 2002 eta 2h44m
+FRAME 159 4.9s left 2001 eta 2h44m
+FRAME 160 4.8s left 2000 eta 2h44m
+FRAME 161 4.9s left 1999 eta 2h43m
+FRAME 162 4.9s left 1998 eta 2h43m
+FRAME 163 4.9s left 1997 eta 2h42m
+FRAME 164 4.9s left 1996 eta 2h42m
+FRAME 165 4.9s left 1995 eta 2h42m
+FRAME 166 4.9s left 1994 eta 2h42m
+FRAME 167 5.1s left 1993 eta 2h42m
+FRAME 168 4.9s left 1992 eta 2h42m
+FRAME 169 5.0s left 1991 eta 2h42m
+FRAME 170 4.9s left 1990 eta 2h43m
+FRAME 171 5.0s left 1989 eta 2h42m
+FRAME 172 5.0s left 1988 eta 2h43m
+FRAME 173 5.1s left 1987 eta 2h43m
+FRAME 174 5.1s left 1986 eta 2h43m
+FRAME 175 5.0s left 1985 eta 2h43m
+FRAME 176 4.8s left 1984 eta 2h43m
+FRAME 177 4.8s left 1983 eta 2h43m
+FRAME 178 4.9s left 1982 eta 2h43m
+FRAME 179 4.8s left 1981 eta 2h42m
+FRAME 180 4.9s left 1980 eta 2h42m
+FRAME 181 4.8s left 1979 eta 2h42m
+FRAME 182 4.7s left 1978 eta 2h42m
+FRAME 183 4.8s left 1977 eta 2h41m
+FRAME 184 4.8s left 1976 eta 2h41m
+FRAME 185 4.7s left 1975 eta 2h41m
+FRAME 186 4.7s left 1974 eta 2h40m
+FRAME 187 4.8s left 1973 eta 2h40m
+FRAME 188 4.8s left 1972 eta 2h40m
+FRAME 189 4.9s left 1971 eta 2h39m
+FRAME 190 4.8s left 1970 eta 2h39m
+FRAME 191 4.8s left 1969 eta 2h39m
+FRAME 192 4.8s left 1968 eta 2h38m
+FRAME 193 4.8s left 1967 eta 2h38m
+FRAME 194 4.8s left 1966 eta 2h37m
+FRAME 195 4.8s left 1965 eta 2h37m
+FRAME 196 4.8s left 1964 eta 2h37m
+FRAME 197 4.7s left 1963 eta 2h36m
+FRAME 198 4.7s left 1962 eta 2h36m
+FRAME 199 4.8s left 1961 eta 2h36m
+FRAME 200 4.7s left 1960 eta 2h35m
+FRAME 201 5.3s left 1959 eta 2h36m
+FRAME 202 5.5s left 1958 eta 2h37m
+FRAME 203 4.9s left 1957 eta 2h38m
+FRAME 204 4.7s left 1956 eta 2h37m
+FRAME 205 4.6s left 1955 eta 2h37m
+FRAME 206 4.6s left 1954 eta 2h37m
+FRAME 207 4.7s left 1953 eta 2h37m
+FRAME 208 4.6s left 1952 eta 2h36m
+FRAME 209 4.6s left 1951 eta 2h36m
+FRAME 210 4.6s left 1950 eta 2h35m
+FRAME 211 4.6s left 1949 eta 2h35m
+FRAME 212 4.6s left 1948 eta 2h34m
+FRAME 213 4.5s left 1947 eta 2h34m
+FRAME 214 4.5s left 1946 eta 2h33m
+FRAME 215 4.5s left 1945 eta 2h33m
+FRAME 216 4.5s left 1944 eta 2h32m
+FRAME 217 4.6s left 1943 eta 2h32m
+FRAME 218 4.4s left 1942 eta 2h31m
+FRAME 219 4.4s left 1941 eta 2h31m
+FRAME 220 4.4s left 1940 eta 2h30m
+FRAME 221 4.3s left 1939 eta 2h28m
+FRAME 222 4.4s left 1938 eta 2h26m
+FRAME 223 4.3s left 1937 eta 2h25m
+FRAME 224 4.3s left 1936 eta 2h25m
+FRAME 225 4.3s left 1935 eta 2h24m
+FRAME 226 4.3s left 1934 eta 2h24m
+FRAME 227 4.3s left 1933 eta 2h23m
+FRAME 228 4.3s left 1932 eta 2h22m
+FRAME 229 4.3s left 1931 eta 2h22m
+FRAME 230 4.2s left 1930 eta 2h21m
+FRAME 231 4.2s left 1929 eta 2h20m
+FRAME 232 4.2s left 1928 eta 2h20m
+FRAME 233 4.1s left 1927 eta 2h19m
+FRAME 234 4.1s left 1926 eta 2h18m
+FRAME 235 4.0s left 1925 eta 2h17m
+FRAME 236 4.0s left 1924 eta 2h16m
+FRAME 237 4.4s left 1923 eta 2h16m
+FRAME 238 4.2s left 1922 eta 2h16m
+FRAME 239 4.1s left 1921 eta 2h15m
+FRAME 240 4.1s left 1920 eta 2h15m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [07:27:03.454, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:27:03.456, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 241-360 (1920 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [07:27:09.587, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [07:27:09.590, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [07:27:09.594, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step 157e72a4-4e43-4613-8a85-ab16faa06b5f
+  â„¹ï¸?  blendkit: Created new search history step [07:27:09.625, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:27:09.626, download.py:431]
+  00:04.703  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:27:09.807, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 241-360 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 241 6.5s left 1919 eta 2h18m
+FRAME 242 4.0s left 1918 eta 2h17m
+FRAME 243 4.0s left 1917 eta 2h17m
+FRAME 244 3.9s left 1916 eta 2h16m
+FRAME 245 4.0s left 1915 eta 2h15m
+FRAME 246 3.9s left 1914 eta 2h15m
+FRAME 247 3.9s left 1913 eta 2h14m
+FRAME 248 3.9s left 1912 eta 2h13m
+FRAME 249 3.9s left 1911 eta 2h13m
+FRAME 250 3.8s left 1910 eta 2h12m
+FRAME 251 3.8s left 1909 eta 2h11m
+FRAME 252 3.8s left 1908 eta 2h11m
+FRAME 253 3.7s left 1907 eta 2h10m
+FRAME 254 3.8s left 1906 eta 2h09m
+FRAME 255 3.7s left 1905 eta 2h09m
+FRAME 256 3.8s left 1904 eta 2h08m
+FRAME 257 3.8s left 1903 eta 2h07m
+FRAME 258 3.7s left 1902 eta 2h06m
+FRAME 259 3.7s left 1901 eta 2h06m
+FRAME 260 3.7s left 1900 eta 2h05m
+FRAME 261 3.6s left 1899 eta 2h00m
+FRAME 262 3.6s left 1898 eta 2h00m
+FRAME 263 3.6s left 1897 eta 1h59m
+FRAME 264 3.6s left 1896 eta 1h58m
+FRAME 265 3.6s left 1895 eta 1h58m
+FRAME 266 3.5s left 1894 eta 1h57m
+FRAME 267 3.5s left 1893 eta 1h56m
+FRAME 268 3.4s left 1892 eta 1h56m
+FRAME 269 3.4s left 1891 eta 1h55m
+FRAME 270 3.4s left 1890 eta 1h54m
+FRAME 271 3.3s left 1889 eta 1h53m
+FRAME 272 3.4s left 1888 eta 1h52m
+FRAME 273 3.3s left 1887 eta 1h52m
+FRAME 274 3.3s left 1886 eta 1h51m
+FRAME 275 3.4s left 1885 eta 1h50m
+FRAME 276 3.3s left 1884 eta 1h50m
+FRAME 277 3.3s left 1883 eta 1h49m
+FRAME 278 3.3s left 1882 eta 1h48m
+FRAME 279 3.2s left 1881 eta 1h47m
+FRAME 280 3.3s left 1880 eta 1h47m
+FRAME 281 3.2s left 1879 eta 1h46m
+FRAME 282 3.2s left 1878 eta 1h45m
+FRAME 283 3.1s left 1877 eta 1h44m
+FRAME 284 3.1s left 1876 eta 1h43m
+FRAME 285 3.2s left 1875 eta 1h43m
+FRAME 286 3.2s left 1874 eta 1h42m
+FRAME 287 3.2s left 1873 eta 1h42m
+FRAME 288 3.3s left 1872 eta 1h42m
+FRAME 289 3.2s left 1871 eta 1h41m
+FRAME 290 3.2s left 1870 eta 1h41m
+FRAME 291 3.1s left 1869 eta 1h40m
+FRAME 292 3.2s left 1868 eta 1h40m
+FRAME 293 3.1s left 1867 eta 1h40m
+FRAME 294 3.1s left 1866 eta 1h39m
+FRAME 295 3.1s left 1865 eta 1h39m
+FRAME 296 3.0s left 1864 eta 1h38m
+FRAME 297 3.0s left 1863 eta 1h38m
+FRAME 298 3.0s left 1862 eta 1h37m
+FRAME 299 3.0s left 1861 eta 1h37m
+FRAME 300 3.0s left 1860 eta 1h36m
+FRAME 301 3.0s left 1859 eta 1h36m
+FRAME 302 3.0s left 1858 eta 1h36m
+FRAME 303 3.0s left 1857 eta 1h35m
+FRAME 304 3.0s left 1856 eta 1h35m
+FRAME 305 2.9s left 1855 eta 1h35m
+FRAME 306 2.9s left 1854 eta 1h34m
+FRAME 307 2.8s left 1853 eta 1h34m
+FRAME 308 2.9s left 1852 eta 1h33m
+FRAME 309 2.8s left 1851 eta 1h32m
+FRAME 310 2.8s left 1850 eta 1h32m
+FRAME 311 2.9s left 1849 eta 1h31m
+FRAME 312 2.8s left 1848 eta 1h31m
+FRAME 313 3.1s left 1847 eta 1h30m
+FRAME 314 2.9s left 1846 eta 1h30m
+FRAME 315 2.8s left 1845 eta 1h30m
+FRAME 316 2.8s left 1844 eta 1h29m
+FRAME 317 2.8s left 1843 eta 1h29m
+FRAME 318 2.8s left 1842 eta 1h29m
+FRAME 319 2.9s left 1841 eta 1h28m
+FRAME 320 2.9s left 1840 eta 1h28m
+FRAME 321 2.9s left 1839 eta 1h28m
+FRAME 322 3.0s left 1838 eta 1h28m
+FRAME 323 2.9s left 1837 eta 1h28m
+FRAME 324 2.9s left 1836 eta 1h27m
+FRAME 325 3.0s left 1835 eta 1h28m
+FRAME 326 2.8s left 1834 eta 1h27m
+FRAME 327 2.9s left 1833 eta 1h27m
+FRAME 328 2.9s left 1832 eta 1h27m
+FRAME 329 2.9s left 1831 eta 1h28m
+FRAME 330 2.8s left 1830 eta 1h27m
+FRAME 331 2.8s left 1829 eta 1h27m
+FRAME 332 2.8s left 1828 eta 1h27m
+FRAME 333 2.8s left 1827 eta 1h27m
+FRAME 334 2.9s left 1826 eta 1h27m
+FRAME 335 2.8s left 1825 eta 1h27m
+FRAME 336 2.8s left 1824 eta 1h27m
+FRAME 337 2.8s left 1823 eta 1h27m
+FRAME 338 2.8s left 1822 eta 1h27m
+FRAME 339 2.8s left 1821 eta 1h26m
+FRAME 340 2.8s left 1820 eta 1h26m
+FRAME 341 2.8s left 1819 eta 1h26m
+FRAME 342 2.8s left 1818 eta 1h26m
+FRAME 343 2.8s left 1817 eta 1h25m
+FRAME 344 2.8s left 1816 eta 1h25m
+FRAME 345 2.8s left 1815 eta 1h25m
+FRAME 346 2.8s left 1814 eta 1h25m
+FRAME 347 2.8s left 1813 eta 1h25m
+FRAME 348 2.9s left 1812 eta 1h25m
+FRAME 349 2.8s left 1811 eta 1h24m
+FRAME 350 2.9s left 1810 eta 1h24m
+FRAME 351 2.8s left 1809 eta 1h24m
+FRAME 352 2.8s left 1808 eta 1h24m
+FRAME 353 2.8s left 1807 eta 1h24m
+FRAME 354 2.9s left 1806 eta 1h24m
+FRAME 355 2.8s left 1805 eta 1h24m
+FRAME 356 2.8s left 1804 eta 1h24m
+FRAME 357 2.8s left 1803 eta 1h24m
+FRAME 358 2.8s left 1802 eta 1h24m
+FRAME 359 2.9s left 1801 eta 1h24m
+FRAME 360 2.8s left 1800 eta 1h24m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [07:33:31.950, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:33:31.952, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 361-480 (1800 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [07:33:37.745, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [07:33:37.747, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [07:33:37.751, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step 60dd19b6-1951-499c-bffd-17e5007f8b02
+  â„¹ï¸?  blendkit: Created new search history step [07:33:37.771, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:33:37.772, download.py:431]
+  00:04.453  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:33:38.000, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 361-480 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 361 4.8s left 1799 eta 1h27m
+FRAME 362 2.9s left 1798 eta 1h27m
+FRAME 363 3.1s left 1797 eta 1h28m
+FRAME 364 3.2s left 1796 eta 1h28m
+FRAME 365 3.7s left 1795 eta 1h29m
+FRAME 366 3.2s left 1794 eta 1h30m
+FRAME 367 2.9s left 1793 eta 1h30m
+FRAME 368 2.9s left 1792 eta 1h30m
+FRAME 369 2.9s left 1791 eta 1h30m
+FRAME 370 2.8s left 1790 eta 1h30m
+FRAME 371 2.8s left 1789 eta 1h30m
+FRAME 372 2.8s left 1788 eta 1h30m
+FRAME 373 2.8s left 1787 eta 1h30m
+FRAME 374 2.8s left 1786 eta 1h30m
+FRAME 375 2.8s left 1785 eta 1h29m
+FRAME 376 2.8s left 1784 eta 1h29m
+FRAME 377 2.8s left 1783 eta 1h29m
+FRAME 378 2.8s left 1782 eta 1h29m
+FRAME 379 2.8s left 1781 eta 1h29m
+FRAME 380 2.8s left 1780 eta 1h29m
+FRAME 381 2.8s left 1779 eta 1h26m
+FRAME 382 2.8s left 1778 eta 1h26m
+FRAME 383 2.8s left 1777 eta 1h25m
+FRAME 384 2.8s left 1776 eta 1h25m
+FRAME 385 2.8s left 1775 eta 1h23m
+FRAME 386 2.8s left 1774 eta 1h23m
+FRAME 387 2.8s left 1773 eta 1h23m
+FRAME 388 2.8s left 1772 eta 1h22m
+FRAME 389 2.8s left 1771 eta 1h22m
+FRAME 390 2.8s left 1770 eta 1h22m
+FRAME 391 2.8s left 1769 eta 1h22m
+FRAME 392 2.8s left 1768 eta 1h22m
+FRAME 393 2.8s left 1767 eta 1h22m
+FRAME 394 2.8s left 1766 eta 1h22m
+FRAME 395 2.8s left 1765 eta 1h22m
+FRAME 396 2.8s left 1764 eta 1h22m
+FRAME 397 2.8s left 1763 eta 1h22m
+FRAME 398 2.8s left 1762 eta 1h22m
+FRAME 399 2.8s left 1761 eta 1h22m
+FRAME 400 2.8s left 1760 eta 1h22m
+FRAME 401 3.0s left 1759 eta 1h22m
+FRAME 402 2.8s left 1758 eta 1h22m
+FRAME 403 2.8s left 1757 eta 1h22m
+FRAME 404 2.8s left 1756 eta 1h22m
+FRAME 405 2.8s left 1755 eta 1h22m
+FRAME 406 2.8s left 1754 eta 1h22m
+FRAME 407 2.8s left 1753 eta 1h22m
+FRAME 408 2.8s left 1752 eta 1h22m
+FRAME 409 2.8s left 1751 eta 1h22m
+FRAME 410 2.9s left 1750 eta 1h22m
+FRAME 411 2.8s left 1749 eta 1h22m
+FRAME 412 2.8s left 1748 eta 1h22m
+FRAME 413 2.8s left 1747 eta 1h21m
+FRAME 414 3.0s left 1746 eta 1h22m
+FRAME 415 3.1s left 1745 eta 1h22m
+FRAME 416 3.0s left 1744 eta 1h22m
+FRAME 417 2.9s left 1743 eta 1h22m
+FRAME 418 2.8s left 1742 eta 1h22m
+FRAME 419 2.9s left 1741 eta 1h22m
+FRAME 420 2.8s left 1740 eta 1h22m
+FRAME 421 2.8s left 1739 eta 1h22m
+FRAME 422 2.8s left 1738 eta 1h22m
+FRAME 423 2.8s left 1737 eta 1h22m
+FRAME 424 2.8s left 1736 eta 1h22m
+FRAME 425 2.8s left 1735 eta 1h22m
+FRAME 426 2.8s left 1734 eta 1h22m
+FRAME 427 2.9s left 1733 eta 1h22m
+FRAME 428 2.8s left 1732 eta 1h22m
+FRAME 429 3.2s left 1731 eta 1h22m
+FRAME 430 3.4s left 1730 eta 1h23m
+FRAME 431 3.3s left 1729 eta 1h24m
+FRAME 432 3.0s left 1728 eta 1h24m
+FRAME 433 2.9s left 1727 eta 1h24m
+FRAME 434 2.9s left 1726 eta 1h24m
+FRAME 435 2.8s left 1725 eta 1h23m
+FRAME 436 2.9s left 1724 eta 1h23m
+FRAME 437 2.8s left 1723 eta 1h23m
+FRAME 438 3.1s left 1722 eta 1h23m
+FRAME 439 2.9s left 1721 eta 1h23m
+FRAME 440 3.1s left 1720 eta 1h24m
+FRAME 441 2.9s left 1719 eta 1h24m
+FRAME 442 2.9s left 1718 eta 1h24m
+FRAME 443 2.8s left 1717 eta 1h24m
+FRAME 444 2.8s left 1716 eta 1h24m
+FRAME 445 2.8s left 1715 eta 1h24m
+FRAME 446 2.8s left 1714 eta 1h24m
+FRAME 447 2.8s left 1713 eta 1h24m
+FRAME 448 2.9s left 1712 eta 1h24m
+FRAME 449 2.9s left 1711 eta 1h23m
+FRAME 450 2.9s left 1710 eta 1h22m
+FRAME 451 2.9s left 1709 eta 1h22m
+FRAME 452 2.9s left 1708 eta 1h22m
+FRAME 453 2.9s left 1707 eta 1h22m
+FRAME 454 3.0s left 1706 eta 1h22m
+FRAME 455 2.9s left 1705 eta 1h22m
+FRAME 456 2.9s left 1704 eta 1h22m
+FRAME 457 2.9s left 1703 eta 1h22m
+FRAME 458 2.8s left 1702 eta 1h21m
+FRAME 459 2.9s left 1701 eta 1h21m
+FRAME 460 2.9s left 1700 eta 1h21m
+FRAME 461 2.9s left 1699 eta 1h21m
+FRAME 462 2.9s left 1698 eta 1h21m
+FRAME 463 3.0s left 1697 eta 1h21m
+FRAME 464 3.0s left 1696 eta 1h21m
+FRAME 465 3.1s left 1695 eta 1h22m
+FRAME 466 3.1s left 1694 eta 1h22m
+FRAME 467 3.1s left 1693 eta 1h22m
+FRAME 468 3.1s left 1692 eta 1h23m
+FRAME 469 3.2s left 1691 eta 1h23m
+FRAME 470 3.2s left 1690 eta 1h23m
+FRAME 471 3.2s left 1689 eta 1h24m
+FRAME 472 3.3s left 1688 eta 1h24m
+FRAME 473 3.4s left 1687 eta 1h25m
+FRAME 474 3.3s left 1686 eta 1h25m
+FRAME 475 3.5s left 1685 eta 1h26m
+FRAME 476 3.5s left 1684 eta 1h27m
+FRAME 477 3.5s left 1683 eta 1h28m
+FRAME 478 3.6s left 1682 eta 1h29m
+FRAME 479 3.6s left 1681 eta 1h30m
+FRAME 480 3.7s left 1680 eta 1h31m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [07:39:33.723, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:39:33.724, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 481-600 (1680 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [07:39:39.467, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [07:39:39.469, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [07:39:39.473, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step db46679b-dbd1-4552-9162-a6c6674a29b1
+  â„¹ï¸?  blendkit: Created new search history step [07:39:39.491, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:39:39.492, download.py:431]
+  00:04.407  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:39:39.693, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 481-600 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 481 6.1s left 1679 eta 1h35m
+FRAME 482 3.8s left 1678 eta 1h36m
+FRAME 483 3.9s left 1677 eta 1h38m
+FRAME 484 3.9s left 1676 eta 1h39m
+FRAME 485 4.0s left 1675 eta 1h40m
+FRAME 486 4.0s left 1674 eta 1h41m
+FRAME 487 4.1s left 1673 eta 1h43m
+FRAME 488 4.1s left 1672 eta 1h44m
+FRAME 489 4.2s left 1671 eta 1h45m
+FRAME 490 4.2s left 1670 eta 1h47m
+FRAME 491 4.2s left 1669 eta 1h48m
+FRAME 492 4.3s left 1668 eta 1h49m
+FRAME 493 4.4s left 1667 eta 1h50m
+FRAME 494 4.4s left 1666 eta 1h52m
+FRAME 495 4.4s left 1665 eta 1h53m
+FRAME 496 4.4s left 1664 eta 1h54m
+FRAME 497 4.3s left 1663 eta 1h55m
+FRAME 498 4.4s left 1662 eta 1h56m
+FRAME 499 4.4s left 1661 eta 1h57m
+FRAME 500 4.4s left 1660 eta 1h58m
+FRAME 501 4.4s left 1659 eta 1h56m
+FRAME 502 4.4s left 1658 eta 1h57m
+FRAME 503 4.4s left 1657 eta 1h57m
+FRAME 504 4.4s left 1656 eta 1h58m
+FRAME 505 4.4s left 1655 eta 1h58m
+FRAME 506 4.6s left 1654 eta 1h59m
+FRAME 507 4.6s left 1653 eta 2h00m
+FRAME 508 4.5s left 1652 eta 2h00m
+FRAME 509 4.5s left 1651 eta 2h01m
+FRAME 510 4.5s left 1650 eta 2h01m
+FRAME 511 4.5s left 1649 eta 2h01m
+FRAME 512 4.5s left 1648 eta 2h01m
+FRAME 513 4.5s left 1647 eta 2h02m
+FRAME 514 4.5s left 1646 eta 2h02m
+FRAME 515 4.4s left 1645 eta 2h02m
+FRAME 516 4.5s left 1644 eta 2h02m
+FRAME 517 4.5s left 1643 eta 2h02m
+FRAME 518 4.5s left 1642 eta 2h02m
+FRAME 519 4.5s left 1641 eta 2h02m
+FRAME 520 4.5s left 1640 eta 2h02m
+FRAME 521 4.5s left 1639 eta 2h02m
+FRAME 522 4.5s left 1638 eta 2h02m
+FRAME 523 4.6s left 1637 eta 2h02m
+FRAME 524 4.5s left 1636 eta 2h02m
+FRAME 525 4.5s left 1635 eta 2h02m
+FRAME 526 4.5s left 1634 eta 2h02m
+FRAME 527 4.5s left 1633 eta 2h02m
+FRAME 528 4.5s left 1632 eta 2h02m
+FRAME 529 4.9s left 1631 eta 2h02m
+FRAME 530 5.0s left 1630 eta 2h03m
+FRAME 531 5.1s left 1629 eta 2h04m
+FRAME 532 5.1s left 1628 eta 2h04m
+FRAME 533 5.1s left 1627 eta 2h05m
+FRAME 534 5.1s left 1626 eta 2h06m
+FRAME 535 5.3s left 1625 eta 2h07m
+FRAME 536 5.4s left 1624 eta 2h08m
+FRAME 537 5.4s left 1623 eta 2h09m
+FRAME 538 5.2s left 1622 eta 2h10m
+FRAME 539 5.2s left 1621 eta 2h11m
+FRAME 540 5.3s left 1620 eta 2h12m
+FRAME 541 5.1s left 1619 eta 2h13m
+FRAME 542 5.1s left 1618 eta 2h14m
+FRAME 543 5.1s left 1617 eta 2h14m
+FRAME 544 5.3s left 1616 eta 2h15m
+FRAME 545 5.2s left 1615 eta 2h16m
+FRAME 546 5.2s left 1614 eta 2h17m
+FRAME 547 5.1s left 1613 eta 2h18m
+FRAME 548 5.2s left 1612 eta 2h18m
+FRAME 549 5.2s left 1611 eta 2h19m
+FRAME 550 5.2s left 1610 eta 2h19m
+FRAME 551 5.1s left 1609 eta 2h19m
+FRAME 552 5.1s left 1608 eta 2h19m
+FRAME 553 5.0s left 1607 eta 2h19m
+FRAME 554 5.0s left 1606 eta 2h18m
+FRAME 555 5.0s left 1605 eta 2h18m
+FRAME 556 5.0s left 1604 eta 2h17m
+FRAME 557 5.0s left 1603 eta 2h17m
+FRAME 558 5.0s left 1602 eta 2h16m
+FRAME 559 5.1s left 1601 eta 2h16m
+FRAME 560 5.1s left 1600 eta 2h16m
+FRAME 561 5.0s left 1599 eta 2h15m
+FRAME 562 5.1s left 1598 eta 2h15m
+FRAME 563 5.2s left 1597 eta 2h15m
+FRAME 564 5.2s left 1596 eta 2h15m
+FRAME 565 5.1s left 1595 eta 2h15m
+FRAME 566 5.1s left 1594 eta 2h15m
+FRAME 567 5.1s left 1593 eta 2h15m
+FRAME 568 5.1s left 1592 eta 2h14m
+FRAME 569 5.1s left 1591 eta 2h14m
+FRAME 570 5.1s left 1590 eta 2h14m
+FRAME 571 5.3s left 1589 eta 2h14m
+FRAME 572 5.2s left 1588 eta 2h14m
+FRAME 573 5.1s left 1587 eta 2h14m
+FRAME 574 5.1s left 1586 eta 2h14m
+FRAME 575 5.0s left 1585 eta 2h14m
+FRAME 576 5.2s left 1584 eta 2h14m
+FRAME 577 4.6s left 1583 eta 2h14m
+FRAME 578 4.6s left 1582 eta 2h13m
+FRAME 579 4.5s left 1581 eta 2h12m
+FRAME 580 4.5s left 1580 eta 2h11m
+FRAME 581 4.6s left 1579 eta 2h11m
+FRAME 582 4.5s left 1578 eta 2h10m
+FRAME 583 4.8s left 1577 eta 2h09m
+FRAME 584 4.6s left 1576 eta 2h08m
+FRAME 585 4.5s left 1575 eta 2h08m
+FRAME 586 4.5s left 1574 eta 2h07m
+FRAME 587 4.5s left 1573 eta 2h06m
+FRAME 588 4.5s left 1572 eta 2h05m
+FRAME 589 4.5s left 1571 eta 2h04m
+FRAME 590 4.5s left 1570 eta 2h03m
+FRAME 591 4.5s left 1569 eta 2h02m
+FRAME 592 4.6s left 1568 eta 2h01m
+FRAME 593 4.5s left 1567 eta 2h00m
+FRAME 594 4.6s left 1566 eta 2h00m
+FRAME 595 4.6s left 1565 eta 1h59m
+FRAME 596 4.6s left 1564 eta 1h58m
+FRAME 597 4.6s left 1563 eta 1h58m
+FRAME 598 4.6s left 1562 eta 1h58m
+FRAME 599 4.6s left 1561 eta 1h58m
+FRAME 600 4.6s left 1560 eta 1h58m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [07:49:06.696, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:49:06.696, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 601-720 (1560 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [07:49:11.652, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [07:49:11.655, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [07:49:11.660, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step f90bb03a-f640-4c6d-b221-67436c29b346
+  â„¹ï¸?  blendkit: Created new search history step [07:49:11.685, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:49:11.686, download.py:431]
+  00:03.766  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:49:11.913, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 601-720 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 601 6.6s left 1559 eta 2h01m
+FRAME 602 4.6s left 1558 eta 2h01m
+FRAME 603 4.5s left 1557 eta 2h00m
+FRAME 604 4.5s left 1556 eta 2h00m
+FRAME 605 4.5s left 1555 eta 2h00m
+FRAME 606 4.5s left 1554 eta 2h00m
+FRAME 607 4.5s left 1553 eta 2h00m
+FRAME 608 4.5s left 1552 eta 2h00m
+FRAME 609 4.5s left 1551 eta 2h00m
+FRAME 610 4.6s left 1550 eta 2h00m
+FRAME 611 4.5s left 1549 eta 2h00m
+FRAME 612 4.5s left 1548 eta 1h59m
+FRAME 613 4.5s left 1547 eta 1h59m
+FRAME 614 4.5s left 1546 eta 1h59m
+FRAME 615 4.5s left 1545 eta 1h59m
+FRAME 616 4.5s left 1544 eta 1h59m
+FRAME 617 4.5s left 1543 eta 1h59m
+FRAME 618 4.5s left 1542 eta 1h58m
+FRAME 619 4.5s left 1541 eta 1h58m
+FRAME 620 4.4s left 1540 eta 1h58m
+FRAME 621 4.4s left 1539 eta 1h55m
+FRAME 622 4.4s left 1538 eta 1h55m
+FRAME 623 4.4s left 1537 eta 1h54m
+FRAME 624 4.4s left 1536 eta 1h54m
+FRAME 625 4.4s left 1535 eta 1h54m
+FRAME 626 4.5s left 1534 eta 1h54m
+FRAME 627 4.4s left 1533 eta 1h54m
+FRAME 628 4.4s left 1532 eta 1h54m
+FRAME 629 4.4s left 1531 eta 1h53m
+FRAME 630 4.4s left 1530 eta 1h53m
+FRAME 631 4.4s left 1529 eta 1h53m
+FRAME 632 4.4s left 1528 eta 1h53m
+FRAME 633 4.4s left 1527 eta 1h52m
+FRAME 634 4.4s left 1526 eta 1h52m
+FRAME 635 4.4s left 1525 eta 1h52m
+FRAME 636 4.4s left 1524 eta 1h52m
+FRAME 637 4.5s left 1523 eta 1h52m
+FRAME 638 4.4s left 1522 eta 1h51m
+FRAME 639 4.5s left 1521 eta 1h51m
+FRAME 640 4.4s left 1520 eta 1h51m
+FRAME 641 4.4s left 1519 eta 1h51m
+FRAME 642 4.4s left 1518 eta 1h51m
+FRAME 643 4.4s left 1517 eta 1h51m
+FRAME 644 4.4s left 1516 eta 1h51m
+FRAME 645 4.5s left 1515 eta 1h51m
+FRAME 646 4.5s left 1514 eta 1h51m
+FRAME 647 4.5s left 1513 eta 1h51m
+FRAME 648 4.4s left 1512 eta 1h51m
+FRAME 649 4.4s left 1511 eta 1h51m
+FRAME 650 4.5s left 1510 eta 1h51m
+FRAME 651 4.5s left 1509 eta 1h51m
+FRAME 652 4.4s left 1508 eta 1h51m
+FRAME 653 4.4s left 1507 eta 1h51m
+FRAME 654 4.5s left 1506 eta 1h51m
+FRAME 655 4.4s left 1505 eta 1h51m
+FRAME 656 4.4s left 1504 eta 1h51m
+FRAME 657 4.5s left 1503 eta 1h51m
+FRAME 658 4.5s left 1502 eta 1h51m
+FRAME 659 4.6s left 1501 eta 1h51m
+FRAME 660 4.6s left 1500 eta 1h51m
+FRAME 661 4.7s left 1499 eta 1h51m
+FRAME 662 4.6s left 1498 eta 1h51m
+FRAME 663 4.6s left 1497 eta 1h52m
+FRAME 664 4.6s left 1496 eta 1h52m
+FRAME 665 4.6s left 1495 eta 1h52m
+FRAME 666 4.6s left 1494 eta 1h52m
+FRAME 667 4.6s left 1493 eta 1h52m
+FRAME 668 4.6s left 1492 eta 1h52m
+FRAME 669 4.6s left 1491 eta 1h52m
+FRAME 670 4.6s left 1490 eta 1h52m
+FRAME 671 4.6s left 1489 eta 1h52m
+FRAME 672 4.5s left 1488 eta 1h52m
+FRAME 673 4.5s left 1487 eta 1h53m
+FRAME 674 4.5s left 1486 eta 1h52m
+FRAME 675 4.5s left 1485 eta 1h52m
+FRAME 676 4.5s left 1484 eta 1h53m
+FRAME 677 4.4s left 1483 eta 1h52m
+FRAME 678 4.4s left 1482 eta 1h52m
+FRAME 679 4.4s left 1481 eta 1h52m
+FRAME 680 4.4s left 1480 eta 1h51m
+FRAME 681 4.5s left 1479 eta 1h51m
+FRAME 682 4.4s left 1478 eta 1h51m
+FRAME 683 4.4s left 1477 eta 1h51m
+FRAME 684 4.4s left 1476 eta 1h50m
+FRAME 685 4.5s left 1475 eta 1h50m
+FRAME 686 4.5s left 1474 eta 1h50m
+FRAME 687 4.5s left 1473 eta 1h50m
+FRAME 688 4.5s left 1472 eta 1h49m
+FRAME 689 4.5s left 1471 eta 1h49m
+FRAME 690 4.5s left 1470 eta 1h49m
+FRAME 691 4.5s left 1469 eta 1h49m
+FRAME 692 4.5s left 1468 eta 1h49m
+FRAME 693 4.5s left 1467 eta 1h49m
+FRAME 694 4.5s left 1466 eta 1h49m
+FRAME 695 4.5s left 1465 eta 1h49m
+FRAME 696 4.5s left 1464 eta 1h48m
+FRAME 697 4.5s left 1463 eta 1h48m
+FRAME 698 4.5s left 1462 eta 1h49m
+FRAME 699 4.5s left 1461 eta 1h49m
+FRAME 700 4.5s left 1460 eta 1h49m
+FRAME 701 4.5s left 1459 eta 1h49m
+FRAME 702 4.5s left 1458 eta 1h49m
+FRAME 703 4.5s left 1457 eta 1h49m
+FRAME 704 4.5s left 1456 eta 1h49m
+FRAME 705 4.5s left 1455 eta 1h49m
+FRAME 706 4.6s left 1454 eta 1h49m
+FRAME 707 4.6s left 1453 eta 1h49m
+FRAME 708 4.6s left 1452 eta 1h49m
+FRAME 709 4.6s left 1451 eta 1h49m
+FRAME 710 4.6s left 1450 eta 1h49m
+FRAME 711 4.5s left 1449 eta 1h49m
+FRAME 712 4.5s left 1448 eta 1h49m
+FRAME 713 4.6s left 1447 eta 1h49m
+FRAME 714 4.6s left 1446 eta 1h49m
+FRAME 715 4.6s left 1445 eta 1h49m
+FRAME 716 4.6s left 1444 eta 1h49m
+FRAME 717 5.0s left 1443 eta 1h49m
+FRAME 718 5.0s left 1442 eta 1h50m
+FRAME 719 4.9s left 1441 eta 1h50m
+FRAME 720 4.7s left 1440 eta 1h51m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [07:58:14.825, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:58:14.825, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 721-840 (1440 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [07:58:19.649, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [07:58:19.651, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [07:58:19.654, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step c2fdf625-acb5-49e5-bb56-c66e61c1212d
+  â„¹ï¸?  blendkit: Created new search history step [07:58:19.673, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:58:19.673, download.py:431]
+  00:03.609  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [07:58:19.866, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 721-840 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 721 5.9s left 1439 eta 1h52m
+FRAME 722 4.0s left 1438 eta 1h51m
+FRAME 723 3.9s left 1437 eta 1h51m
+FRAME 724 3.8s left 1436 eta 1h50m
+FRAME 725 3.8s left 1435 eta 1h49m
+FRAME 726 4.1s left 1434 eta 1h48m
+FRAME 727 4.1s left 1433 eta 1h47m
+FRAME 728 4.2s left 1432 eta 1h47m
+FRAME 729 4.2s left 1431 eta 1h46m
+FRAME 730 4.0s left 1430 eta 1h46m
+FRAME 731 4.0s left 1429 eta 1h45m
+FRAME 732 4.2s left 1428 eta 1h44m
+FRAME 733 4.3s left 1427 eta 1h44m
+FRAME 734 4.3s left 1426 eta 1h44m
+FRAME 735 4.4s left 1425 eta 1h43m
+FRAME 736 4.5s left 1424 eta 1h43m
+FRAME 737 4.5s left 1423 eta 1h42m
+FRAME 738 4.3s left 1422 eta 1h42m
+FRAME 739 4.2s left 1421 eta 1h41m
+FRAME 740 4.2s left 1420 eta 1h40m
+FRAME 741 4.2s left 1419 eta 1h38m
+FRAME 742 4.2s left 1418 eta 1h38m
+FRAME 743 4.2s left 1417 eta 1h38m
+FRAME 744 4.2s left 1416 eta 1h39m
+FRAME 745 4.2s left 1415 eta 1h39m
+FRAME 746 4.1s left 1414 eta 1h39m
+FRAME 747 4.0s left 1413 eta 1h39m
+FRAME 748 4.0s left 1412 eta 1h39m
+FRAME 749 4.0s left 1411 eta 1h38m
+FRAME 750 4.0s left 1410 eta 1h38m
+FRAME 751 4.0s left 1409 eta 1h38m
+FRAME 752 4.0s left 1408 eta 1h38m
+FRAME 753 4.1s left 1407 eta 1h38m
+FRAME 754 4.0s left 1406 eta 1h37m
+FRAME 755 4.1s left 1405 eta 1h37m
+FRAME 756 4.0s left 1404 eta 1h36m
+FRAME 757 4.0s left 1403 eta 1h35m
+FRAME 758 4.0s left 1402 eta 1h35m
+FRAME 759 4.0s left 1401 eta 1h35m
+FRAME 760 4.0s left 1400 eta 1h34m
+FRAME 761 4.0s left 1399 eta 1h34m
+FRAME 762 3.9s left 1398 eta 1h34m
+FRAME 763 3.9s left 1397 eta 1h33m
+FRAME 764 4.0s left 1396 eta 1h33m
+FRAME 765 4.0s left 1395 eta 1h33m
+FRAME 766 4.0s left 1394 eta 1h32m
+FRAME 767 4.0s left 1393 eta 1h32m
+FRAME 768 4.0s left 1392 eta 1h32m
+FRAME 769 3.9s left 1391 eta 1h32m
+FRAME 770 3.9s left 1390 eta 1h32m
+FRAME 771 3.8s left 1389 eta 1h32m
+FRAME 772 4.5s left 1388 eta 1h32m
+FRAME 773 4.7s left 1387 eta 1h33m
+FRAME 774 4.6s left 1386 eta 1h33m
+FRAME 775 4.6s left 1385 eta 1h34m
+FRAME 776 4.6s left 1384 eta 1h35m
+FRAME 777 4.8s left 1383 eta 1h35m
+FRAME 778 4.8s left 1382 eta 1h36m
+FRAME 779 4.6s left 1381 eta 1h37m
+FRAME 780 4.6s left 1380 eta 1h37m
+FRAME 781 4.6s left 1379 eta 1h38m
+FRAME 782 4.6s left 1378 eta 1h39m
+FRAME 783 4.6s left 1377 eta 1h40m
+FRAME 784 4.6s left 1376 eta 1h40m
+FRAME 785 4.6s left 1375 eta 1h41m
+FRAME 786 4.6s left 1374 eta 1h41m
+FRAME 787 4.6s left 1373 eta 1h42m
+FRAME 788 4.6s left 1372 eta 1h43m
+FRAME 789 4.6s left 1371 eta 1h43m
+FRAME 790 4.6s left 1370 eta 1h44m
+FRAME 791 4.6s left 1369 eta 1h45m
+FRAME 792 4.6s left 1368 eta 1h45m
+FRAME 793 4.6s left 1367 eta 1h45m
+FRAME 794 4.7s left 1366 eta 1h45m
+FRAME 795 4.6s left 1365 eta 1h45m
+FRAME 796 4.6s left 1364 eta 1h45m
+FRAME 797 4.6s left 1363 eta 1h44m
+FRAME 798 4.6s left 1362 eta 1h44m
+FRAME 799 4.6s left 1361 eta 1h44m
+FRAME 800 4.6s left 1360 eta 1h44m
+FRAME 801 4.6s left 1359 eta 1h44m
+FRAME 802 4.6s left 1358 eta 1h44m
+FRAME 803 4.6s left 1357 eta 1h44m
+FRAME 804 4.6s left 1356 eta 1h44m
+FRAME 805 4.6s left 1355 eta 1h43m
+FRAME 806 4.5s left 1354 eta 1h43m
+FRAME 807 4.5s left 1353 eta 1h43m
+FRAME 808 4.6s left 1352 eta 1h43m
+FRAME 809 4.5s left 1351 eta 1h43m
+FRAME 810 4.6s left 1350 eta 1h43m
+FRAME 811 4.5s left 1349 eta 1h43m
+FRAME 812 4.5s left 1348 eta 1h42m
+FRAME 813 4.5s left 1347 eta 1h42m
+FRAME 814 4.5s left 1346 eta 1h42m
+FRAME 815 4.5s left 1345 eta 1h42m
+FRAME 816 4.5s left 1344 eta 1h42m
+FRAME 817 4.5s left 1343 eta 1h41m
+FRAME 818 4.5s left 1342 eta 1h41m
+FRAME 819 4.5s left 1341 eta 1h41m
+FRAME 820 4.4s left 1340 eta 1h41m
+FRAME 821 4.5s left 1339 eta 1h40m
+FRAME 822 4.5s left 1338 eta 1h40m
+FRAME 823 4.4s left 1337 eta 1h40m
+FRAME 824 4.4s left 1336 eta 1h40m
+FRAME 825 4.4s left 1335 eta 1h39m
+FRAME 826 4.4s left 1334 eta 1h39m
+FRAME 827 4.4s left 1333 eta 1h39m
+FRAME 828 4.4s left 1332 eta 1h39m
+FRAME 829 4.4s left 1331 eta 1h39m
+FRAME 830 4.4s left 1330 eta 1h38m
+FRAME 831 4.4s left 1329 eta 1h38m
+FRAME 832 4.4s left 1328 eta 1h38m
+FRAME 833 4.4s left 1327 eta 1h38m
+FRAME 834 4.4s left 1326 eta 1h38m
+FRAME 835 4.4s left 1325 eta 1h37m
+FRAME 836 4.5s left 1324 eta 1h37m
+FRAME 837 4.4s left 1323 eta 1h37m
+FRAME 838 4.4s left 1322 eta 1h37m
+FRAME 839 4.4s left 1321 eta 1h37m
+FRAME 840 4.4s left 1320 eta 1h37m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [08:07:02.515, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:07:02.516, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 841-960 (1320 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [08:07:07.222, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [08:07:07.223, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [08:07:07.227, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step c9458994-423b-4855-8051-1268f371a8fc
+  â„¹ï¸?  blendkit: Created new search history step [08:07:07.247, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:07:07.247, download.py:431]
+  00:03.578  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:07:07.413, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 841-960 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 841 6.3s left 1319 eta 1h39m
+FRAME 842 4.4s left 1318 eta 1h38m
+FRAME 843 4.4s left 1317 eta 1h38m
+FRAME 844 4.4s left 1316 eta 1h38m
+FRAME 845 4.4s left 1315 eta 1h38m
+FRAME 846 4.4s left 1314 eta 1h38m
+FRAME 847 4.4s left 1313 eta 1h38m
+FRAME 848 4.4s left 1312 eta 1h38m
+FRAME 849 4.4s left 1311 eta 1h38m
+FRAME 850 4.4s left 1310 eta 1h38m
+FRAME 851 4.4s left 1309 eta 1h38m
+FRAME 852 4.3s left 1308 eta 1h37m
+FRAME 853 4.4s left 1307 eta 1h37m
+FRAME 854 4.4s left 1306 eta 1h37m
+FRAME 855 4.4s left 1305 eta 1h37m
+FRAME 856 4.3s left 1304 eta 1h37m
+FRAME 857 4.4s left 1303 eta 1h37m
+FRAME 858 4.4s left 1302 eta 1h37m
+FRAME 859 4.4s left 1301 eta 1h37m
+FRAME 860 4.4s left 1300 eta 1h37m
+FRAME 861 4.4s left 1299 eta 1h35m
+FRAME 862 4.4s left 1298 eta 1h34m
+FRAME 863 4.4s left 1297 eta 1h34m
+FRAME 864 4.4s left 1296 eta 1h34m
+FRAME 865 4.3s left 1295 eta 1h34m
+FRAME 866 4.3s left 1294 eta 1h34m
+FRAME 867 4.4s left 1293 eta 1h34m
+FRAME 868 4.4s left 1292 eta 1h34m
+FRAME 869 4.4s left 1291 eta 1h34m
+FRAME 870 4.3s left 1290 eta 1h34m
+FRAME 871 4.4s left 1289 eta 1h33m
+FRAME 872 4.4s left 1288 eta 1h34m
+FRAME 873 4.4s left 1287 eta 1h33m
+FRAME 874 4.3s left 1286 eta 1h33m
+FRAME 875 4.4s left 1285 eta 1h33m
+FRAME 876 4.4s left 1284 eta 1h33m
+FRAME 877 4.4s left 1283 eta 1h33m
+FRAME 878 4.4s left 1282 eta 1h33m
+FRAME 879 4.4s left 1281 eta 1h33m
+FRAME 880 4.4s left 1280 eta 1h33m
+FRAME 881 4.4s left 1279 eta 1h33m
+FRAME 882 4.4s left 1278 eta 1h33m
+FRAME 883 4.4s left 1277 eta 1h33m
+FRAME 884 4.4s left 1276 eta 1h33m
+FRAME 885 4.4s left 1275 eta 1h33m
+FRAME 886 4.4s left 1274 eta 1h33m
+FRAME 887 4.4s left 1273 eta 1h33m
+FRAME 888 4.4s left 1272 eta 1h33m
+FRAME 889 4.3s left 1271 eta 1h32m
+FRAME 890 4.4s left 1270 eta 1h32m
+FRAME 891 4.4s left 1269 eta 1h32m
+FRAME 892 4.4s left 1268 eta 1h32m
+FRAME 893 4.4s left 1267 eta 1h32m
+FRAME 894 4.4s left 1266 eta 1h32m
+FRAME 895 4.3s left 1265 eta 1h32m
+FRAME 896 4.4s left 1264 eta 1h32m
+FRAME 897 4.4s left 1263 eta 1h32m
+FRAME 898 4.3s left 1262 eta 1h32m
+FRAME 899 4.4s left 1261 eta 1h32m
+FRAME 900 4.4s left 1260 eta 1h32m
+FRAME 901 4.4s left 1259 eta 1h32m
+FRAME 902 4.4s left 1258 eta 1h31m
+FRAME 903 4.3s left 1257 eta 1h31m
+FRAME 904 4.6s left 1256 eta 1h31m
+FRAME 905 4.3s left 1255 eta 1h31m
+FRAME 906 4.4s left 1254 eta 1h31m
+FRAME 907 4.4s left 1253 eta 1h31m
+FRAME 908 4.3s left 1252 eta 1h31m
+FRAME 909 4.3s left 1251 eta 1h31m
+FRAME 910 4.4s left 1250 eta 1h31m
+FRAME 911 4.4s left 1249 eta 1h31m
+FRAME 912 4.4s left 1248 eta 1h31m
+FRAME 913 4.3s left 1247 eta 1h30m
+FRAME 914 4.4s left 1246 eta 1h30m
+FRAME 915 4.4s left 1245 eta 1h30m
+FRAME 916 4.4s left 1244 eta 1h30m
+FRAME 917 4.4s left 1243 eta 1h30m
+FRAME 918 4.4s left 1242 eta 1h30m
+FRAME 919 4.4s left 1241 eta 1h30m
+FRAME 920 4.4s left 1240 eta 1h30m
+FRAME 921 4.4s left 1239 eta 1h30m
+FRAME 922 4.4s left 1238 eta 1h30m
+FRAME 923 4.4s left 1237 eta 1h30m
+FRAME 924 4.4s left 1236 eta 1h30m
+FRAME 925 4.4s left 1235 eta 1h30m
+FRAME 926 4.4s left 1234 eta 1h30m
+FRAME 927 4.4s left 1233 eta 1h30m
+FRAME 928 4.5s left 1232 eta 1h30m
+FRAME 929 4.7s left 1231 eta 1h30m
+FRAME 930 4.4s left 1230 eta 1h30m
+FRAME 931 4.4s left 1229 eta 1h30m
+FRAME 932 4.4s left 1228 eta 1h30m
+FRAME 933 4.4s left 1227 eta 1h30m
+FRAME 934 4.4s left 1226 eta 1h30m
+FRAME 935 4.4s left 1225 eta 1h30m
+FRAME 936 4.4s left 1224 eta 1h30m
+FRAME 937 4.4s left 1223 eta 1h30m
+FRAME 938 4.4s left 1222 eta 1h30m
+FRAME 939 4.4s left 1221 eta 1h29m
+FRAME 940 4.5s left 1220 eta 1h29m
+FRAME 941 4.4s left 1219 eta 1h29m
+FRAME 942 4.4s left 1218 eta 1h29m
+FRAME 943 4.4s left 1217 eta 1h29m
+FRAME 944 4.4s left 1216 eta 1h29m
+FRAME 945 4.4s left 1215 eta 1h29m
+FRAME 946 4.5s left 1214 eta 1h29m
+FRAME 947 4.4s left 1213 eta 1h29m
+FRAME 948 4.4s left 1212 eta 1h29m
+FRAME 949 4.4s left 1211 eta 1h29m
+FRAME 950 4.4s left 1210 eta 1h28m
+FRAME 951 4.4s left 1209 eta 1h28m
+FRAME 952 4.4s left 1208 eta 1h28m
+FRAME 953 4.4s left 1207 eta 1h28m
+FRAME 954 4.4s left 1206 eta 1h28m
+FRAME 955 4.4s left 1205 eta 1h28m
+FRAME 956 4.4s left 1204 eta 1h28m
+FRAME 957 4.4s left 1203 eta 1h28m
+FRAME 958 4.4s left 1202 eta 1h28m
+FRAME 959 4.4s left 1201 eta 1h28m
+FRAME 960 4.5s left 1200 eta 1h28m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [08:15:56.042, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:15:56.043, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 961-1080 (1200 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [08:16:01.553, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [08:16:01.556, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [08:16:01.561, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step 0c7b580a-4da5-4357-94dc-927f22866103
+  â„¹ï¸?  blendkit: Created new search history step [08:16:01.583, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:16:01.583, download.py:431]
+  00:04.203  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:16:01.791, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 961-1080 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 961 6.4s left 1199 eta 1h30m
+FRAME 962 4.5s left 1198 eta 1h30m
+FRAME 963 4.5s left 1197 eta 1h30m
+FRAME 964 4.5s left 1196 eta 1h30m
+FRAME 965 4.5s left 1195 eta 1h30m
+FRAME 966 4.5s left 1194 eta 1h30m
+FRAME 967 4.6s left 1193 eta 1h30m
+FRAME 968 4.5s left 1192 eta 1h30m
+FRAME 969 4.5s left 1191 eta 1h30m
+FRAME 970 4.6s left 1190 eta 1h30m
+FRAME 971 4.7s left 1189 eta 1h30m
+FRAME 972 4.7s left 1188 eta 1h30m
+FRAME 973 4.7s left 1187 eta 1h31m
+FRAME 974 4.8s left 1186 eta 1h31m
+FRAME 975 5.8s left 1185 eta 1h32m
+FRAME 976 6.3s left 1184 eta 1h34m
+FRAME 977 6.3s left 1183 eta 1h36m
+FRAME 978 5.8s left 1182 eta 1h37m
+FRAME 979 4.8s left 1181 eta 1h37m
+FRAME 980 4.8s left 1180 eta 1h38m
+FRAME 981 4.7s left 1179 eta 1h36m
+FRAME 982 4.7s left 1178 eta 1h36m
+FRAME 983 4.7s left 1177 eta 1h36m
+FRAME 984 4.7s left 1176 eta 1h36m
+FRAME 985 4.7s left 1175 eta 1h36m
+FRAME 986 4.9s left 1174 eta 1h37m
+FRAME 987 5.2s left 1173 eta 1h37m
+FRAME 988 4.9s left 1172 eta 1h37m
+FRAME 989 4.8s left 1171 eta 1h38m
+FRAME 990 4.5s left 1170 eta 1h37m
+FRAME 991 4.5s left 1169 eta 1h37m
+FRAME 992 4.5s left 1168 eta 1h37m
+FRAME 993 4.5s left 1167 eta 1h37m
+FRAME 994 4.6s left 1166 eta 1h36m
+FRAME 995 4.5s left 1165 eta 1h35m
+FRAME 996 4.8s left 1164 eta 1h33m
+FRAME 997 4.9s left 1163 eta 1h32m
+FRAME 998 4.7s left 1162 eta 1h31m
+FRAME 999 4.7s left 1161 eta 1h31m
+FRAME 1000 4.6s left 1160 eta 1h30m
+FRAME 1001 4.6s left 1159 eta 1h30m
+FRAME 1002 4.5s left 1158 eta 1h30m
+FRAME 1003 4.5s left 1157 eta 1h30m
+FRAME 1004 4.4s left 1156 eta 1h29m
+FRAME 1005 4.4s left 1155 eta 1h29m
+FRAME 1006 4.4s left 1154 eta 1h28m
+FRAME 1007 4.4s left 1153 eta 1h28m
+FRAME 1008 4.5s left 1152 eta 1h27m
+FRAME 1009 4.0s left 1151 eta 1h26m
+FRAME 1010 4.1s left 1150 eta 1h26m
+FRAME 1011 4.0s left 1149 eta 1h25m
+FRAME 1012 4.0s left 1148 eta 1h25m
+FRAME 1013 4.0s left 1147 eta 1h24m
+FRAME 1014 4.0s left 1146 eta 1h24m
+FRAME 1015 4.0s left 1145 eta 1h23m
+FRAME 1016 4.0s left 1144 eta 1h22m
+FRAME 1017 4.1s left 1143 eta 1h21m
+FRAME 1018 4.0s left 1142 eta 1h21m
+FRAME 1019 4.1s left 1141 eta 1h20m
+FRAME 1020 4.1s left 1140 eta 1h19m
+FRAME 1021 4.1s left 1139 eta 1h19m
+FRAME 1022 4.1s left 1138 eta 1h18m
+FRAME 1023 4.1s left 1137 eta 1h18m
+FRAME 1024 4.2s left 1136 eta 1h18m
+FRAME 1025 4.2s left 1135 eta 1h17m
+FRAME 1026 4.4s left 1134 eta 1h17m
+FRAME 1027 4.5s left 1133 eta 1h17m
+FRAME 1028 4.3s left 1132 eta 1h17m
+FRAME 1029 4.3s left 1131 eta 1h17m
+FRAME 1030 4.2s left 1130 eta 1h17m
+FRAME 1031 4.1s left 1129 eta 1h17m
+FRAME 1032 4.3s left 1128 eta 1h18m
+FRAME 1033 4.1s left 1127 eta 1h18m
+FRAME 1034 4.2s left 1126 eta 1h18m
+FRAME 1035 4.2s left 1125 eta 1h18m
+FRAME 1036 4.2s left 1124 eta 1h18m
+FRAME 1037 4.1s left 1123 eta 1h18m
+FRAME 1038 4.1s left 1122 eta 1h18m
+FRAME 1039 4.1s left 1121 eta 1h18m
+FRAME 1040 4.1s left 1120 eta 1h18m
+FRAME 1041 4.1s left 1119 eta 1h18m
+FRAME 1042 4.1s left 1118 eta 1h18m
+FRAME 1043 4.2s left 1117 eta 1h18m
+FRAME 1044 4.2s left 1116 eta 1h18m
+FRAME 1045 4.1s left 1115 eta 1h17m
+FRAME 1046 4.1s left 1114 eta 1h17m
+FRAME 1047 4.2s left 1113 eta 1h17m
+FRAME 1048 4.2s left 1112 eta 1h17m
+FRAME 1049 4.2s left 1111 eta 1h16m
+FRAME 1050 4.2s left 1110 eta 1h16m
+FRAME 1051 4.2s left 1109 eta 1h16m
+FRAME 1052 4.2s left 1108 eta 1h16m
+FRAME 1053 4.2s left 1107 eta 1h16m
+FRAME 1054 4.2s left 1106 eta 1h16m
+FRAME 1055 4.1s left 1105 eta 1h16m
+FRAME 1056 4.2s left 1104 eta 1h16m
+FRAME 1057 4.5s left 1103 eta 1h16m
+FRAME 1058 4.5s left 1102 eta 1h17m
+FRAME 1059 4.4s left 1101 eta 1h17m
+FRAME 1060 4.4s left 1100 eta 1h17m
+FRAME 1061 4.5s left 1099 eta 1h17m
+FRAME 1062 4.5s left 1098 eta 1h18m
+FRAME 1063 4.4s left 1097 eta 1h18m
+FRAME 1064 4.4s left 1096 eta 1h18m
+FRAME 1065 4.4s left 1095 eta 1h18m
+FRAME 1066 4.4s left 1094 eta 1h18m
+FRAME 1067 4.4s left 1093 eta 1h18m
+FRAME 1068 4.4s left 1092 eta 1h18m
+FRAME 1069 4.4s left 1091 eta 1h19m
+FRAME 1070 4.4s left 1090 eta 1h19m
+FRAME 1071 4.4s left 1089 eta 1h19m
+FRAME 1072 4.4s left 1088 eta 1h19m
+FRAME 1073 4.4s left 1087 eta 1h19m
+FRAME 1074 4.4s left 1086 eta 1h19m
+FRAME 1075 4.4s left 1085 eta 1h19m
+FRAME 1076 4.4s left 1084 eta 1h19m
+FRAME 1077 4.4s left 1083 eta 1h19m
+FRAME 1078 4.4s left 1082 eta 1h19m
+FRAME 1079 4.3s left 1081 eta 1h19m
+FRAME 1080 4.3s left 1080 eta 1h19m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [08:24:56.034, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:24:56.035, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 1081-1200 (1080 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [08:25:00.751, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [08:25:00.753, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [08:25:00.757, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step 5fb0284e-23f7-451a-ac6c-660044d8c297
+  â„¹ï¸?  blendkit: Created new search history step [08:25:00.777, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:25:00.777, download.py:431]
+  00:03.579  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:25:00.955, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1081-1200 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 1081 5.9s left 1079 eta 1h20m
+FRAME 1082 4.3s left 1078 eta 1h20m
+FRAME 1083 4.3s left 1077 eta 1h19m
+FRAME 1084 4.3s left 1076 eta 1h19m
+FRAME 1085 4.3s left 1075 eta 1h19m
+FRAME 1086 4.4s left 1074 eta 1h19m
+FRAME 1087 4.5s left 1073 eta 1h19m
+FRAME 1088 4.3s left 1072 eta 1h19m
+FRAME 1089 4.3s left 1071 eta 1h19m
+FRAME 1090 4.3s left 1070 eta 1h19m
+FRAME 1091 4.3s left 1069 eta 1h18m
+FRAME 1092 4.3s left 1068 eta 1h18m
+FRAME 1093 4.3s left 1067 eta 1h18m
+FRAME 1094 4.3s left 1066 eta 1h18m
+FRAME 1095 4.3s left 1065 eta 1h18m
+FRAME 1096 4.3s left 1064 eta 1h18m
+FRAME 1097 4.3s left 1063 eta 1h17m
+FRAME 1098 4.3s left 1062 eta 1h17m
+FRAME 1099 4.2s left 1061 eta 1h17m
+FRAME 1100 4.3s left 1060 eta 1h17m
+FRAME 1101 4.3s left 1059 eta 1h16m
+FRAME 1102 4.2s left 1058 eta 1h15m
+FRAME 1103 4.8s left 1057 eta 1h16m
+FRAME 1104 4.8s left 1056 eta 1h16m
+FRAME 1105 4.8s left 1055 eta 1h17m
+FRAME 1106 4.8s left 1054 eta 1h17m
+FRAME 1107 4.8s left 1053 eta 1h17m
+FRAME 1108 4.8s left 1052 eta 1h17m
+FRAME 1109 4.8s left 1051 eta 1h18m
+FRAME 1110 4.8s left 1050 eta 1h18m
+FRAME 1111 4.8s left 1049 eta 1h18m
+FRAME 1112 4.8s left 1048 eta 1h19m
+FRAME 1113 4.8s left 1047 eta 1h19m
+FRAME 1114 4.8s left 1046 eta 1h20m
+FRAME 1115 4.8s left 1045 eta 1h20m
+FRAME 1116 4.8s left 1044 eta 1h20m
+FRAME 1117 4.8s left 1043 eta 1h21m
+FRAME 1118 4.8s left 1042 eta 1h21m
+FRAME 1119 4.9s left 1041 eta 1h21m
+FRAME 1120 4.9s left 1040 eta 1h22m
+FRAME 1121 4.9s left 1039 eta 1h22m
+FRAME 1122 5.0s left 1038 eta 1h23m
+FRAME 1123 4.9s left 1037 eta 1h23m
+FRAME 1124 4.9s left 1036 eta 1h23m
+FRAME 1125 5.0s left 1035 eta 1h23m
+FRAME 1126 5.0s left 1034 eta 1h23m
+FRAME 1127 5.0s left 1033 eta 1h23m
+FRAME 1128 5.0s left 1032 eta 1h23m
+FRAME 1129 5.3s left 1031 eta 1h24m
+FRAME 1130 5.1s left 1030 eta 1h24m
+FRAME 1131 5.1s left 1029 eta 1h24m
+FRAME 1132 5.1s left 1028 eta 1h24m
+FRAME 1133 4.1s left 1027 eta 1h24m
+FRAME 1134 4.1s left 1026 eta 1h23m
+FRAME 1135 4.1s left 1025 eta 1h22m
+FRAME 1136 4.1s left 1024 eta 1h22m
+FRAME 1137 4.1s left 1023 eta 1h21m
+FRAME 1138 4.1s left 1022 eta 1h20m
+FRAME 1139 4.1s left 1021 eta 1h19m
+FRAME 1140 4.1s left 1020 eta 1h19m
+FRAME 1141 4.0s left 1019 eta 1h18m
+FRAME 1142 4.0s left 1018 eta 1h17m
+FRAME 1143 4.3s left 1017 eta 1h16m
+FRAME 1144 4.3s left 1016 eta 1h16m
+FRAME 1145 4.0s left 1015 eta 1h15m
+FRAME 1146 3.9s left 1014 eta 1h14m
+FRAME 1147 3.9s left 1013 eta 1h13m
+FRAME 1148 3.9s left 1012 eta 1h12m
+FRAME 1149 3.8s left 1011 eta 1h10m
+FRAME 1150 3.8s left 1010 eta 1h09m
+FRAME 1151 3.8s left 1009 eta 1h08m
+FRAME 1152 3.8s left 1008 eta 1h07m
+FRAME 1153 4.2s left 1007 eta 1h07m
+FRAME 1154 4.2s left 1006 eta 1h07m
+FRAME 1155 4.2s left 1005 eta 1h07m
+FRAME 1156 4.2s left 1004 eta 1h07m
+FRAME 1157 4.2s left 1003 eta 1h07m
+FRAME 1158 4.1s left 1002 eta 1h07m
+FRAME 1159 4.2s left 1001 eta 1h07m
+FRAME 1160 4.2s left 1000 eta 1h07m
+FRAME 1161 4.1s left 999 eta 1h07m
+FRAME 1162 4.1s left 998 eta 1h07m
+FRAME 1163 4.2s left 997 eta 1h07m
+FRAME 1164 4.2s left 996 eta 1h07m
+FRAME 1165 4.2s left 995 eta 1h07m
+FRAME 1166 4.2s left 994 eta 1h07m
+FRAME 1167 4.3s left 993 eta 1h07m
+FRAME 1168 4.2s left 992 eta 1h07m
+FRAME 1169 4.3s left 991 eta 1h08m
+FRAME 1170 4.3s left 990 eta 1h08m
+FRAME 1171 4.3s left 989 eta 1h08m
+FRAME 1172 4.2s left 988 eta 1h09m
+FRAME 1173 4.3s left 987 eta 1h09m
+FRAME 1174 4.2s left 986 eta 1h09m
+FRAME 1175 4.2s left 985 eta 1h09m
+FRAME 1176 4.2s left 984 eta 1h09m
+FRAME 1177 4.2s left 983 eta 1h08m
+FRAME 1178 4.2s left 982 eta 1h08m
+FRAME 1179 4.2s left 981 eta 1h08m
+FRAME 1180 4.2s left 980 eta 1h08m
+FRAME 1181 4.2s left 979 eta 1h08m
+FRAME 1182 4.2s left 978 eta 1h08m
+FRAME 1183 4.1s left 977 eta 1h08m
+FRAME 1184 4.2s left 976 eta 1h08m
+FRAME 1185 4.2s left 975 eta 1h08m
+FRAME 1186 4.2s left 974 eta 1h08m
+FRAME 1187 4.2s left 973 eta 1h08m
+FRAME 1188 4.2s left 972 eta 1h08m
+FRAME 1189 4.2s left 971 eta 1h08m
+FRAME 1190 4.2s left 970 eta 1h07m
+FRAME 1191 4.1s left 969 eta 1h07m
+FRAME 1192 4.2s left 968 eta 1h07m
+FRAME 1193 4.1s left 967 eta 1h07m
+FRAME 1194 4.1s left 966 eta 1h07m
+FRAME 1195 4.1s left 965 eta 1h07m
+FRAME 1196 4.2s left 964 eta 1h07m
+FRAME 1197 4.1s left 963 eta 1h06m
+FRAME 1198 4.1s left 962 eta 1h06m
+FRAME 1199 4.1s left 961 eta 1h06m
+FRAME 1200 4.1s left 960 eta 1h06m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [08:33:45.168, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:33:45.168, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 1201-1320 (960 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [08:33:49.785, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [08:33:49.787, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [08:33:49.791, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step c83ed1be-a529-4cc1-8816-0fdb7a93a0c8
+  â„¹ï¸?  blendkit: Created new search history step [08:33:49.808, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:33:49.809, download.py:431]
+  00:03.469  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:33:49.972, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1201-1320 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 1201 6.4s left 959 eta 1h08m
+FRAME 1202 4.7s left 958 eta 1h08m
+FRAME 1203 4.7s left 957 eta 1h08m
+FRAME 1204 4.7s left 956 eta 1h09m
+FRAME 1205 4.7s left 955 eta 1h09m
+FRAME 1206 4.7s left 954 eta 1h09m
+FRAME 1207 4.7s left 953 eta 1h10m
+FRAME 1208 4.7s left 952 eta 1h10m
+FRAME 1209 4.7s left 951 eta 1h10m
+FRAME 1210 4.7s left 950 eta 1h11m
+FRAME 1211 4.7s left 949 eta 1h11m
+FRAME 1212 4.7s left 948 eta 1h11m
+FRAME 1213 4.7s left 947 eta 1h12m
+FRAME 1214 4.7s left 946 eta 1h12m
+FRAME 1215 4.7s left 945 eta 1h13m
+FRAME 1216 4.8s left 944 eta 1h13m
+FRAME 1217 4.7s left 943 eta 1h13m
+FRAME 1218 4.7s left 942 eta 1h14m
+FRAME 1219 4.7s left 941 eta 1h14m
+FRAME 1220 4.7s left 940 eta 1h15m
+FRAME 1221 4.7s left 939 eta 1h13m
+FRAME 1222 4.7s left 938 eta 1h13m
+FRAME 1223 4.8s left 937 eta 1h13m
+FRAME 1224 4.6s left 936 eta 1h13m
+FRAME 1225 4.6s left 935 eta 1h13m
+FRAME 1226 4.6s left 934 eta 1h13m
+FRAME 1227 4.7s left 933 eta 1h13m
+FRAME 1228 4.6s left 932 eta 1h12m
+FRAME 1229 4.6s left 931 eta 1h12m
+FRAME 1230 4.6s left 930 eta 1h12m
+FRAME 1231 4.6s left 929 eta 1h12m
+FRAME 1232 4.6s left 928 eta 1h12m
+FRAME 1233 4.5s left 927 eta 1h11m
+FRAME 1234 4.5s left 926 eta 1h11m
+FRAME 1235 4.5s left 925 eta 1h11m
+FRAME 1236 4.4s left 924 eta 1h11m
+FRAME 1237 4.4s left 923 eta 1h10m
+FRAME 1238 4.3s left 922 eta 1h10m
+FRAME 1239 4.3s left 921 eta 1h10m
+FRAME 1240 4.3s left 920 eta 1h09m
+FRAME 1241 4.3s left 919 eta 1h09m
+FRAME 1242 4.3s left 918 eta 1h08m
+FRAME 1243 4.3s left 917 eta 1h08m
+FRAME 1244 4.3s left 916 eta 1h08m
+FRAME 1245 4.2s left 915 eta 1h07m
+FRAME 1246 4.2s left 914 eta 1h07m
+FRAME 1247 4.2s left 913 eta 1h06m
+FRAME 1248 4.2s left 912 eta 1h06m
+FRAME 1249 4.8s left 911 eta 1h06m
+FRAME 1250 4.8s left 910 eta 1h06m
+FRAME 1251 4.8s left 909 eta 1h06m
+FRAME 1252 4.8s left 908 eta 1h06m
+FRAME 1253 4.8s left 907 eta 1h07m
+FRAME 1254 4.7s left 906 eta 1h07m
+FRAME 1255 4.8s left 905 eta 1h07m
+FRAME 1256 4.8s left 904 eta 1h07m
+FRAME 1257 4.7s left 903 eta 1h07m
+FRAME 1258 4.8s left 902 eta 1h07m
+FRAME 1259 4.8s left 901 eta 1h08m
+FRAME 1260 4.8s left 900 eta 1h08m
+FRAME 1261 4.8s left 899 eta 1h08m
+FRAME 1262 4.8s left 898 eta 1h09m
+FRAME 1263 4.7s left 897 eta 1h09m
+FRAME 1264 4.7s left 896 eta 1h09m
+FRAME 1265 4.8s left 895 eta 1h09m
+FRAME 1266 4.7s left 894 eta 1h10m
+FRAME 1267 4.7s left 893 eta 1h10m
+FRAME 1268 4.7s left 892 eta 1h10m
+FRAME 1269 4.7s left 891 eta 1h10m
+FRAME 1270 4.7s left 890 eta 1h10m
+FRAME 1271 4.6s left 889 eta 1h10m
+FRAME 1272 4.5s left 888 eta 1h10m
+FRAME 1273 4.6s left 887 eta 1h09m
+FRAME 1274 4.5s left 886 eta 1h09m
+FRAME 1275 4.5s left 885 eta 1h09m
+FRAME 1276 4.4s left 884 eta 1h08m
+FRAME 1277 4.4s left 883 eta 1h08m
+FRAME 1278 4.5s left 882 eta 1h08m
+FRAME 1279 4.4s left 881 eta 1h07m
+FRAME 1280 4.4s left 880 eta 1h07m
+FRAME 1281 4.4s left 879 eta 1h07m
+FRAME 1282 4.4s left 878 eta 1h06m
+FRAME 1283 4.4s left 877 eta 1h06m
+FRAME 1284 4.4s left 876 eta 1h06m
+FRAME 1285 4.4s left 875 eta 1h05m
+FRAME 1286 4.4s left 874 eta 1h05m
+FRAME 1287 4.4s left 873 eta 1h05m
+FRAME 1288 3.8s left 872 eta 1h04m
+FRAME 1289 3.7s left 871 eta 1h03m
+FRAME 1290 3.7s left 870 eta 1h02m
+FRAME 1291 3.7s left 869 eta 1h02m
+FRAME 1292 3.7s left 868 eta 1h01m
+FRAME 1293 3.7s left 867 eta 1h00m
+FRAME 1294 3.7s left 866 eta 1h00m
+FRAME 1295 3.7s left 865 eta 0h59m
+FRAME 1296 3.7s left 864 eta 0h58m
+FRAME 1297 3.8s left 863 eta 0h58m
+FRAME 1298 3.8s left 862 eta 0h57m
+FRAME 1299 3.8s left 861 eta 0h57m
+FRAME 1300 3.8s left 860 eta 0h56m
+FRAME 1301 3.8s left 859 eta 0h56m
+FRAME 1302 3.8s left 858 eta 0h55m
+FRAME 1303 3.9s left 857 eta 0h55m
+FRAME 1304 3.8s left 856 eta 0h54m
+FRAME 1305 3.8s left 855 eta 0h54m
+FRAME 1306 3.9s left 854 eta 0h54m
+FRAME 1307 3.9s left 853 eta 0h53m
+FRAME 1308 3.9s left 852 eta 0h53m
+FRAME 1309 3.8s left 851 eta 0h53m
+FRAME 1310 3.8s left 850 eta 0h53m
+FRAME 1311 3.8s left 849 eta 0h53m
+FRAME 1312 3.8s left 848 eta 0h53m
+FRAME 1313 3.8s left 847 eta 0h53m
+FRAME 1314 3.9s left 846 eta 0h53m
+FRAME 1315 3.9s left 845 eta 0h53m
+FRAME 1316 3.9s left 844 eta 0h53m
+FRAME 1317 3.9s left 843 eta 0h53m
+FRAME 1318 4.0s left 842 eta 0h54m
+FRAME 1319 4.0s left 841 eta 0h54m
+FRAME 1320 3.9s left 840 eta 0h54m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [08:42:37.216, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:42:37.217, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 1321-1440 (840 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [08:42:41.918, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [08:42:41.920, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [08:42:41.924, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step 298caad1-7d99-4f34-a827-eff1875bf374
+  â„¹ï¸?  blendkit: Created new search history step [08:42:41.945, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:42:41.945, download.py:431]
+  00:03.546  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:42:42.128, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1321-1440 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 1321 5.6s left 839 eta 0h55m
+FRAME 1322 3.9s left 838 eta 0h55m
+FRAME 1323 3.9s left 837 eta 0h55m
+FRAME 1324 3.9s left 836 eta 0h55m
+FRAME 1325 3.9s left 835 eta 0h55m
+FRAME 1326 3.9s left 834 eta 0h55m
+FRAME 1327 3.9s left 833 eta 0h55m
+FRAME 1328 3.9s left 832 eta 0h55m
+FRAME 1329 3.9s left 831 eta 0h55m
+FRAME 1330 3.9s left 830 eta 0h55m
+FRAME 1331 3.8s left 829 eta 0h54m
+FRAME 1332 3.8s left 828 eta 0h54m
+FRAME 1333 3.8s left 827 eta 0h54m
+FRAME 1334 3.8s left 826 eta 0h54m
+FRAME 1335 3.8s left 825 eta 0h54m
+FRAME 1336 3.8s left 824 eta 0h54m
+FRAME 1337 3.8s left 823 eta 0h54m
+FRAME 1338 3.9s left 822 eta 0h54m
+FRAME 1339 3.9s left 821 eta 0h54m
+FRAME 1340 3.9s left 820 eta 0h53m
+FRAME 1341 3.9s left 819 eta 0h52m
+FRAME 1342 3.9s left 818 eta 0h52m
+FRAME 1343 3.9s left 817 eta 0h52m
+FRAME 1344 3.9s left 816 eta 0h52m
+FRAME 1345 3.7s left 815 eta 0h52m
+FRAME 1346 3.8s left 814 eta 0h52m
+FRAME 1347 3.7s left 813 eta 0h52m
+FRAME 1348 3.8s left 812 eta 0h51m
+FRAME 1349 3.8s left 811 eta 0h51m
+FRAME 1350 3.8s left 810 eta 0h51m
+FRAME 1351 3.7s left 809 eta 0h51m
+FRAME 1352 3.7s left 808 eta 0h51m
+FRAME 1353 3.6s left 807 eta 0h51m
+FRAME 1354 3.6s left 806 eta 0h50m
+FRAME 1355 3.5s left 805 eta 0h50m
+FRAME 1356 3.5s left 804 eta 0h50m
+FRAME 1357 3.4s left 803 eta 0h50m
+FRAME 1358 3.4s left 802 eta 0h49m
+FRAME 1359 3.4s left 801 eta 0h49m
+FRAME 1360 3.5s left 800 eta 0h49m
+FRAME 1361 3.5s left 799 eta 0h48m
+FRAME 1362 3.5s left 798 eta 0h48m
+FRAME 1363 3.5s left 797 eta 0h48m
+FRAME 1364 3.5s left 796 eta 0h47m
+FRAME 1365 3.5s left 795 eta 0h47m
+FRAME 1366 3.5s left 794 eta 0h47m
+FRAME 1367 3.5s left 793 eta 0h47m
+FRAME 1368 3.5s left 792 eta 0h46m
+FRAME 1369 3.5s left 791 eta 0h46m
+FRAME 1370 3.5s left 790 eta 0h46m
+FRAME 1371 3.5s left 789 eta 0h46m
+FRAME 1372 3.5s left 788 eta 0h45m
+FRAME 1373 3.5s left 787 eta 0h45m
+FRAME 1374 3.5s left 786 eta 0h45m
+FRAME 1375 3.5s left 785 eta 0h45m
+FRAME 1376 3.5s left 784 eta 0h45m
+FRAME 1377 3.5s left 783 eta 0h45m
+FRAME 1378 3.5s left 782 eta 0h45m
+FRAME 1379 3.5s left 781 eta 0h45m
+FRAME 1380 3.7s left 780 eta 0h45m
+FRAME 1381 4.1s left 779 eta 0h45m
+FRAME 1382 4.2s left 778 eta 0h46m
+FRAME 1383 4.1s left 777 eta 0h46m
+FRAME 1384 4.1s left 776 eta 0h47m
+FRAME 1385 4.1s left 775 eta 0h47m
+FRAME 1386 4.1s left 774 eta 0h47m
+FRAME 1387 4.1s left 773 eta 0h47m
+FRAME 1388 4.0s left 772 eta 0h48m
+FRAME 1389 4.1s left 771 eta 0h48m
+FRAME 1390 4.1s left 770 eta 0h48m
+FRAME 1391 4.1s left 769 eta 0h49m
+FRAME 1392 4.2s left 768 eta 0h49m
+FRAME 1393 4.1s left 767 eta 0h49m
+FRAME 1394 4.1s left 766 eta 0h50m
+FRAME 1395 4.1s left 765 eta 0h50m
+FRAME 1396 4.1s left 764 eta 0h50m
+FRAME 1397 4.1s left 763 eta 0h51m
+FRAME 1398 4.1s left 762 eta 0h51m
+FRAME 1399 4.2s left 761 eta 0h51m
+FRAME 1400 4.1s left 760 eta 0h52m
+FRAME 1401 4.2s left 759 eta 0h52m
+FRAME 1402 4.1s left 758 eta 0h51m
+FRAME 1403 4.0s left 757 eta 0h51m
+FRAME 1404 4.1s left 756 eta 0h51m
+FRAME 1405 4.0s left 755 eta 0h51m
+FRAME 1406 4.1s left 754 eta 0h51m
+FRAME 1407 4.1s left 753 eta 0h51m
+FRAME 1408 4.0s left 752 eta 0h51m
+FRAME 1409 4.0s left 751 eta 0h51m
+FRAME 1410 4.1s left 750 eta 0h51m
+FRAME 1411 4.2s left 749 eta 0h51m
+FRAME 1412 4.0s left 748 eta 0h50m
+FRAME 1413 4.0s left 747 eta 0h50m
+FRAME 1414 4.0s left 746 eta 0h50m
+FRAME 1415 4.2s left 745 eta 0h50m
+FRAME 1416 4.2s left 744 eta 0h50m
+FRAME 1417 4.0s left 743 eta 0h50m
+FRAME 1418 4.0s left 742 eta 0h50m
+FRAME 1419 4.2s left 741 eta 0h50m
+FRAME 1420 4.2s left 740 eta 0h50m
+FRAME 1421 4.1s left 739 eta 0h50m
+FRAME 1422 4.0s left 738 eta 0h50m
+FRAME 1423 4.2s left 737 eta 0h50m
+FRAME 1424 4.2s left 736 eta 0h50m
+FRAME 1425 4.2s left 735 eta 0h50m
+FRAME 1426 4.1s left 734 eta 0h50m
+FRAME 1427 4.1s left 733 eta 0h50m
+FRAME 1428 4.2s left 732 eta 0h50m
+FRAME 1429 4.3s left 731 eta 0h50m
+FRAME 1430 4.0s left 730 eta 0h50m
+FRAME 1431 4.0s left 729 eta 0h49m
+FRAME 1432 4.3s left 728 eta 0h50m
+FRAME 1433 4.1s left 727 eta 0h50m
+FRAME 1434 4.3s left 726 eta 0h50m
+FRAME 1435 4.2s left 725 eta 0h50m
+FRAME 1436 4.0s left 724 eta 0h49m
+FRAME 1437 4.0s left 723 eta 0h49m
+FRAME 1438 4.2s left 722 eta 0h49m
+FRAME 1439 4.4s left 721 eta 0h49m
+FRAME 1440 4.4s left 720 eta 0h49m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [08:50:31.790, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:50:31.791, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 1441-1560 (720 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [08:50:36.400, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [08:50:36.402, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [08:50:36.405, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step 76a6bd61-c2e7-4023-af3a-b1b94a828fe0
+  â„¹ï¸?  blendkit: Created new search history step [08:50:36.424, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:50:36.425, download.py:431]
+  00:03.500  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [08:50:36.588, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1441-1560 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 1441 6.4s left 719 eta 0h51m
+FRAME 1442 4.7s left 718 eta 0h51m
+FRAME 1443 4.7s left 717 eta 0h51m
+FRAME 1444 4.7s left 716 eta 0h52m
+FRAME 1445 4.7s left 715 eta 0h52m
+FRAME 1446 4.7s left 714 eta 0h52m
+FRAME 1447 4.7s left 713 eta 0h52m
+FRAME 1448 4.7s left 712 eta 0h53m
+FRAME 1449 4.7s left 711 eta 0h53m
+FRAME 1450 4.7s left 710 eta 0h53m
+FRAME 1451 4.7s left 709 eta 0h53m
+FRAME 1452 4.7s left 708 eta 0h54m
+FRAME 1453 4.7s left 707 eta 0h54m
+FRAME 1454 4.7s left 706 eta 0h54m
+FRAME 1455 4.7s left 705 eta 0h54m
+FRAME 1456 4.7s left 704 eta 0h55m
+FRAME 1457 4.7s left 703 eta 0h55m
+FRAME 1458 4.7s left 702 eta 0h55m
+FRAME 1459 4.7s left 701 eta 0h55m
+FRAME 1460 4.7s left 700 eta 0h55m
+FRAME 1461 4.7s left 699 eta 0h54m
+FRAME 1462 4.7s left 698 eta 0h54m
+FRAME 1463 4.7s left 697 eta 0h54m
+FRAME 1464 4.7s left 696 eta 0h54m
+FRAME 1465 4.7s left 695 eta 0h54m
+FRAME 1466 4.7s left 694 eta 0h54m
+FRAME 1467 4.9s left 693 eta 0h54m
+FRAME 1468 4.8s left 692 eta 0h54m
+FRAME 1469 4.7s left 691 eta 0h54m
+FRAME 1470 4.7s left 690 eta 0h54m
+FRAME 1471 4.7s left 689 eta 0h54m
+FRAME 1472 4.7s left 688 eta 0h54m
+FRAME 1473 4.7s left 687 eta 0h53m
+FRAME 1474 4.6s left 686 eta 0h53m
+FRAME 1475 4.7s left 685 eta 0h53m
+FRAME 1476 4.7s left 684 eta 0h53m
+FRAME 1477 4.8s left 683 eta 0h53m
+FRAME 1478 4.8s left 682 eta 0h53m
+FRAME 1479 4.8s left 681 eta 0h53m
+FRAME 1480 4.8s left 680 eta 0h53m
+FRAME 1481 4.7s left 679 eta 0h53m
+FRAME 1482 4.6s left 678 eta 0h53m
+FRAME 1483 4.6s left 677 eta 0h53m
+FRAME 1484 4.5s left 676 eta 0h53m
+FRAME 1485 4.5s left 675 eta 0h52m
+FRAME 1486 4.5s left 674 eta 0h52m
+FRAME 1487 4.5s left 673 eta 0h52m
+FRAME 1488 4.5s left 672 eta 0h52m
+FRAME 1489 4.4s left 671 eta 0h51m
+FRAME 1490 4.5s left 670 eta 0h51m
+FRAME 1491 4.5s left 669 eta 0h51m
+FRAME 1492 4.5s left 668 eta 0h51m
+FRAME 1493 4.5s left 667 eta 0h51m
+FRAME 1494 4.5s left 666 eta 0h51m
+FRAME 1495 4.7s left 665 eta 0h50m
+FRAME 1496 4.7s left 664 eta 0h50m
+FRAME 1497 4.8s left 663 eta 0h50m
+FRAME 1498 4.7s left 662 eta 0h50m
+FRAME 1499 4.8s left 661 eta 0h50m
+FRAME 1500 4.8s left 660 eta 0h50m
+FRAME 1501 4.8s left 659 eta 0h50m
+FRAME 1502 4.8s left 658 eta 0h50m
+FRAME 1503 4.7s left 657 eta 0h50m
+FRAME 1504 4.7s left 656 eta 0h50m
+FRAME 1505 4.7s left 655 eta 0h50m
+FRAME 1506 4.7s left 654 eta 0h50m
+FRAME 1507 4.7s left 653 eta 0h50m
+FRAME 1508 4.7s left 652 eta 0h50m
+FRAME 1509 4.8s left 651 eta 0h50m
+FRAME 1510 4.9s left 650 eta 0h50m
+FRAME 1511 4.9s left 649 eta 0h51m
+FRAME 1512 4.9s left 648 eta 0h51m
+FRAME 1513 4.9s left 647 eta 0h51m
+FRAME 1514 5.0s left 646 eta 0h51m
+FRAME 1515 5.0s left 645 eta 0h51m
+FRAME 1516 5.0s left 644 eta 0h51m
+FRAME 1517 5.1s left 643 eta 0h51m
+FRAME 1518 5.1s left 642 eta 0h51m
+FRAME 1519 5.1s left 641 eta 0h51m
+FRAME 1520 5.1s left 640 eta 0h52m
+FRAME 1521 5.1s left 639 eta 0h52m
+FRAME 1522 5.1s left 638 eta 0h52m
+FRAME 1523 5.1s left 637 eta 0h52m
+FRAME 1524 5.1s left 636 eta 0h52m
+FRAME 1525 5.1s left 635 eta 0h52m
+FRAME 1526 5.1s left 634 eta 0h52m
+FRAME 1527 5.1s left 633 eta 0h52m
+FRAME 1528 5.1s left 632 eta 0h52m
+FRAME 1529 5.1s left 631 eta 0h53m
+FRAME 1530 5.1s left 630 eta 0h53m
+FRAME 1531 5.1s left 629 eta 0h53m
+FRAME 1532 5.1s left 628 eta 0h53m
+FRAME 1533 5.1s left 627 eta 0h53m
+FRAME 1534 5.1s left 626 eta 0h53m
+FRAME 1535 5.1s left 625 eta 0h53m
+FRAME 1536 5.1s left 624 eta 0h53m
+FRAME 1537 5.0s left 623 eta 0h52m
+FRAME 1538 5.0s left 622 eta 0h52m
+FRAME 1539 5.0s left 621 eta 0h52m
+FRAME 1540 5.0s left 620 eta 0h52m
+FRAME 1541 5.0s left 619 eta 0h52m
+FRAME 1542 5.0s left 618 eta 0h52m
+FRAME 1543 5.0s left 617 eta 0h52m
+FRAME 1544 5.1s left 616 eta 0h52m
+FRAME 1545 4.9s left 615 eta 0h51m
+FRAME 1546 4.9s left 614 eta 0h51m
+FRAME 1547 4.9s left 613 eta 0h51m
+FRAME 1548 5.0s left 612 eta 0h51m
+FRAME 1549 4.9s left 611 eta 0h51m
+FRAME 1550 4.9s left 610 eta 0h50m
+FRAME 1551 4.9s left 609 eta 0h50m
+FRAME 1552 4.8s left 608 eta 0h50m
+FRAME 1553 4.8s left 607 eta 0h50m
+FRAME 1554 4.8s left 606 eta 0h50m
+FRAME 1555 4.8s left 605 eta 0h49m
+FRAME 1556 4.8s left 604 eta 0h49m
+FRAME 1557 4.8s left 603 eta 0h49m
+FRAME 1558 4.8s left 602 eta 0h49m
+FRAME 1559 4.8s left 601 eta 0h49m
+FRAME 1560 4.9s left 600 eta 0h48m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [09:00:15.831, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:00:15.831, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 1561-1680 (600 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [09:00:20.503, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [09:00:20.505, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [09:00:20.508, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step 40f80735-7e41-4113-bf9b-79fddf131b58
+  â„¹ï¸?  blendkit: Created new search history step [09:00:20.526, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:00:20.527, download.py:431]
+  00:03.547  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:00:20.690, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1561-1680 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 1561 4.7s left 599 eta 0h48m
+FRAME 1562 3.0s left 598 eta 0h47m
+FRAME 1563 3.0s left 597 eta 0h46m
+FRAME 1564 2.9s left 596 eta 0h45m
+FRAME 1565 3.1s left 595 eta 0h44m
+FRAME 1566 3.0s left 594 eta 0h43m
+FRAME 1567 2.9s left 593 eta 0h42m
+FRAME 1568 3.0s left 592 eta 0h41m
+FRAME 1569 3.0s left 591 eta 0h40m
+FRAME 1570 3.0s left 590 eta 0h39m
+FRAME 1571 3.0s left 589 eta 0h38m
+FRAME 1572 3.0s left 588 eta 0h37m
+FRAME 1573 3.1s left 587 eta 0h36m
+FRAME 1574 3.0s left 586 eta 0h35m
+FRAME 1575 3.0s left 585 eta 0h34m
+FRAME 1576 3.0s left 584 eta 0h33m
+FRAME 1577 3.0s left 583 eta 0h32m
+FRAME 1578 3.0s left 582 eta 0h31m
+FRAME 1579 3.0s left 581 eta 0h30m
+FRAME 1580 3.0s left 580 eta 0h29m
+FRAME 1581 3.0s left 579 eta 0h28m
+FRAME 1582 3.0s left 578 eta 0h28m
+FRAME 1583 3.1s left 577 eta 0h28m
+FRAME 1584 3.1s left 576 eta 0h28m
+FRAME 1585 3.0s left 575 eta 0h28m
+FRAME 1586 3.1s left 574 eta 0h28m
+FRAME 1587 3.0s left 573 eta 0h28m
+FRAME 1588 3.0s left 572 eta 0h28m
+FRAME 1589 3.0s left 571 eta 0h28m
+FRAME 1590 3.0s left 570 eta 0h28m
+FRAME 1591 3.0s left 569 eta 0h28m
+FRAME 1592 3.0s left 568 eta 0h28m
+FRAME 1593 3.0s left 567 eta 0h28m
+FRAME 1594 3.0s left 566 eta 0h28m
+FRAME 1595 3.0s left 565 eta 0h28m
+FRAME 1596 3.1s left 564 eta 0h28m
+FRAME 1597 3.1s left 563 eta 0h28m
+FRAME 1598 3.0s left 562 eta 0h28m
+FRAME 1599 3.0s left 561 eta 0h28m
+FRAME 1600 3.0s left 560 eta 0h28m
+FRAME 1601 3.2s left 559 eta 0h28m
+FRAME 1602 3.0s left 558 eta 0h28m
+FRAME 1603 3.1s left 557 eta 0h28m
+FRAME 1604 3.1s left 556 eta 0h28m
+FRAME 1605 3.1s left 555 eta 0h28m
+FRAME 1606 3.0s left 554 eta 0h28m
+FRAME 1607 3.1s left 553 eta 0h28m
+FRAME 1608 3.1s left 552 eta 0h28m
+FRAME 1609 3.0s left 551 eta 0h27m
+FRAME 1610 3.1s left 550 eta 0h27m
+FRAME 1611 3.0s left 549 eta 0h27m
+FRAME 1612 3.1s left 548 eta 0h27m
+FRAME 1613 3.1s left 547 eta 0h27m
+FRAME 1614 3.1s left 546 eta 0h27m
+FRAME 1615 3.1s left 545 eta 0h27m
+FRAME 1616 3.1s left 544 eta 0h27m
+FRAME 1617 3.1s left 543 eta 0h27m
+FRAME 1618 3.1s left 542 eta 0h27m
+FRAME 1619 3.1s left 541 eta 0h27m
+FRAME 1620 3.1s left 540 eta 0h27m
+FRAME 1621 3.1s left 539 eta 0h27m
+FRAME 1622 3.1s left 538 eta 0h27m
+FRAME 1623 3.1s left 537 eta 0h27m
+FRAME 1624 3.1s left 536 eta 0h27m
+FRAME 1625 3.1s left 535 eta 0h27m
+FRAME 1626 3.1s left 534 eta 0h27m
+FRAME 1627 3.1s left 533 eta 0h27m
+FRAME 1628 3.1s left 532 eta 0h27m
+FRAME 1629 3.1s left 531 eta 0h27m
+FRAME 1630 3.1s left 530 eta 0h27m
+FRAME 1631 3.1s left 529 eta 0h27m
+FRAME 1632 3.1s left 528 eta 0h27m
+FRAME 1633 5.4s left 527 eta 0h28m
+FRAME 1634 5.3s left 526 eta 0h29m
+FRAME 1635 5.3s left 525 eta 0h30m
+FRAME 1636 5.3s left 524 eta 0h30m
+FRAME 1637 5.3s left 523 eta 0h31m
+FRAME 1638 5.2s left 522 eta 0h32m
+FRAME 1639 5.2s left 521 eta 0h33m
+FRAME 1640 5.2s left 520 eta 0h34m
+FRAME 1641 5.2s left 519 eta 0h35m
+FRAME 1642 5.2s left 518 eta 0h36m
+FRAME 1643 5.2s left 517 eta 0h36m
+FRAME 1644 5.2s left 516 eta 0h37m
+FRAME 1645 5.2s left 515 eta 0h38m
+FRAME 1646 5.2s left 514 eta 0h39m
+FRAME 1647 5.2s left 513 eta 0h40m
+FRAME 1648 5.2s left 512 eta 0h41m
+FRAME 1649 5.2s left 511 eta 0h41m
+FRAME 1650 5.2s left 510 eta 0h42m
+FRAME 1651 5.2s left 509 eta 0h43m
+FRAME 1652 5.4s left 508 eta 0h44m
+FRAME 1653 5.3s left 507 eta 0h44m
+FRAME 1654 5.3s left 506 eta 0h44m
+FRAME 1655 5.3s left 505 eta 0h44m
+FRAME 1656 5.3s left 504 eta 0h43m
+FRAME 1657 5.3s left 503 eta 0h43m
+FRAME 1658 5.3s left 502 eta 0h43m
+FRAME 1659 5.4s left 501 eta 0h43m
+FRAME 1660 5.4s left 500 eta 0h43m
+FRAME 1661 5.4s left 499 eta 0h43m
+FRAME 1662 5.4s left 498 eta 0h43m
+FRAME 1663 5.4s left 497 eta 0h43m
+FRAME 1664 5.4s left 496 eta 0h43m
+FRAME 1665 5.4s left 495 eta 0h43m
+FRAME 1666 5.4s left 494 eta 0h43m
+FRAME 1667 5.4s left 493 eta 0h43m
+FRAME 1668 5.4s left 492 eta 0h43m
+FRAME 1669 5.4s left 491 eta 0h43m
+FRAME 1670 5.4s left 490 eta 0h43m
+FRAME 1671 5.4s left 489 eta 0h43m
+FRAME 1672 4.6s left 488 eta 0h43m
+FRAME 1673 4.4s left 487 eta 0h42m
+FRAME 1674 4.4s left 486 eta 0h42m
+FRAME 1675 4.3s left 485 eta 0h41m
+FRAME 1676 4.3s left 484 eta 0h41m
+FRAME 1677 4.3s left 483 eta 0h40m
+FRAME 1678 4.3s left 482 eta 0h40m
+FRAME 1679 4.3s left 481 eta 0h39m
+FRAME 1680 4.3s left 480 eta 0h39m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [09:08:08.071, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:08:08.072, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 1681-1800 (480 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [09:08:12.972, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [09:08:12.974, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [09:08:12.977, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step af837650-a73c-4ae2-a866-ce869e67c8b1
+  â„¹ï¸?  blendkit: Created new search history step [09:08:12.996, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:08:12.996, download.py:431]
+  00:03.734  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:08:13.162, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1681-1800 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 1681 6.0s left 479 eta 0h39m
+FRAME 1682 4.2s left 478 eta 0h39m
+FRAME 1683 4.3s left 477 eta 0h38m
+FRAME 1684 4.2s left 476 eta 0h37m
+FRAME 1685 4.2s left 475 eta 0h37m
+FRAME 1686 4.2s left 474 eta 0h36m
+FRAME 1687 4.2s left 473 eta 0h36m
+FRAME 1688 4.2s left 472 eta 0h35m
+FRAME 1689 4.2s left 471 eta 0h35m
+FRAME 1690 4.2s left 470 eta 0h34m
+FRAME 1691 4.2s left 469 eta 0h34m
+FRAME 1692 4.1s left 468 eta 0h33m
+FRAME 1693 4.1s left 467 eta 0h33m
+FRAME 1694 4.1s left 466 eta 0h33m
+FRAME 1695 4.1s left 465 eta 0h33m
+FRAME 1696 4.2s left 464 eta 0h33m
+FRAME 1697 4.1s left 463 eta 0h33m
+FRAME 1698 4.1s left 462 eta 0h32m
+FRAME 1699 4.1s left 461 eta 0h32m
+FRAME 1700 4.1s left 460 eta 0h32m
+FRAME 1701 4.2s left 459 eta 0h31m
+FRAME 1702 4.1s left 458 eta 0h31m
+FRAME 1703 4.1s left 457 eta 0h31m
+FRAME 1704 4.1s left 456 eta 0h31m
+FRAME 1705 4.4s left 455 eta 0h31m
+FRAME 1706 4.8s left 454 eta 0h31m
+FRAME 1707 4.8s left 453 eta 0h31m
+FRAME 1708 4.8s left 452 eta 0h31m
+FRAME 1709 4.8s left 451 eta 0h32m
+FRAME 1710 4.7s left 450 eta 0h32m
+FRAME 1711 4.7s left 449 eta 0h32m
+FRAME 1712 4.7s left 448 eta 0h32m
+FRAME 1713 4.7s left 447 eta 0h32m
+FRAME 1714 4.6s left 446 eta 0h32m
+FRAME 1715 4.7s left 445 eta 0h32m
+FRAME 1716 4.6s left 444 eta 0h33m
+FRAME 1717 4.7s left 443 eta 0h33m
+FRAME 1718 4.7s left 442 eta 0h33m
+FRAME 1719 4.8s left 441 eta 0h33m
+FRAME 1720 4.7s left 440 eta 0h33m
+FRAME 1721 4.8s left 439 eta 0h33m
+FRAME 1722 4.8s left 438 eta 0h33m
+FRAME 1723 4.8s left 437 eta 0h34m
+FRAME 1724 4.8s left 436 eta 0h34m
+FRAME 1725 4.8s left 435 eta 0h34m
+FRAME 1726 4.7s left 434 eta 0h34m
+FRAME 1727 4.6s left 433 eta 0h34m
+FRAME 1728 4.6s left 432 eta 0h33m
+FRAME 1729 4.6s left 431 eta 0h33m
+FRAME 1730 4.6s left 430 eta 0h33m
+FRAME 1731 4.6s left 429 eta 0h33m
+FRAME 1732 4.6s left 428 eta 0h33m
+FRAME 1733 4.7s left 427 eta 0h33m
+FRAME 1734 4.7s left 426 eta 0h33m
+FRAME 1735 4.7s left 425 eta 0h33m
+FRAME 1736 4.6s left 424 eta 0h33m
+FRAME 1737 4.7s left 423 eta 0h33m
+FRAME 1738 4.6s left 422 eta 0h32m
+FRAME 1739 5.0s left 421 eta 0h32m
+FRAME 1740 4.6s left 420 eta 0h32m
+FRAME 1741 4.5s left 419 eta 0h32m
+FRAME 1742 4.6s left 418 eta 0h32m
+FRAME 1743 4.6s left 417 eta 0h32m
+FRAME 1744 4.6s left 416 eta 0h32m
+FRAME 1745 4.5s left 415 eta 0h32m
+FRAME 1746 4.6s left 414 eta 0h31m
+FRAME 1747 4.6s left 413 eta 0h31m
+FRAME 1748 4.6s left 412 eta 0h31m
+FRAME 1749 4.8s left 411 eta 0h31m
+FRAME 1750 4.6s left 410 eta 0h31m
+FRAME 1751 4.6s left 409 eta 0h31m
+FRAME 1752 4.6s left 408 eta 0h31m
+FRAME 1753 4.6s left 407 eta 0h31m
+FRAME 1754 4.6s left 406 eta 0h31m
+FRAME 1755 4.6s left 405 eta 0h31m
+FRAME 1756 4.6s left 404 eta 0h31m
+FRAME 1757 4.6s left 403 eta 0h31m
+FRAME 1758 4.6s left 402 eta 0h30m
+FRAME 1759 4.8s left 401 eta 0h30m
+FRAME 1760 4.7s left 400 eta 0h30m
+FRAME 1761 4.7s left 399 eta 0h30m
+FRAME 1762 4.7s left 398 eta 0h30m
+FRAME 1763 4.6s left 397 eta 0h30m
+FRAME 1764 4.7s left 396 eta 0h30m
+FRAME 1765 4.6s left 395 eta 0h30m
+FRAME 1766 4.8s left 394 eta 0h30m
+FRAME 1767 4.7s left 393 eta 0h30m
+FRAME 1768 4.6s left 392 eta 0h30m
+FRAME 1769 4.6s left 391 eta 0h30m
+FRAME 1770 4.6s left 390 eta 0h30m
+FRAME 1771 4.6s left 389 eta 0h30m
+FRAME 1772 4.6s left 388 eta 0h30m
+FRAME 1773 4.6s left 387 eta 0h29m
+FRAME 1774 4.6s left 386 eta 0h29m
+FRAME 1775 4.6s left 385 eta 0h29m
+FRAME 1776 4.6s left 384 eta 0h29m
+FRAME 1777 4.6s left 383 eta 0h29m
+FRAME 1778 4.6s left 382 eta 0h29m
+FRAME 1779 4.6s left 381 eta 0h29m
+FRAME 1780 4.8s left 380 eta 0h29m
+FRAME 1781 4.8s left 379 eta 0h29m
+FRAME 1782 4.7s left 378 eta 0h29m
+FRAME 1783 5.0s left 377 eta 0h29m
+FRAME 1784 4.9s left 376 eta 0h29m
+FRAME 1785 4.5s left 375 eta 0h29m
+FRAME 1786 4.6s left 374 eta 0h29m
+FRAME 1787 4.5s left 373 eta 0h28m
+FRAME 1788 4.6s left 372 eta 0h28m
+FRAME 1789 4.5s left 371 eta 0h28m
+FRAME 1790 4.5s left 370 eta 0h28m
+FRAME 1791 4.5s left 369 eta 0h28m
+FRAME 1792 4.5s left 368 eta 0h28m
+FRAME 1793 4.6s left 367 eta 0h28m
+FRAME 1794 4.5s left 366 eta 0h28m
+FRAME 1795 4.6s left 365 eta 0h28m
+FRAME 1796 4.5s left 364 eta 0h28m
+FRAME 1797 4.5s left 363 eta 0h27m
+FRAME 1798 4.5s left 362 eta 0h27m
+FRAME 1799 4.5s left 361 eta 0h27m
+FRAME 1800 4.5s left 360 eta 0h27m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [09:17:21.041, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:17:21.042, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 1801-1920 (360 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [09:17:32.619, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [09:17:32.629, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [09:17:32.633, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step e39ff4e1-a11d-4c4d-9a64-94e613aaf741
+  â„¹ï¸?  blendkit: Created new search history step [09:17:32.663, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:17:32.664, download.py:431]
+  00:10.203  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:17:32.833, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1801-1920 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 1801 7.2s left 359 eta 0h28m
+FRAME 1802 4.5s left 358 eta 0h28m
+FRAME 1803 4.6s left 357 eta 0h27m
+FRAME 1804 4.5s left 356 eta 0h27m
+FRAME 1805 4.5s left 355 eta 0h27m
+FRAME 1806 4.5s left 354 eta 0h27m
+FRAME 1807 4.5s left 353 eta 0h27m
+FRAME 1808 4.5s left 352 eta 0h27m
+FRAME 1809 4.5s left 351 eta 0h27m
+FRAME 1810 4.5s left 350 eta 0h27m
+FRAME 1811 4.7s left 349 eta 0h27m
+FRAME 1812 4.9s left 348 eta 0h27m
+FRAME 1813 4.7s left 347 eta 0h27m
+FRAME 1814 4.5s left 346 eta 0h27m
+FRAME 1815 4.5s left 345 eta 0h26m
+FRAME 1816 4.5s left 344 eta 0h26m
+FRAME 1817 4.5s left 343 eta 0h26m
+FRAME 1818 4.5s left 342 eta 0h26m
+FRAME 1819 4.5s left 341 eta 0h26m
+FRAME 1820 4.5s left 340 eta 0h26m
+FRAME 1821 4.5s left 339 eta 0h25m
+FRAME 1822 4.5s left 338 eta 0h25m
+FRAME 1823 4.5s left 337 eta 0h25m
+FRAME 1824 4.5s left 336 eta 0h25m
+FRAME 1825 4.5s left 335 eta 0h25m
+FRAME 1826 4.6s left 334 eta 0h25m
+FRAME 1827 4.5s left 333 eta 0h25m
+FRAME 1828 4.5s left 332 eta 0h25m
+FRAME 1829 4.6s left 331 eta 0h25m
+FRAME 1830 4.6s left 330 eta 0h25m
+FRAME 1831 4.6s left 329 eta 0h24m
+FRAME 1832 4.5s left 328 eta 0h24m
+FRAME 1833 4.5s left 327 eta 0h24m
+FRAME 1834 4.6s left 326 eta 0h24m
+FRAME 1835 4.8s left 325 eta 0h24m
+FRAME 1836 4.5s left 324 eta 0h24m
+FRAME 1837 4.4s left 323 eta 0h24m
+FRAME 1838 4.5s left 322 eta 0h24m
+FRAME 1839 4.4s left 321 eta 0h24m
+FRAME 1840 4.5s left 320 eta 0h24m
+FRAME 1841 4.5s left 319 eta 0h24m
+FRAME 1842 4.4s left 318 eta 0h23m
+FRAME 1843 4.5s left 317 eta 0h23m
+FRAME 1844 4.5s left 316 eta 0h23m
+FRAME 1845 4.5s left 315 eta 0h23m
+FRAME 1846 4.4s left 314 eta 0h23m
+FRAME 1847 4.4s left 313 eta 0h23m
+FRAME 1848 4.4s left 312 eta 0h23m
+FRAME 1849 4.4s left 311 eta 0h23m
+FRAME 1850 4.4s left 310 eta 0h23m
+FRAME 1851 4.4s left 309 eta 0h23m
+FRAME 1852 4.4s left 308 eta 0h22m
+FRAME 1853 4.4s left 307 eta 0h22m
+FRAME 1854 4.4s left 306 eta 0h22m
+FRAME 1855 4.4s left 305 eta 0h22m
+FRAME 1856 4.4s left 304 eta 0h22m
+FRAME 1857 4.4s left 303 eta 0h22m
+FRAME 1858 4.4s left 302 eta 0h22m
+FRAME 1859 4.4s left 301 eta 0h22m
+FRAME 1860 4.4s left 300 eta 0h22m
+FRAME 1861 4.4s left 299 eta 0h22m
+FRAME 1862 4.4s left 298 eta 0h21m
+FRAME 1863 4.4s left 297 eta 0h21m
+FRAME 1864 4.4s left 296 eta 0h21m
+FRAME 1865 4.3s left 295 eta 0h21m
+FRAME 1866 4.3s left 294 eta 0h21m
+FRAME 1867 4.4s left 293 eta 0h21m
+FRAME 1868 4.3s left 292 eta 0h21m
+FRAME 1869 4.3s left 291 eta 0h21m
+FRAME 1870 4.3s left 290 eta 0h21m
+FRAME 1871 4.3s left 289 eta 0h21m
+FRAME 1872 4.4s left 288 eta 0h20m
+FRAME 1873 4.3s left 287 eta 0h20m
+FRAME 1874 4.3s left 286 eta 0h20m
+FRAME 1875 4.3s left 285 eta 0h20m
+FRAME 1876 4.3s left 284 eta 0h20m
+FRAME 1877 4.3s left 283 eta 0h20m
+FRAME 1878 4.3s left 282 eta 0h20m
+FRAME 1879 4.3s left 281 eta 0h20m
+FRAME 1880 4.3s left 280 eta 0h20m
+FRAME 1881 4.3s left 279 eta 0h20m
+FRAME 1882 4.3s left 278 eta 0h20m
+FRAME 1883 4.3s left 277 eta 0h19m
+FRAME 1884 4.3s left 276 eta 0h19m
+FRAME 1885 4.3s left 275 eta 0h19m
+FRAME 1886 4.3s left 274 eta 0h19m
+FRAME 1887 4.3s left 273 eta 0h19m
+FRAME 1888 4.3s left 272 eta 0h19m
+FRAME 1889 4.2s left 271 eta 0h19m
+FRAME 1890 4.2s left 270 eta 0h19m
+FRAME 1891 4.3s left 269 eta 0h19m
+FRAME 1892 4.2s left 268 eta 0h19m
+FRAME 1893 4.2s left 267 eta 0h19m
+FRAME 1894 4.1s left 266 eta 0h18m
+FRAME 1895 4.1s left 265 eta 0h18m
+FRAME 1896 4.2s left 264 eta 0h18m
+FRAME 1897 4.2s left 263 eta 0h18m
+FRAME 1898 4.1s left 262 eta 0h18m
+FRAME 1899 4.1s left 261 eta 0h18m
+FRAME 1900 4.1s left 260 eta 0h18m
+FRAME 1901 4.1s left 259 eta 0h18m
+FRAME 1902 4.1s left 258 eta 0h18m
+FRAME 1903 4.0s left 257 eta 0h17m
+FRAME 1904 4.0s left 256 eta 0h17m
+FRAME 1905 4.0s left 255 eta 0h17m
+FRAME 1906 4.0s left 254 eta 0h17m
+FRAME 1907 3.9s left 253 eta 0h17m
+FRAME 1908 3.9s left 252 eta 0h17m
+FRAME 1909 3.9s left 251 eta 0h17m
+FRAME 1910 4.0s left 250 eta 0h16m
+FRAME 1911 4.1s left 249 eta 0h16m
+FRAME 1912 4.0s left 248 eta 0h16m
+FRAME 1913 4.1s left 247 eta 0h16m
+FRAME 1914 4.1s left 246 eta 0h16m
+FRAME 1915 4.1s left 245 eta 0h16m
+FRAME 1916 4.1s left 244 eta 0h16m
+FRAME 1917 4.1s left 243 eta 0h16m
+FRAME 1918 4.1s left 242 eta 0h16m
+FRAME 1919 4.1s left 241 eta 0h16m
+FRAME 1920 4.1s left 240 eta 0h16m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [09:26:17.019, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:26:17.020, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 1921-2040 (240 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [09:26:21.741, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [09:26:21.743, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [09:26:21.746, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step c80f4518-f30d-4b25-8505-a0d23233cc52
+  â„¹ï¸?  blendkit: Created new search history step [09:26:21.765, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:26:21.766, download.py:431]
+  00:03.578  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:26:21.942, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1921-2040 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 1921 5.4s left 239 eta 0h16m
+FRAME 1922 3.6s left 238 eta 0h16m
+FRAME 1923 3.4s left 237 eta 0h15m
+FRAME 1924 3.4s left 236 eta 0h15m
+FRAME 1925 3.4s left 235 eta 0h15m
+FRAME 1926 3.4s left 234 eta 0h15m
+FRAME 1927 3.4s left 233 eta 0h15m
+FRAME 1928 3.4s left 232 eta 0h15m
+FRAME 1929 3.4s left 231 eta 0h14m
+FRAME 1930 3.4s left 230 eta 0h14m
+FRAME 1931 3.4s left 229 eta 0h14m
+FRAME 1932 3.3s left 228 eta 0h14m
+FRAME 1933 3.3s left 227 eta 0h14m
+FRAME 1934 3.2s left 226 eta 0h13m
+FRAME 1935 3.2s left 225 eta 0h13m
+FRAME 1936 3.2s left 224 eta 0h13m
+FRAME 1937 3.2s left 223 eta 0h13m
+FRAME 1938 3.1s left 222 eta 0h13m
+FRAME 1939 3.1s left 221 eta 0h12m
+FRAME 1940 3.0s left 220 eta 0h12m
+FRAME 1941 3.1s left 219 eta 0h12m
+FRAME 1942 3.0s left 218 eta 0h11m
+FRAME 1943 2.9s left 217 eta 0h11m
+FRAME 1944 3.0s left 216 eta 0h11m
+FRAME 1945 3.0s left 215 eta 0h11m
+FRAME 1946 3.0s left 214 eta 0h11m
+FRAME 1947 2.9s left 213 eta 0h11m
+FRAME 1948 3.0s left 212 eta 0h11m
+FRAME 1949 3.3s left 211 eta 0h11m
+FRAME 1950 3.1s left 210 eta 0h10m
+FRAME 1951 3.0s left 209 eta 0h10m
+FRAME 1952 3.1s left 208 eta 0h10m
+FRAME 1953 3.0s left 207 eta 0h10m
+FRAME 1954 3.0s left 206 eta 0h10m
+FRAME 1955 3.0s left 205 eta 0h10m
+FRAME 1956 3.0s left 204 eta 0h10m
+FRAME 1957 2.9s left 203 eta 0h10m
+FRAME 1958 2.9s left 202 eta 0h10m
+FRAME 1959 2.9s left 201 eta 0h10m
+FRAME 1960 2.9s left 200 eta 0h10m
+FRAME 1961 3.0s left 199 eta 0h09m
+FRAME 1962 3.0s left 198 eta 0h09m
+FRAME 1963 2.9s left 197 eta 0h09m
+FRAME 1964 3.0s left 196 eta 0h09m
+FRAME 1965 2.9s left 195 eta 0h09m
+FRAME 1966 3.0s left 194 eta 0h09m
+FRAME 1967 3.0s left 193 eta 0h09m
+FRAME 1968 2.9s left 192 eta 0h09m
+FRAME 1969 3.0s left 191 eta 0h09m
+FRAME 1970 3.0s left 190 eta 0h09m
+FRAME 1971 3.0s left 189 eta 0h09m
+FRAME 1972 3.1s left 188 eta 0h09m
+FRAME 1973 2.9s left 187 eta 0h09m
+FRAME 1974 3.0s left 186 eta 0h09m
+FRAME 1975 2.9s left 185 eta 0h09m
+FRAME 1976 3.0s left 184 eta 0h09m
+FRAME 1977 3.0s left 183 eta 0h09m
+FRAME 1978 2.9s left 182 eta 0h08m
+FRAME 1979 3.0s left 181 eta 0h08m
+FRAME 1980 2.9s left 180 eta 0h08m
+FRAME 1981 2.9s left 179 eta 0h08m
+FRAME 1982 2.9s left 178 eta 0h08m
+FRAME 1983 2.9s left 177 eta 0h08m
+FRAME 1984 2.9s left 176 eta 0h08m
+FRAME 1985 3.0s left 175 eta 0h08m
+FRAME 1986 3.0s left 174 eta 0h08m
+FRAME 1987 3.0s left 173 eta 0h08m
+FRAME 1988 2.9s left 172 eta 0h08m
+FRAME 1989 2.9s left 171 eta 0h08m
+FRAME 1990 3.0s left 170 eta 0h08m
+FRAME 1991 3.0s left 169 eta 0h08m
+FRAME 1992 2.9s left 168 eta 0h08m
+FRAME 1993 3.0s left 167 eta 0h08m
+FRAME 1994 2.9s left 166 eta 0h08m
+FRAME 1995 3.0s left 165 eta 0h08m
+FRAME 1996 3.1s left 164 eta 0h08m
+FRAME 1997 3.0s left 163 eta 0h08m
+FRAME 1998 2.9s left 162 eta 0h07m
+FRAME 1999 3.0s left 161 eta 0h07m
+FRAME 2000 2.9s left 160 eta 0h07m
+FRAME 2001 2.9s left 159 eta 0h07m
+FRAME 2002 3.0s left 158 eta 0h07m
+FRAME 2003 3.3s left 157 eta 0h07m
+FRAME 2004 3.2s left 156 eta 0h07m
+FRAME 2005 3.0s left 155 eta 0h07m
+FRAME 2006 3.1s left 154 eta 0h07m
+FRAME 2007 3.0s left 153 eta 0h07m
+FRAME 2008 3.0s left 152 eta 0h07m
+FRAME 2009 3.0s left 151 eta 0h07m
+FRAME 2010 3.0s left 150 eta 0h07m
+FRAME 2011 3.0s left 149 eta 0h07m
+FRAME 2012 3.0s left 148 eta 0h07m
+FRAME 2013 3.0s left 147 eta 0h07m
+FRAME 2014 3.0s left 146 eta 0h07m
+FRAME 2015 3.1s left 145 eta 0h07m
+FRAME 2016 3.1s left 144 eta 0h07m
+FRAME 2017 3.1s left 143 eta 0h07m
+FRAME 2018 3.1s left 142 eta 0h07m
+FRAME 2019 3.2s left 141 eta 0h07m
+FRAME 2020 3.2s left 140 eta 0h07m
+FRAME 2021 3.1s left 139 eta 0h07m
+FRAME 2022 3.2s left 138 eta 0h07m
+FRAME 2023 3.3s left 137 eta 0h07m
+FRAME 2024 3.2s left 136 eta 0h06m
+FRAME 2025 3.3s left 135 eta 0h06m
+FRAME 2026 3.3s left 134 eta 0h06m
+FRAME 2027 3.3s left 133 eta 0h06m
+FRAME 2028 3.3s left 132 eta 0h06m
+FRAME 2029 3.3s left 131 eta 0h06m
+FRAME 2030 3.4s left 130 eta 0h06m
+FRAME 2031 3.5s left 129 eta 0h06m
+FRAME 2032 3.6s left 128 eta 0h06m
+FRAME 2033 3.6s left 127 eta 0h06m
+FRAME 2034 3.8s left 126 eta 0h06m
+FRAME 2035 3.7s left 125 eta 0h06m
+FRAME 2036 3.7s left 124 eta 0h06m
+FRAME 2037 3.9s left 123 eta 0h06m
+FRAME 2038 4.0s left 122 eta 0h07m
+FRAME 2039 4.0s left 121 eta 0h07m
+FRAME 2040 4.0s left 120 eta 0h07m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [09:32:40.666, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:32:40.667, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+CHUNK 2041-2160 (120 frames left)
+  â„¹ï¸?  blendkit: Verbose is enabled [09:32:45.381, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Read in JSON settings from file [09:32:45.383, addon_updater.py:150]
+  â„¹ï¸?  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [09:32:45.387, client_lib.py:163]
+  BlenderMCP addon registered
+  Created history step 5a1136a7-e448-4799-82cb-d29a4dee003a
+  â„¹ï¸?  blendkit: Created new search history step [09:32:45.405, search.py:2741]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:32:45.405, download.py:431]
+  00:03.532  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:32:45.575, download.py:431]
+  RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 2041-2160 (120 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\frames_1080
+FRAME 2041 5.8s left 119 eta 0h07m
+FRAME 2042 4.3s left 118 eta 0h07m
+FRAME 2043 4.3s left 117 eta 0h07m
+FRAME 2044 4.4s left 116 eta 0h07m
+FRAME 2045 4.6s left 115 eta 0h07m
+FRAME 2046 4.6s left 114 eta 0h07m
+FRAME 2047 4.7s left 113 eta 0h07m
+FRAME 2048 4.7s left 112 eta 0h07m
+FRAME 2049 4.8s left 111 eta 0h07m
+FRAME 2050 4.8s left 110 eta 0h07m
+FRAME 2051 4.6s left 109 eta 0h07m
+FRAME 2052 4.7s left 108 eta 0h07m
+FRAME 2053 4.6s left 107 eta 0h07m
+FRAME 2054 4.5s left 106 eta 0h07m
+FRAME 2055 4.4s left 105 eta 0h07m
+FRAME 2056 4.4s left 104 eta 0h07m
+FRAME 2057 4.4s left 103 eta 0h07m
+FRAME 2058 4.4s left 102 eta 0h07m
+FRAME 2059 4.3s left 101 eta 0h07m
+FRAME 2060 4.3s left 100 eta 0h07m
+FRAME 2061 4.3s left 99 eta 0h07m
+FRAME 2062 4.3s left 98 eta 0h07m
+FRAME 2063 4.3s left 97 eta 0h07m
+FRAME 2064 4.3s left 96 eta 0h07m
+FRAME 2065 4.2s left 95 eta 0h07m
+FRAME 2066 4.3s left 94 eta 0h06m
+FRAME 2067 4.3s left 93 eta 0h06m
+FRAME 2068 4.2s left 92 eta 0h06m
+FRAME 2069 4.2s left 91 eta 0h06m
+FRAME 2070 4.3s left 90 eta 0h06m
+FRAME 2071 4.3s left 89 eta 0h06m
+FRAME 2072 4.3s left 88 eta 0h06m
+FRAME 2073 4.2s left 87 eta 0h06m
+FRAME 2074 4.2s left 86 eta 0h06m
+FRAME 2075 4.2s left 85 eta 0h06m
+FRAME 2076 4.1s left 84 eta 0h05m
+FRAME 2077 3.6s left 83 eta 0h05m
+FRAME 2078 3.5s left 82 eta 0h05m
+FRAME 2079 3.6s left 81 eta 0h05m
+FRAME 2080 3.5s left 80 eta 0h05m
+FRAME 2081 3.5s left 79 eta 0h05m
+FRAME 2082 3.6s left 78 eta 0h05m
+FRAME 2083 3.6s left 77 eta 0h05m
+FRAME 2084 3.6s left 76 eta 0h05m
+FRAME 2085 3.6s left 75 eta 0h04m
+FRAME 2086 3.6s left 74 eta 0h04m
+FRAME 2087 3.6s left 73 eta 0h04m
+FRAME 2088 3.6s left 72 eta 0h04m
+FRAME 2089 3.6s left 71 eta 0h04m
+FRAME 2090 3.6s left 70 eta 0h04m
+FRAME 2091 3.6s left 69 eta 0h04m
+FRAME 2092 3.6s left 68 eta 0h04m
+FRAME 2093 3.6s left 67 eta 0h04m
+FRAME 2094 3.6s left 66 eta 0h04m
+FRAME 2095 3.6s left 65 eta 0h03m
+FRAME 2096 3.6s left 64 eta 0h03m
+FRAME 2097 3.6s left 63 eta 0h03m
+FRAME 2098 3.6s left 62 eta 0h03m
+FRAME 2099 3.6s left 61 eta 0h03m
+FRAME 2100 3.6s left 60 eta 0h03m
+FRAME 2101 3.7s left 59 eta 0h03m
+FRAME 2102 3.8s left 58 eta 0h03m
+FRAME 2103 3.6s left 57 eta 0h03m
+FRAME 2104 3.6s left 56 eta 0h03m
+FRAME 2105 3.6s left 55 eta 0h03m
+FRAME 2106 3.6s left 54 eta 0h03m
+FRAME 2107 3.6s left 53 eta 0h03m
+FRAME 2108 3.6s left 52 eta 0h03m
+FRAME 2109 3.6s left 51 eta 0h03m
+FRAME 2110 3.6s left 50 eta 0h03m
+FRAME 2111 3.6s left 49 eta 0h02m
+FRAME 2112 3.6s left 48 eta 0h02m
+FRAME 2113 3.6s left 47 eta 0h02m
+FRAME 2114 3.6s left 46 eta 0h02m
+FRAME 2115 3.6s left 45 eta 0h02m
+FRAME 2116 3.6s left 44 eta 0h02m
+FRAME 2117 3.6s left 43 eta 0h02m
+FRAME 2118 3.6s left 42 eta 0h02m
+FRAME 2119 3.6s left 41 eta 0h02m
+FRAME 2120 3.6s left 40 eta 0h02m
+FRAME 2121 3.6s left 39 eta 0h02m
+FRAME 2122 3.6s left 38 eta 0h02m
+FRAME 2123 3.6s left 37 eta 0h02m
+FRAME 2124 3.6s left 36 eta 0h02m
+FRAME 2125 3.6s left 35 eta 0h02m
+FRAME 2126 3.6s left 34 eta 0h02m
+FRAME 2127 3.6s left 33 eta 0h01m
+FRAME 2128 3.6s left 32 eta 0h01m
+FRAME 2129 3.6s left 31 eta 0h01m
+FRAME 2130 3.6s left 30 eta 0h01m
+FRAME 2131 3.6s left 29 eta 0h01m
+FRAME 2132 3.6s left 28 eta 0h01m
+FRAME 2133 3.6s left 27 eta 0h01m
+FRAME 2134 3.6s left 26 eta 0h01m
+FRAME 2135 3.6s left 25 eta 0h01m
+FRAME 2136 3.7s left 24 eta 0h01m
+FRAME 2137 3.8s left 23 eta 0h01m
+FRAME 2138 3.8s left 22 eta 0h01m
+FRAME 2139 3.8s left 21 eta 0h01m
+FRAME 2140 4.2s left 20 eta 0h01m
+FRAME 2141 4.4s left 19 eta 0h01m
+FRAME 2142 4.4s left 18 eta 0h01m
+FRAME 2143 4.3s left 17 eta 0h01m
+FRAME 2144 4.3s left 16 eta 0h01m
+FRAME 2145 4.3s left 15 eta 0h00m
+FRAME 2146 4.3s left 14 eta 0h00m
+FRAME 2147 4.4s left 13 eta 0h00m
+FRAME 2148 4.3s left 12 eta 0h00m
+FRAME 2149 4.4s left 11 eta 0h00m
+FRAME 2150 4.3s left 10 eta 0h00m
+FRAME 2151 4.3s left 9 eta 0h00m
+FRAME 2152 4.3s left 8 eta 0h00m
+FRAME 2153 4.3s left 7 eta 0h00m
+FRAME 2154 4.3s left 6 eta 0h00m
+FRAME 2155 4.4s left 5 eta 0h00m
+FRAME 2156 4.3s left 4 eta 0h00m
+FRAME 2157 4.3s left 3 eta 0h00m
+FRAME 2158 4.3s left 2 eta 0h00m
+FRAME 2159 4.3s left 1 eta 0h00m
+FRAME 2160 4.4s left 0 eta 0h00m
+  RENDER_DONE
+  â„¹ï¸?  blendkit: Unregistering Blendkit add-on [09:40:43.728, __init__.py:3030]
+  â„¹ï¸?  blendkit: No temporarily enabled addons to clean up [09:40:43.729, download.py:431]
+  BlenderMCP addon unregistered
+  Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+  Blender quit
+ALL_DONE 2160 frames in 9056 s

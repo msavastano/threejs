@@ -1,0 +1,58 @@
+ℹ️  blendkit: Verbose is enabled [06:47:59.123, addon_updater.py:150]
+ℹ️  blendkit: Read in JSON settings from file [06:47:59.134, addon_updater.py:150]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [06:47:59.138, client_lib.py:163]
+BlenderMCP addon registered
+Created history step 18930d82-2d69-4d45-9265-d83c7f4cc92a
+ℹ️  blendkit: Created new search history step [06:47:59.165, search.py:2741]
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:47:59.166, download.py:431]
+00:10.219  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:47:59.345, download.py:431]
+RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 700-700 (1 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\time_1080
+00:17.782  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\time_1080\f0700.png'
+FRAME 700 7.3s eta 0h00m
+RENDER_DONE
+ℹ️  blendkit: Unregistering Blendkit add-on [06:48:06.776, __init__.py:3030]
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:48:06.776, download.py:431]
+BlenderMCP addon unregistered
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+ℹ️  blendkit: Verbose is enabled [06:48:11.949, addon_updater.py:150]
+ℹ️  blendkit: Read in JSON settings from file [06:48:11.951, addon_updater.py:150]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [06:48:11.954, client_lib.py:163]
+BlenderMCP addon registered
+Created history step 2223b7f3-46a7-405e-96ac-bae01230bed4
+ℹ️  blendkit: Created new search history step [06:48:11.972, search.py:2741]
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:48:11.972, download.py:431]
+00:03.453  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:48:12.145, download.py:431]
+RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1250-1250 (1 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\time_1080
+00:09.453  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\time_1080\f1250.png'
+FRAME 1250 5.8s eta 0h00m
+RENDER_DONE
+ℹ️  blendkit: Unregistering Blendkit add-on [06:48:17.984, __init__.py:3030]
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:48:17.985, download.py:431]
+BlenderMCP addon unregistered
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+ℹ️  blendkit: Verbose is enabled [06:48:23.102, addon_updater.py:150]
+ℹ️  blendkit: Read in JSON settings from file [06:48:23.104, addon_updater.py:150]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [06:48:23.107, client_lib.py:163]
+BlenderMCP addon registered
+Created history step 8cb01c6b-3187-42eb-854d-0335eace3e32
+ℹ️  blendkit: Created new search history step [06:48:23.126, search.py:2741]
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:48:23.126, download.py:431]
+00:03.437  blend            | Read blend: "C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\scene.blend"
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:48:23.290, download.py:431]
+RENDER final BLENDER_EEVEE 1920x1080 16 samples, frames 1352-1352 (1 to do) -> C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\time_1080
+00:09.172  render           | Saved: 'C:\Users\millh\Local Documents\Claude_Cowork\threejs\lorekeeper\prep\time_1080\f1352.png'
+FRAME 1352 5.5s eta 0h00m
+RENDER_DONE
+ℹ️  blendkit: Unregistering Blendkit add-on [06:48:28.881, __init__.py:3030]
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:48:28.881, download.py:431]
+BlenderMCP addon unregistered
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+TIMING_DONE 

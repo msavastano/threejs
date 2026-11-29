@@ -1,0 +1,256 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "IM Fell Double Pica", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-text: "EB Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-hand: "Tangerine", "Apple Chancery", "Snell Roundhand", cursive;
+
+  /* Aged rag paper, iron-gall ink gone brown, and red chalk. */
+  --color-paper: #e9dcbf;
+  --color-paper-hi: #f5ecd8;
+  --color-ink: #33241a;
+  --color-ink-soft: #624b36;
+  --color-sanguine: #963a22;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    overflow: hidden;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-text);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-sanguine) 26%, transparent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-sanguine);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  /* The sheet: laid paper with chain lines, foxing, and edges toned by handling. */
+  .sheet {
+    background-color: var(--color-paper);
+    background-image:
+      radial-gradient(125% 95% at 50% 46%, transparent 52%, rgb(112 80 38 / 0.3) 100%),
+      radial-gradient(38% 30% at 86% 10%, rgb(146 104 54 / 0.17), transparent 70%),
+      radial-gradient(30% 36% at 6% 92%, rgb(138 98 48 / 0.15), transparent 70%),
+      radial-gradient(55% 45% at 58% 42%, rgb(255 249 232 / 0.55), transparent 72%),
+      repeating-linear-gradient(90deg, rgb(88 60 28 / 0.05) 0 1px, transparent 1px 118px),
+      repeating-linear-gradient(0deg, rgb(88 60 28 / 0.028) 0 1px, transparent 1px 4px),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32 0 0 0 0 .21 0 0 0 0 .09 .9 0 0 0 -.34'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='700'%3E%3Cfilter id='m' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .006' numOctaves='4' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 .8 0 0 0 -.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");
+    background-size:
+      auto,
+      auto,
+      auto,
+      auto,
+      auto,
+      auto,
+      300px 300px,
+      900px 700px;
+  }
+
+  /* Text sits over a moving drawing, so it rubs out a little paper around itself. */
+  .halo {
+    text-shadow:
+      0 0 1px var(--color-paper),
+      0 0 5px var(--color-paper),
+      0 0 12px var(--color-paper),
+      0 0 18px var(--color-paper);
+  }
+
+  .eyebrow {
+    font-size: 0.8125rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-ink-soft);
+  }
+
+  /* 3D stage */
+  .stage-canvas {
+    opacity: 0;
+    cursor: grab;
+    transition: opacity 0.5s ease;
+  }
+  /* The drawing arrives right to left, the way a left hand works across a sheet. */
+  .stage-canvas.is-entering {
+    -webkit-mask-image: linear-gradient(to right, transparent 0 33%, #000 45% 100%);
+    mask-image: linear-gradient(to right, transparent 0 33%, #000 45% 100%);
+    -webkit-mask-size: 300% 100%;
+    mask-size: 300% 100%;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    animation: draw-in 1.7s linear both;
+  }
+  .stage-canvas:active {
+    cursor: grabbing;
+  }
+  .stage-canvas:focus-visible {
+    outline-offset: -8px;
+  }
+
+  .stage-marks {
+    opacity: 0;
+    transition: opacity 0.9s ease 1.2s;
+  }
+  .mark-line {
+    stroke: var(--color-ink-soft);
+    stroke-width: 0.9;
+  }
+  .mark-dot {
+    fill: var(--color-ink);
+  }
+  .mark-letter {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 22px;
+    fill: var(--color-ink);
+    stroke: var(--color-paper);
+    stroke-width: 5px;
+    stroke-linejoin: round;
+    paint-order: stroke;
+  }
+  .mark-ring {
+    fill: none;
+    stroke: var(--color-sanguine);
+    stroke-width: 1.5;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+  }
+  /* A part picked out from the legend always shows, even behind the wing. */
+  .mark.is-active {
+    opacity: 1 !important;
+  }
+  .mark.is-active .mark-ring {
+    opacity: 1;
+  }
+  .mark.is-active .mark-letter {
+    fill: var(--color-sanguine);
+  }
+  .mark.is-active .mark-line {
+    stroke: var(--color-sanguine);
+    stroke-width: 1.3;
+  }
+  .mark.is-active .mark-dot {
+    fill: var(--color-sanguine);
+  }
+
+  /* Drawn ↔ Built, set out like the scale bar on a drawing. */
+  .rule {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    top: calc(50% - 7px);
+    height: 7px;
+    border-bottom: 1px solid var(--color-ink);
+    border-right: 1px solid var(--color-ink);
+    background-image: linear-gradient(90deg, var(--color-ink) 1px, transparent 1px);
+    background-size: 10% 100%;
+    pointer-events: none;
+  }
+
+  .ink-range {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    background: transparent;
+    cursor: ew-resize;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .ink-range::-webkit-slider-runnable-track {
+    height: 20px;
+    background: transparent;
+  }
+  .ink-range::-moz-range-track {
+    height: 20px;
+    background: transparent;
+  }
+  .ink-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--color-sanguine);
+    border: 3px solid var(--color-paper-hi);
+    box-shadow:
+      0 0 0 1px var(--color-ink),
+      0 2px 5px rgb(51 36 26 / 0.35);
+    transition: transform 0.15s ease;
+  }
+  .ink-range::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--color-sanguine);
+    border: 3px solid var(--color-paper-hi);
+    box-shadow:
+      0 0 0 1px var(--color-ink),
+      0 2px 5px rgb(51 36 26 / 0.35);
+    transition: transform 0.15s ease;
+  }
+  .ink-range:hover::-webkit-slider-thumb,
+  .ink-range:active::-webkit-slider-thumb {
+    transform: scale(1.15);
+  }
+  .ink-range:hover::-moz-range-thumb,
+  .ink-range:active::-moz-range-thumb {
+    transform: scale(1.15);
+  }
+  .ink-range:focus-visible {
+    outline-offset: -2px;
+  }
+
+  /* Leonardo's mirror script: written right to left, turned round on request. */
+  .mirror {
+    display: block;
+    transform: scaleX(-1);
+    transition: transform 0.7s cubic-bezier(0.65, 0, 0.2, 1);
+  }
+  .mirror-note:hover .mirror,
+  .mirror-note:focus-visible .mirror,
+  .mirror-note[aria-pressed="true"] .mirror {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes draw-in {
+  from {
+    -webkit-mask-position: 0% 0;
+    mask-position: 0% 0;
+  }
+  to {
+    -webkit-mask-position: 72% 0;
+    mask-position: 72% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage-canvas,
+  .stage-marks,
+  .mirror,
+  .mark-ring {
+    transition: none;
+  }
+  .ink-range::-webkit-slider-thumb,
+  .ink-range::-moz-range-thumb {
+    transition: none;
+  }
+}
